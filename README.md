@@ -1,5 +1,7 @@
 # Prognostic information in English Wikipedia articles on brain tumours and common cancers
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24686320.svg)](https://doi.org/10.5281/zenodo.24686320)
+
 Analysis code and data for a content analysis of how 17 English Wikipedia articles present survival figures, prognostic heterogeneity and uncertainty.
 
 ## Summary
@@ -68,4 +70,4 @@ Code: MIT licence (see `LICENSE`). Wikipedia text in `data/raw/` and quoted in d
 
 ## Citation
 
-See `CITATION.cff`.
+See `CITATION.cff`. Archived at Zenodo: https://doi.org/10.5281/zenodo.24686320 (all versions); v1.0.0: https://doi.org/10.5281/zenodo.24686321.
