@@ -1,0 +1,18 @@
+Article,U1 (initial),U2a (initial),Vg,Vi,Ec,Ex,Ee
+Glioblastoma,Yes,Yes,No,Yes,Yes,No,Yes
+Brain tumor,No,No,No,No,No,No,No
+Meningioma,No,No,No,No,No,No,No
+Astrocytoma,No,No,Yes,No,No,No,No
+Medulloblastoma,No,No,No,No,Yes,No,No
+Oligodendroglioma,No,Yes,No,No,Yes,Yes,No
+Ependymoma,No,No,No,No,No,No,No
+Brain metastasis,No,No,Yes,No,No,No,No
+Anaplastic astrocytoma,No,No,No,No,No,No,No
+Pancreatic cancer,Yes,No,Yes,No,No,No,No
+Colorectal cancer,Yes,No,No,No,No,No,Yes
+Melanoma,No,Yes,No,No,Yes,No,No
+Prostate cancer,Yes,No,Yes,No,No,No,No
+Hodgkin lymphoma,No,No,No,No,No,No,Yes
+Acute myeloid leukemia,No,No,No,No,No,Yes,No
+Lung cancer,No,No,Yes,No,No,No,No
+Breast cancer,Yes,No,Yes,No,No,No,Yes

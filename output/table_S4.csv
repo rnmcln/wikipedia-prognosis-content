@@ -1,18 +1,4 @@
-Article,"U1, frozen rules","U1, revised rules","U2a, frozen rules","U2a, revised rules"
-Glioblastoma,Yes,Yes,Yes,Yes
-Brain tumor,No,No,No,No
-Meningioma,No,No,No,No
-Astrocytoma,No,No,No,No
-Medulloblastoma,No,No,No,Yes
-Oligodendroglioma,No,No,Yes,Yes
-Ependymoma,No,No,No,No
-Brain metastasis,No,Yes,No,No
-Anaplastic astrocytoma,No,No,No,No
-Pancreatic cancer,Yes,Yes,No,No
-Colorectal cancer,Yes,Yes,No,No
-Melanoma,No,No,Yes,Yes
-Prostate cancer,Yes,Yes,No,No
-Hodgkin lymphoma,No,No,No,No
-Acute myeloid leukemia,No,No,No,Yes
-Lung cancer,No,Yes,No,No
-Breast cancer,Yes,Yes,No,No
+Group,Occurrences,Unique sources,Dated occurrences,Undated,Median year,2016 or earlier,Median year (unique),2016 or earlier (unique),Source types (unique)
+Neuro-oncology,55,40,41,14,2014,27 (65.9%),2012,23 (71.9%),other journal article 9; registry or statistics resource 8; web page or other 7; book or chapter 5; clinical trial 5; review or meta-analysis 5; guideline or consensus 1
+Comparator,91,62,76,15,2016,39 (51.3%),2015,31 (58.5%),other journal article 19; registry or statistics resource 12; book or chapter 10; review or meta-analysis 8; web page or other 6; clinical trial 5; guideline or consensus 2
+All,146,102,117,29,2015,66 (56.4%),2014,54 (63.5%),other journal article 28; registry or statistics resource 20; book or chapter 15; review or meta-analysis 13; web page or other 13; clinical trial 10; guideline or consensus 3

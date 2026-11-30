@@ -2,52 +2,57 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24686320.svg)](https://doi.org/10.5281/zenodo.24686320)
 
-Analysis code and data for a content analysis of how 17 English Wikipedia articles present survival figures, prognostic heterogeneity and uncertainty.
+Analysis code and data for a rule-based content analysis of numerical prognostic estimates, their context, and statements on heterogeneity and uncertainty in 17 English Wikipedia articles.
 
 ## Summary
 
-Nine neuro-oncology articles (Glioblastoma, Astrocytoma, Anaplastic astrocytoma, Oligodendroglioma, Meningioma, Ependymoma, Medulloblastoma, Brain metastasis, Brain tumor) and eight comparator articles (Breast cancer, Prostate cancer, Lung cancer, Colorectal cancer, Pancreatic cancer, Melanoma, Acute myeloid leukemia, Hodgkin lymphoma) were analysed at the revision live on 22 January 2026.
+Nine neuro-oncology articles (Glioblastoma, Astrocytoma, Anaplastic astrocytoma, Oligodendroglioma, Meningioma, Ependymoma, Medulloblastoma, Brain metastasis, Brain tumor) and eight comparator articles (Breast cancer, Prostate cancer, Lung cancer, Colorectal cancer, Pancreatic cancer, Melanoma, Acute myeloid leukemia, Hodgkin lymphoma) were analysed at the revisions live at 00:00 UTC on 22 January 2026. The corpus was selected purposively; results describe these articles only.
 
-Each article was coded manually with a structured form and by a prespecified sentence-level rule set. The rule set identifies:
+The deterministic rule set identifies:
 
-- survival figures (percentages, proportions and durations quantifying survival, mortality among patients, cure, recurrence, relapse, remission, progression or life expectancy);
-- evaluative prognostic terms (negative; positive or neutral);
-- heterogeneity (prognosis differing by a patient, tumour or treatment characteristic);
-- individual variability (U1), caveats about the survival figures themselves (U2a) and uncertainty about the evidence on an outcome (U2b).
+- numerical prognostic estimates (percentages, proportions and durations for survival, mortality among patients, cure, remission, recurrence, relapse, progression or life expectancy; a range counts as one estimate) and their endpoint category;
+- cues to source population or geography, clinical subgroup, period and time origin, and attached citations, in three nested windows (statement; with adjacent sentences; whole paragraph);
+- heterogeneity (H), general variability or uncertainty (Vg, with or without attribution to named factors), individual variability (Vi), contextual qualification of estimates (Ec), explicit interpretive caveats (Ex) and evidence uncertainty (Ee).
 
-Further measures: population and period cues in statements containing survival figures, publication year of cited sources, readability of the lead and prognosis sections, 2025 page views, and stability across revisions (end of the coding window, 28 January 2026; 30 November 2026).
+Further measures: publication years and types of cited sources (structured citation metadata, Crossref, PubMed), legacy and current CNS tumour designations, readability, 2025 page views, and stability across revisions (28 January 2026; 30 November 2026). An article-level manual assessment (one rater) is compared descriptively.
 
 Principal results at the reference revisions:
 
 | Measure | Value |
 |---|---|
-| Survival figures, rule-based / manual | 219 / 124 (median 11 / 8 per article) |
-| Concordance of counts (Lin's CCC, 95% CI) | 0.39 (−0.02 to 0.73) |
-| Articles with a survival figure in the lead or infobox | 14 of 17 (97.4% of 2025 page views) |
-| Statements with figures naming a population / a period | 22.1% / 21.4% of 145 |
-| Cited sources for these statements published 2016 or earlier | 49.7% of 145 |
-| Articles with heterogeneity / U1 / U2a / U2b | 17 / 7 / 5 / 4 |
-| Manual item "uncertainty or variability addressed" | 17 of 17 |
-| Concordance of evaluative-term counts (CCC) | 0.01 |
+| Estimates; statements containing estimates | 218; 144 |
+| Endpoint specified | 70 (32.1%) of estimates |
+| Articles with estimates in lead or infobox | 14 of 17 (6 of 9 neuro-oncology; 91.2% of neuro-oncology page views) |
+| Statements naming population or geography, sentence / paragraph | 32 (22.2%) / 62 (43.1%) |
+| Statements stating a period, sentence / paragraph | 29 (20.1%) / 59 (41.0%) |
+| Neuro-oncology lead or infobox statements stating a period | 0 of 11 |
+| Dated citations published 2016 or earlier | 66 (56.4%) |
+| Articles with H / Vg / Vi / Ec / Ex / Ee | 17 / 6 / 1 / 4 / 2 / 4 |
+| Manual versus rule-based estimate counts (Lin's CCC) | 0.38 (95% CI −0.01 to 0.73) |
 
 ## Repository structure
 
 ```
 code/
-  01_fetch_revisions.py      pin revisions (22 Jan 2026 and current) and archive rendered HTML
-  02_window_revisions.py     edits up to 28 Jan 2026 and end-of-window revisions
-  03_extract_units.py        segmentation into text units and rule application
-  04_pageviews.py            2025 monthly user page views (Wikimedia REST API)
-  05_analysis.py             article summaries, agreement, group comparison, stability
-  06_figures.py              figures (greyscale; vector and 600-dpi raster)
-  07_supplementary_data.py   classified units with extracted items
-  08_tables.py               formatted tables
-  prognosis_rules.py         rule set (revision 2, primary)
+  01_fetch_revisions.py         pin revisions and archive rendered HTML
+  02_window_revisions.py        edits to 28 Jan 2026 and end-of-window revisions
+  03_pageviews.py               2025 monthly user page views
+  04_extract.py                 segmentation, estimates, endpoints, cues, constructs
+  05_citation_metadata.py       publication years and types of cited sources (cached)
+  06_analysis.py                context windows, article summaries, method comparison, stability
+  07_figures.py                 figures
+  08_tables_and_values.py       tables, supplementary data and the value dictionary
+  09_verification_package.py    workbooks for investigator verification (fixed seed)
+  10_ingest_verification.py     summary of completed verification workbooks
+  prognosis_rules.py            corpus-refined rule set (primary)
+  rules/initial_rules.py        initial rule set (checksum in data/derived/rules_sha256_initial.txt)
 data/
-  raw/                       rendered HTML and section metadata for every analysed revision
-  derived/                   revision metadata, page views, text units, frozen revision-1 rules and checksum
-  human_coding/              article-level manual coding and coding rules
-output/                      results.json, article summaries, tables, classified units
+  raw/                          rendered HTML and section metadata; SHA256SUMS
+  derived/                      revisions, page views, text units, estimates, citations, metadata cache
+  human_coding/                 article-level manual assessment and its rules
+output/                         results.json, values.json, tables, supplementary data
+verification/                   codebook and verification workbooks
+tests/                          unit tests of the rules on synthetic sentences
 ```
 
 ## Reproduction
@@ -56,13 +61,11 @@ Python 3.13 and the packages in `requirements.txt`. The figure script uses the I
 
 ```
 pip install -r requirements.txt
-./run_all.sh            # offline, from archived revisions
+./run_all.sh            # offline, from archived revisions and cached metadata
 ./run_all.sh --fetch    # re-query the Wikipedia and Wikimedia APIs first
 ```
 
-Bootstrap resampling uses a fixed seed (20260130). Two consecutive offline runs produce byte-identical outputs.
-
-The revision-1 rule file (`data/derived/prognosis_rules_v1_frozen.py`) was fixed before comparison with the manual coding; its SHA-256 checksum is in `data/derived/rules_sha256_at_freeze.txt`. Revision 2 adds three U1 patterns and two U2a patterns after a keyword screen; outputs under both revisions are reported in `data/derived/units.csv` (`u1_v1`, `u2a_v1`).
+`run_all.sh` verifies the checksums of the archived HTML and of the initial rule set, runs the unit tests and regenerates all outputs. Bootstrap resampling and sampling for verification use a fixed seed (20260130); repeated runs produce identical outputs.
 
 ## Licences
 
@@ -70,4 +73,4 @@ Code: MIT licence (see `LICENSE`). Wikipedia text in `data/raw/` and quoted in d
 
 ## Citation
 
-See `CITATION.cff`. Archived at Zenodo: https://doi.org/10.5281/zenodo.24686320 (all versions); v1.0.0: https://doi.org/10.5281/zenodo.24686321.
+See `CITATION.cff`. Archived at Zenodo: https://doi.org/10.5281/zenodo.24686320 (all versions).

@@ -1,0 +1,6 @@
+Item (original German),English translation,Response
+"Anzahl expliziter Überlebenskennzahlen (z.B. medianes Überleben, 5-Jahres-Überleben)","Number of explicit survival figures (e.g. median survival, 5-year survival)",Count; free-text note
+Negative prognostische Begriffe vorhanden (ja/nein),Negative prognostic terms present (yes/no),Yes or no; free-text note
+Falls ja: Anzahl negativer Begriffe,If yes: number of negative terms,Count; note on positive or neutral terms
+Heterogenität der Prognose thematisiert (ja/nein),Heterogeneity of prognosis addressed (yes/no),Yes or no
+Unsicherheit / Variabilität explizit thematisiert (ja/nein),Uncertainty or variability explicitly addressed (yes/no),Yes or no

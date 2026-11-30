@@ -1,4 +1,4 @@
-Page-level manual coding by an independent rater (JK), transcribed from the 17
+Page-level manual assessment by one rater (JK), transcribed from the 17
 completed German data-collection forms and checked against a programmatic extraction
 of the same forms (no discrepancies) ("Datenerhebungsformular -
 Zweitbewertung"). Variables:

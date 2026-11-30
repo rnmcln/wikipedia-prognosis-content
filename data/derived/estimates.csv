@@ -1,0 +1,573 @@
+article,group,version,revid,unit_id,estimate_idx,kind,value,endpoint
+Glioblastoma,neuro,ref,1332713678,1,0,duration,~12 months,life expectancy
+Glioblastoma,neuro,ref,1332713678,1,1,percentage,<10%,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,17,0,duration,10–13 months,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,17,1,percentage,fewer than 5–10%,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,18,0,duration,three months,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,157,0,duration,14.6 months,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,157,1,duration,12.1 months,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,167,0,duration,three-month,progression- or event-free survival
+Glioblastoma,neuro,ref,1332713678,167,1,duration,five-month,progression- or event-free survival
+Glioblastoma,neuro,ref,1332713678,173,0,duration,10 to 13 months,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,173,1,duration,15 months,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,173,2,percentage,fewer than 1–3%,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,174,0,percentage,6.8%,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,175,0,duration,three months,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,189,0,duration,17.1 months,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,189,1,percentage,70%,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,189,2,percentage,20%,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,189,3,percentage,14%,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,190,0,duration,11.2 months,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,190,1,percentage,46%,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,190,2,percentage,7%,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,190,3,percentage,4%,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,192,0,duration,7.5 months,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,192,1,percentage,28%,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,192,2,percentage,1%,"survival, unspecified"
+Glioblastoma,neuro,ref,1332713678,192,3,percentage,0%,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,1,0,duration,~1 year,life expectancy
+Glioblastoma,neuro,cur,1387617887,1,1,percentage,<10%,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,18,0,duration,10–13 months,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,18,1,percentage,fewer than 5–10%,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,19,0,duration,three months,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,162,0,duration,14.6 months,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,162,1,duration,12.1 months,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,172,0,duration,three-month,progression- or event-free survival
+Glioblastoma,neuro,cur,1387617887,172,1,duration,five-month,progression- or event-free survival
+Glioblastoma,neuro,cur,1387617887,179,0,duration,10 to 13 months,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,179,1,duration,15 months,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,179,2,percentage,fewer than 1–3%,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,180,0,percentage,6.8%,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,181,0,duration,three months,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,195,0,duration,17.1 months,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,195,1,percentage,70%,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,195,2,percentage,20%,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,195,3,percentage,14%,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,196,0,duration,11.2 months,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,196,1,percentage,46%,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,196,2,percentage,7%,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,196,3,percentage,4%,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,198,0,duration,7.5 months,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,198,1,percentage,28%,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,198,2,percentage,1%,"survival, unspecified"
+Glioblastoma,neuro,cur,1387617887,198,3,percentage,0%,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,1,0,duration,~12 months,life expectancy
+Glioblastoma,neuro,winend,1334493311,1,1,percentage,<10%,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,17,0,duration,10–13 months,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,17,1,percentage,fewer than 5–10%,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,18,0,duration,three months,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,157,0,duration,14.6 months,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,157,1,duration,12.1 months,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,167,0,duration,three-month,progression- or event-free survival
+Glioblastoma,neuro,winend,1334493311,167,1,duration,five-month,progression- or event-free survival
+Glioblastoma,neuro,winend,1334493311,173,0,duration,10 to 13 months,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,173,1,duration,15 months,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,173,2,percentage,fewer than 1–3%,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,174,0,percentage,6.8%,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,175,0,duration,three months,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,189,0,duration,17.1 months,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,189,1,percentage,70%,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,189,2,percentage,20%,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,189,3,percentage,14%,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,190,0,duration,11.2 months,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,190,1,percentage,46%,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,190,2,percentage,7%,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,190,3,percentage,4%,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,192,0,duration,7.5 months,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,192,1,percentage,28%,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,192,2,percentage,1%,"survival, unspecified"
+Glioblastoma,neuro,winend,1334493311,192,3,percentage,0%,"survival, unspecified"
+Astrocytoma,neuro,ref,1321915366,42,0,percentage,about 34%,"survival, unspecified"
+Astrocytoma,neuro,ref,1321915366,42,1,percentage,about 70%,"survival, unspecified"
+Astrocytoma,neuro,ref,1321915366,42,2,duration,4 years,"survival, unspecified"
+Astrocytoma,neuro,ref,1321915366,43,0,duration,18 months,"survival, unspecified"
+Astrocytoma,neuro,ref,1321915366,44,0,duration,17 weeks,"survival, unspecified"
+Astrocytoma,neuro,ref,1321915366,44,1,duration,30 weeks,"survival, unspecified"
+Astrocytoma,neuro,ref,1321915366,44,2,duration,37 weeks,"survival, unspecified"
+Astrocytoma,neuro,ref,1321915366,44,3,percentage,under 3%,"survival, unspecified"
+Astrocytoma,neuro,ref,1321915366,52,0,percentage,over 90%,"survival, unspecified"
+Astrocytoma,neuro,cur,1388679166,42,0,percentage,about 34%,"survival, unspecified"
+Astrocytoma,neuro,cur,1388679166,42,1,percentage,about 70%,"survival, unspecified"
+Astrocytoma,neuro,cur,1388679166,42,2,duration,4 years,"survival, unspecified"
+Astrocytoma,neuro,cur,1388679166,43,0,duration,18 months,"survival, unspecified"
+Astrocytoma,neuro,cur,1388679166,44,0,duration,17 weeks,"survival, unspecified"
+Astrocytoma,neuro,cur,1388679166,44,1,duration,30 weeks,"survival, unspecified"
+Astrocytoma,neuro,cur,1388679166,44,2,duration,37 weeks,"survival, unspecified"
+Astrocytoma,neuro,cur,1388679166,44,3,percentage,under 3%,"survival, unspecified"
+Astrocytoma,neuro,cur,1388679166,52,0,percentage,over 90%,"survival, unspecified"
+Astrocytoma,neuro,winend,1334203997,42,0,percentage,about 34%,"survival, unspecified"
+Astrocytoma,neuro,winend,1334203997,42,1,percentage,about 70%,"survival, unspecified"
+Astrocytoma,neuro,winend,1334203997,42,2,duration,4 years,"survival, unspecified"
+Astrocytoma,neuro,winend,1334203997,43,0,duration,18 months,"survival, unspecified"
+Astrocytoma,neuro,winend,1334203997,44,0,duration,17 weeks,"survival, unspecified"
+Astrocytoma,neuro,winend,1334203997,44,1,duration,30 weeks,"survival, unspecified"
+Astrocytoma,neuro,winend,1334203997,44,2,duration,37 weeks,"survival, unspecified"
+Astrocytoma,neuro,winend,1334203997,44,3,percentage,under 3%,"survival, unspecified"
+Astrocytoma,neuro,winend,1334203997,52,0,percentage,over 90%,"survival, unspecified"
+Anaplastic astrocytoma,neuro,ref,1311545399,22,0,percentage,23.6%,relative or net survival
+Anaplastic astrocytoma,neuro,ref,1311545399,24,0,duration,three years,other or ambiguous
+Anaplastic astrocytoma,neuro,ref,1311545399,26,0,duration,2–3 years,"survival, unspecified"
+Anaplastic astrocytoma,neuro,cur,1383749572,1,0,percentage,23.6%,"survival, unspecified"
+Anaplastic astrocytoma,neuro,cur,1383749572,38,0,percentage,23.6%,relative or net survival
+Anaplastic astrocytoma,neuro,cur,1383749572,40,0,duration,three years,other or ambiguous
+Anaplastic astrocytoma,neuro,cur,1383749572,42,0,duration,2–3 years,"survival, unspecified"
+Oligodendroglioma,neuro,ref,1332711756,1,0,percentage,74.1%,"survival, unspecified"
+Oligodendroglioma,neuro,ref,1332711756,66,0,percentage,80%,"survival, unspecified"
+Oligodendroglioma,neuro,ref,1332711756,76,0,duration,95 weeks,progression- or event-free survival
+Oligodendroglioma,neuro,ref,1332711756,85,0,duration,17.5 years,"survival, unspecified"
+Oligodendroglioma,neuro,ref,1332711756,88,0,percentage,34%,"survival, unspecified"
+Oligodendroglioma,neuro,ref,1332711756,91,0,percentage,80%,"survival, unspecified"
+Oligodendroglioma,neuro,cur,1380532232,1,0,percentage,74.1%,"survival, unspecified"
+Oligodendroglioma,neuro,cur,1380532232,66,0,percentage,80%,"survival, unspecified"
+Oligodendroglioma,neuro,cur,1380532232,76,0,duration,95 weeks,progression- or event-free survival
+Oligodendroglioma,neuro,cur,1380532232,85,0,duration,17.5 years,"survival, unspecified"
+Oligodendroglioma,neuro,cur,1380532232,88,0,percentage,34%,"survival, unspecified"
+Oligodendroglioma,neuro,cur,1380532232,91,0,percentage,80%,"survival, unspecified"
+Meningioma,neuro,ref,1329248172,1,0,percentage,95%,"survival, unspecified"
+Meningioma,neuro,ref,1329248172,11,0,percentage,fewer than 20%,recurrence or relapse
+Meningioma,neuro,ref,1329248172,81,0,duration,11.9 years,overall survival
+Meningioma,neuro,ref,1329248172,81,1,duration,3.3 years,overall survival
+Meningioma,neuro,ref,1329248172,82,0,duration,11.5 years,progression- or event-free survival
+Meningioma,neuro,ref,1329248172,82,1,duration,2.7 years,progression- or event-free survival
+Meningioma,neuro,cur,1388528272,1,0,percentage,95%,"survival, unspecified"
+Meningioma,neuro,cur,1388528272,11,0,percentage,fewer than 20%,recurrence or relapse
+Meningioma,neuro,cur,1388528272,81,0,duration,11.9 years,overall survival
+Meningioma,neuro,cur,1388528272,81,1,duration,3.3 years,overall survival
+Meningioma,neuro,cur,1388528272,82,0,duration,11.5 years,progression- or event-free survival
+Meningioma,neuro,cur,1388528272,82,1,duration,2.7 years,progression- or event-free survival
+Ependymoma,neuro,ref,1329541409,1,0,percentage,83.9%,"survival, unspecified"
+Ependymoma,neuro,cur,1329541409,1,0,percentage,83.9%,"survival, unspecified"
+Medulloblastoma,neuro,ref,1331762688,1,0,percentage,72.1%,"survival, unspecified"
+Medulloblastoma,neuro,ref,1331762688,10,0,percentage,60%,relative or net survival
+Medulloblastoma,neuro,ref,1331762688,10,1,percentage,52%,relative or net survival
+Medulloblastoma,neuro,ref,1331762688,10,2,percentage,47%,relative or net survival
+Medulloblastoma,neuro,ref,1331762688,64,0,percentage,60%,relative or net survival
+Medulloblastoma,neuro,ref,1331762688,64,1,percentage,52%,relative or net survival
+Medulloblastoma,neuro,ref,1331762688,64,2,percentage,47%,relative or net survival
+Medulloblastoma,neuro,ref,1331762688,66,0,percentage,69%,relative or net survival
+Medulloblastoma,neuro,ref,1331762688,66,1,percentage,72%,relative or net survival
+Medulloblastoma,neuro,ref,1331762688,66,2,percentage,67%,relative or net survival
+Medulloblastoma,neuro,ref,1331762688,67,0,percentage,51%,"survival, unspecified"
+Medulloblastoma,neuro,ref,1331762688,75,0,percentage,85%,"survival, unspecified"
+Medulloblastoma,neuro,ref,1331762688,75,1,percentage,87%,"survival, unspecified"
+Medulloblastoma,neuro,ref,1331762688,76,0,percentage,Around 78%,progression- or event-free survival
+Medulloblastoma,neuro,ref,1331762688,78,0,duration,5 years,"survival, unspecified"
+Medulloblastoma,neuro,ref,1331762688,81,0,percentage,82%,"survival, unspecified"
+Medulloblastoma,neuro,ref,1331762688,81,1,percentage,68%,"survival, unspecified"
+Medulloblastoma,neuro,cur,1381084650,1,0,percentage,72.1%,"survival, unspecified"
+Medulloblastoma,neuro,cur,1381084650,10,0,percentage,60%,relative or net survival
+Medulloblastoma,neuro,cur,1381084650,10,1,percentage,52%,relative or net survival
+Medulloblastoma,neuro,cur,1381084650,10,2,percentage,47%,relative or net survival
+Medulloblastoma,neuro,cur,1381084650,28,0,percentage,25%,other or ambiguous
+Medulloblastoma,neuro,cur,1381084650,31,0,percentage,about 25%,overall survival
+Medulloblastoma,neuro,cur,1381084650,74,0,percentage,60%,relative or net survival
+Medulloblastoma,neuro,cur,1381084650,74,1,percentage,52%,relative or net survival
+Medulloblastoma,neuro,cur,1381084650,74,2,percentage,47%,relative or net survival
+Medulloblastoma,neuro,cur,1381084650,76,0,percentage,69%,relative or net survival
+Medulloblastoma,neuro,cur,1381084650,76,1,percentage,72%,relative or net survival
+Medulloblastoma,neuro,cur,1381084650,76,2,percentage,67%,relative or net survival
+Medulloblastoma,neuro,cur,1381084650,77,0,percentage,51%,"survival, unspecified"
+Medulloblastoma,neuro,cur,1381084650,85,0,percentage,85%,"survival, unspecified"
+Medulloblastoma,neuro,cur,1381084650,85,1,percentage,87%,"survival, unspecified"
+Medulloblastoma,neuro,cur,1381084650,86,0,percentage,Around 78%,progression- or event-free survival
+Medulloblastoma,neuro,cur,1381084650,88,0,duration,5 years,"survival, unspecified"
+Medulloblastoma,neuro,cur,1381084650,91,0,percentage,82%,"survival, unspecified"
+Medulloblastoma,neuro,cur,1381084650,91,1,percentage,68%,"survival, unspecified"
+Brain metastasis,neuro,ref,1332710712,77,0,duration,at least 3 months,life expectancy
+Brain metastasis,neuro,ref,1332710712,88,0,duration,two months,"survival, unspecified"
+Brain metastasis,neuro,ref,1332710712,89,0,duration,up to 13.5 months,"survival, unspecified"
+Brain metastasis,neuro,cur,1379531826,82,0,duration,at least 3 months,life expectancy
+Brain metastasis,neuro,cur,1379531826,93,0,duration,two months,"survival, unspecified"
+Brain metastasis,neuro,cur,1379531826,94,0,duration,up to 13.5 months,"survival, unspecified"
+Brain tumor,neuro,ref,1332880111,1,0,percentage,33%,"survival, unspecified"
+Brain tumor,neuro,ref,1332880111,24,0,percentage,33%,"survival, unspecified"
+Brain tumor,neuro,ref,1332880111,241,0,percentage,about 20 percent,overall survival
+Brain tumor,neuro,ref,1332880111,258,0,duration,15 months,"survival, unspecified"
+Brain tumor,neuro,ref,1332880111,259,0,duration,one year,mortality or death
+Brain tumor,neuro,ref,1332880111,266,0,duration,15–18 months,"survival, unspecified"
+Brain tumor,neuro,ref,1332880111,274,0,duration,up to 16.7 years,"survival, unspecified"
+Brain tumor,neuro,ref,1332880111,288,0,percentage,30%,mortality or death
+Brain tumor,neuro,ref,1332880111,295,0,percentage,74%,"survival, unspecified"
+Brain tumor,neuro,cur,1388304525,1,0,percentage,33%,"survival, unspecified"
+Brain tumor,neuro,cur,1388304525,24,0,percentage,33%,"survival, unspecified"
+Brain tumor,neuro,cur,1388304525,241,0,percentage,about 20 percent,overall survival
+Brain tumor,neuro,cur,1388304525,258,0,duration,15 months,"survival, unspecified"
+Brain tumor,neuro,cur,1388304525,259,0,duration,one year,mortality or death
+Brain tumor,neuro,cur,1388304525,266,0,duration,15–18 months,"survival, unspecified"
+Brain tumor,neuro,cur,1388304525,274,0,duration,up to 16.7 years,"survival, unspecified"
+Brain tumor,neuro,cur,1388304525,288,0,percentage,30%,mortality or death
+Brain tumor,neuro,cur,1388304525,295,0,percentage,74%,"survival, unspecified"
+Brain tumor,neuro,winend,1334296221,1,0,percentage,33%,"survival, unspecified"
+Brain tumor,neuro,winend,1334296221,24,0,percentage,33%,"survival, unspecified"
+Brain tumor,neuro,winend,1334296221,241,0,percentage,about 20 percent,overall survival
+Brain tumor,neuro,winend,1334296221,258,0,duration,15 months,"survival, unspecified"
+Brain tumor,neuro,winend,1334296221,259,0,duration,one year,mortality or death
+Brain tumor,neuro,winend,1334296221,266,0,duration,15–18 months,"survival, unspecified"
+Brain tumor,neuro,winend,1334296221,274,0,duration,up to 16.7 years,"survival, unspecified"
+Brain tumor,neuro,winend,1334296221,288,0,percentage,30%,mortality or death
+Brain tumor,neuro,winend,1334296221,295,0,percentage,74%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,1,0,percentage,92%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,1,1,percentage,66%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,24,0,percentage,over 90%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,137,0,proportion,a third,recurrence or relapse
+Breast cancer,other,ref,1332709539,149,0,proportion,a third,mortality or death
+Breast cancer,other,ref,1332709539,159,0,percentage,7%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,192,0,percentage,more than 90%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,194,0,percentage,66%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,196,0,percentage,92%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,197,0,percentage,100%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,198,0,percentage,33%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,200,0,percentage,78%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,200,1,percentage,92%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,200,2,percentage,15%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,202,0,percentage,40%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,202,1,percentage,22%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,245,0,percentage,2.3%,mortality or death
+Breast cancer,other,ref,1332709539,245,1,percentage,4.2%,mortality or death
+Breast cancer,other,ref,1332709539,245,2,percentage,7.6%,mortality or death
+Breast cancer,other,ref,1332709539,361,0,percentage,10%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,361,1,percentage,50%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,373,0,percentage,15–20%,mortality or death
+Breast cancer,other,ref,1332709539,388,0,percentage,81%,"survival, unspecified"
+Breast cancer,other,ref,1332709539,388,1,percentage,92%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,1,0,percentage,92%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,1,1,percentage,66%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,25,0,percentage,over 90%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,139,0,proportion,a third,recurrence or relapse
+Breast cancer,other,cur,1387728470,151,0,proportion,a third,mortality or death
+Breast cancer,other,cur,1387728470,161,0,percentage,7%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,195,0,percentage,more than 90%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,197,0,percentage,66%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,199,0,percentage,92%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,200,0,percentage,100%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,201,0,percentage,33%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,203,0,percentage,78%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,203,1,percentage,92%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,203,2,percentage,15%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,205,0,percentage,40%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,205,1,percentage,22%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,253,0,percentage,2.3%,mortality or death
+Breast cancer,other,cur,1387728470,253,1,percentage,4.2%,mortality or death
+Breast cancer,other,cur,1387728470,253,2,percentage,7.6%,mortality or death
+Breast cancer,other,cur,1387728470,370,0,percentage,10%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,370,1,percentage,50%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,382,0,percentage,15–20%,mortality or death
+Breast cancer,other,cur,1387728470,397,0,percentage,81%,"survival, unspecified"
+Breast cancer,other,cur,1387728470,397,1,percentage,92%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,1,0,percentage,92%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,1,1,percentage,66%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,24,0,percentage,over 90%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,137,0,proportion,a third,recurrence or relapse
+Breast cancer,other,winend,1334828483,149,0,proportion,a third,mortality or death
+Breast cancer,other,winend,1334828483,159,0,percentage,7%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,192,0,percentage,more than 90%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,194,0,percentage,66%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,196,0,percentage,92%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,197,0,percentage,100%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,198,0,percentage,33%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,200,0,percentage,78%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,200,1,percentage,92%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,200,2,percentage,15%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,202,0,percentage,40%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,202,1,percentage,22%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,245,0,percentage,2.3%,mortality or death
+Breast cancer,other,winend,1334828483,245,1,percentage,4.2%,mortality or death
+Breast cancer,other,winend,1334828483,245,2,percentage,7.6%,mortality or death
+Breast cancer,other,winend,1334828483,361,0,percentage,10%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,361,1,percentage,50%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,373,0,percentage,15–20%,mortality or death
+Breast cancer,other,winend,1334828483,388,0,percentage,81%,"survival, unspecified"
+Breast cancer,other,winend,1334828483,388,1,percentage,92%,"survival, unspecified"
+Prostate cancer,other,ref,1333307646,1,0,percentage,30 to 99%,"survival, unspecified"
+Prostate cancer,other,ref,1333307646,19,0,percentage,99%,"survival, unspecified"
+Prostate cancer,other,ref,1333307646,20,0,percentage,30–40%,"survival, unspecified"
+Prostate cancer,other,ref,1333307646,53,0,duration,less than 10 years,life expectancy
+Prostate cancer,other,ref,1333307646,189,0,percentage,99%,"survival, unspecified"
+Prostate cancer,other,ref,1333307646,189,1,duration,10 years,"survival, unspecified"
+Prostate cancer,other,ref,1333307646,190,0,percentage,around 15%,"survival, unspecified"
+Prostate cancer,other,ref,1333307646,190,1,percentage,60–80%,"survival, unspecified"
+Prostate cancer,other,ref,1333307646,191,0,percentage,around 5%,"survival, unspecified"
+Prostate cancer,other,ref,1333307646,191,1,percentage,30–40%,"survival, unspecified"
+Prostate cancer,other,ref,1333307646,231,0,percentage,more than 40%,mortality or death
+Prostate cancer,other,cur,1382734472,1,0,percentage,30 to 99%,"survival, unspecified"
+Prostate cancer,other,cur,1382734472,19,0,percentage,99%,"survival, unspecified"
+Prostate cancer,other,cur,1382734472,20,0,percentage,30–40%,"survival, unspecified"
+Prostate cancer,other,cur,1382734472,53,0,duration,less than 10 years,life expectancy
+Prostate cancer,other,cur,1382734472,191,0,percentage,99%,"survival, unspecified"
+Prostate cancer,other,cur,1382734472,191,1,duration,10 years,"survival, unspecified"
+Prostate cancer,other,cur,1382734472,192,0,percentage,around 15%,"survival, unspecified"
+Prostate cancer,other,cur,1382734472,192,1,percentage,60–80%,"survival, unspecified"
+Prostate cancer,other,cur,1382734472,193,0,percentage,around 5%,"survival, unspecified"
+Prostate cancer,other,cur,1382734472,193,1,percentage,30–40%,"survival, unspecified"
+Prostate cancer,other,cur,1382734472,235,0,percentage,more than 40%,mortality or death
+Lung cancer,other,ref,1333899306,1,0,percentage,10 to 20%,"survival, unspecified"
+Lung cancer,other,ref,1333899306,17,0,percentage,around 20%,"survival, unspecified"
+Lung cancer,other,ref,1333899306,17,1,duration,five years,"survival, unspecified"
+Lung cancer,other,ref,1333899306,180,0,percentage,up to 80%,cure or remission
+Lung cancer,other,ref,1333899306,187,0,duration,around 2 months,life expectancy
+Lung cancer,other,ref,1333899306,238,0,duration,five years,"survival, unspecified"
+Lung cancer,other,ref,1333899306,250,0,percentage,Around 19%,"survival, unspecified"
+Lung cancer,other,ref,1333899306,250,1,duration,five years,"survival, unspecified"
+Lung cancer,other,ref,1333899306,251,0,percentage,97%,"survival, unspecified"
+Lung cancer,other,ref,1333899306,251,1,percentage,92%,"survival, unspecified"
+Lung cancer,other,ref,1333899306,252,0,percentage,10%,"survival, unspecified"
+Lung cancer,other,ref,1333899306,252,1,percentage,0%,"survival, unspecified"
+Lung cancer,other,ref,1333899306,253,0,percentage,22%,"survival, unspecified"
+Lung cancer,other,ref,1333899306,253,1,percentage,16%,"survival, unspecified"
+Lung cancer,other,ref,1333899306,255,0,percentage,33%,"survival, unspecified"
+Lung cancer,other,ref,1333899306,255,1,percentage,20%,"survival, unspecified"
+Lung cancer,other,ref,1333899306,256,0,percentage,10–15%,"survival, unspecified"
+Lung cancer,other,ref,1333899306,256,1,duration,five years,"survival, unspecified"
+Lung cancer,other,ref,1333899306,258,0,duration,12–20 months,"survival, unspecified"
+Lung cancer,other,ref,1333899306,258,1,duration,around 12 months,"survival, unspecified"
+Lung cancer,other,ref,1333899306,259,0,duration,3–4 months,"survival, unspecified"
+Lung cancer,other,ref,1333899306,260,0,percentage,50%,cure or remission
+Lung cancer,other,ref,1333899306,381,0,percentage,up to 80%,mortality or death
+Lung cancer,other,cur,1387383661,1,0,percentage,10 to 20%,"survival, unspecified"
+Lung cancer,other,cur,1387383661,17,0,percentage,around 20%,"survival, unspecified"
+Lung cancer,other,cur,1387383661,17,1,duration,five years,"survival, unspecified"
+Lung cancer,other,cur,1387383661,180,0,percentage,up to 80%,cure or remission
+Lung cancer,other,cur,1387383661,187,0,duration,around 2 months,life expectancy
+Lung cancer,other,cur,1387383661,238,0,duration,five years,"survival, unspecified"
+Lung cancer,other,cur,1387383661,250,0,percentage,Around 19%,"survival, unspecified"
+Lung cancer,other,cur,1387383661,250,1,duration,five years,"survival, unspecified"
+Lung cancer,other,cur,1387383661,251,0,percentage,97%,"survival, unspecified"
+Lung cancer,other,cur,1387383661,251,1,percentage,92%,"survival, unspecified"
+Lung cancer,other,cur,1387383661,252,0,percentage,10%,"survival, unspecified"
+Lung cancer,other,cur,1387383661,252,1,percentage,0%,"survival, unspecified"
+Lung cancer,other,cur,1387383661,253,0,percentage,22%,"survival, unspecified"
+Lung cancer,other,cur,1387383661,253,1,percentage,16%,"survival, unspecified"
+Lung cancer,other,cur,1387383661,255,0,percentage,33%,"survival, unspecified"
+Lung cancer,other,cur,1387383661,255,1,percentage,20%,"survival, unspecified"
+Lung cancer,other,cur,1387383661,256,0,percentage,10–15%,"survival, unspecified"
+Lung cancer,other,cur,1387383661,256,1,duration,five years,"survival, unspecified"
+Lung cancer,other,cur,1387383661,258,0,duration,12–20 months,"survival, unspecified"
+Lung cancer,other,cur,1387383661,258,1,duration,around 12 months,"survival, unspecified"
+Lung cancer,other,cur,1387383661,259,0,duration,3–4 months,"survival, unspecified"
+Lung cancer,other,cur,1387383661,260,0,percentage,50%,cure or remission
+Lung cancer,other,cur,1387383661,386,0,percentage,up to 80%,mortality or death
+Colorectal cancer,other,ref,1331805534,1,0,percentage,65%,"survival, unspecified"
+Colorectal cancer,other,ref,1331805534,22,0,percentage,around 65%,"survival, unspecified"
+Colorectal cancer,other,ref,1331805534,201,0,percentage,up to 25%,mortality or death
+Colorectal cancer,other,ref,1331805534,219,0,duration,less than 10 years,life expectancy
+Colorectal cancer,other,ref,1331805534,312,0,duration,3 years,recurrence or relapse
+Colorectal cancer,other,ref,1331805534,318,0,duration,3-year,progression- or event-free survival
+Colorectal cancer,other,ref,1331805534,321,0,percentage,5%,recurrence or relapse
+Colorectal cancer,other,ref,1331805534,321,1,percentage,12%,recurrence or relapse
+Colorectal cancer,other,ref,1331805534,321,2,percentage,33%,recurrence or relapse
+Colorectal cancer,other,ref,1331805534,323,0,percentage,9%,recurrence or relapse
+Colorectal cancer,other,ref,1331805534,327,0,percentage,less than 60%,"survival, unspecified"
+Colorectal cancer,other,ref,1331805534,328,0,proportion,a third,mortality or death
+Colorectal cancer,other,ref,1331805534,331,0,percentage,100%,"survival, unspecified"
+Colorectal cancer,other,ref,1331805534,331,1,percentage,approximately 90%,"survival, unspecified"
+Colorectal cancer,other,ref,1331805534,332,0,percentage,approximately 70%,"survival, unspecified"
+Colorectal cancer,other,ref,1331805534,333,0,percentage,approximately 40%,"survival, unspecified"
+Colorectal cancer,other,ref,1331805534,333,1,percentage,<5 percent,"survival, unspecified"
+Colorectal cancer,other,ref,1331805534,333,2,percentage,31 percent,"survival, unspecified"
+Colorectal cancer,other,ref,1331805534,334,0,percentage,90%,overall survival
+Colorectal cancer,other,ref,1331805534,334,1,percentage,86%,overall survival
+Colorectal cancer,other,ref,1331805534,334,2,percentage,78%,overall survival
+Colorectal cancer,other,ref,1331805534,350,0,percentage,about 20%,mortality or death
+Colorectal cancer,other,ref,1331805534,350,1,percentage,about 40%,mortality or death
+Colorectal cancer,other,cur,1383115743,1,0,percentage,65%,"survival, unspecified"
+Colorectal cancer,other,cur,1383115743,18,0,percentage,approximately 65.4%,"survival, unspecified"
+Colorectal cancer,other,cur,1383115743,200,0,percentage,up to 25%,mortality or death
+Colorectal cancer,other,cur,1383115743,220,0,duration,less than 10 years,life expectancy
+Colorectal cancer,other,cur,1383115743,316,0,duration,3 years,recurrence or relapse
+Colorectal cancer,other,cur,1383115743,322,0,duration,3-year,progression- or event-free survival
+Colorectal cancer,other,cur,1383115743,325,0,percentage,5%,recurrence or relapse
+Colorectal cancer,other,cur,1383115743,325,1,percentage,12%,recurrence or relapse
+Colorectal cancer,other,cur,1383115743,325,2,percentage,33%,recurrence or relapse
+Colorectal cancer,other,cur,1383115743,327,0,percentage,9%,recurrence or relapse
+Colorectal cancer,other,cur,1383115743,331,0,percentage,less than 60%,"survival, unspecified"
+Colorectal cancer,other,cur,1383115743,332,0,proportion,a third,mortality or death
+Colorectal cancer,other,cur,1383115743,335,0,percentage,100%,"survival, unspecified"
+Colorectal cancer,other,cur,1383115743,336,0,percentage,approximately 90%,"survival, unspecified"
+Colorectal cancer,other,cur,1383115743,337,0,percentage,approximately 70%,"survival, unspecified"
+Colorectal cancer,other,cur,1383115743,338,0,percentage,approximately 40%,"survival, unspecified"
+Colorectal cancer,other,cur,1383115743,339,0,percentage,<5%,"survival, unspecified"
+Colorectal cancer,other,cur,1383115743,339,1,percentage,31%,"survival, unspecified"
+Colorectal cancer,other,cur,1383115743,340,0,percentage,90%,overall survival
+Colorectal cancer,other,cur,1383115743,340,1,percentage,86%,overall survival
+Colorectal cancer,other,cur,1383115743,340,2,percentage,78%,overall survival
+Colorectal cancer,other,cur,1383115743,359,0,percentage,about 20%,mortality or death
+Colorectal cancer,other,cur,1383115743,359,1,percentage,about 40%,mortality or death
+Colorectal cancer,other,winend,1334846041,1,0,percentage,65%,"survival, unspecified"
+Colorectal cancer,other,winend,1334846041,22,0,percentage,around 65%,"survival, unspecified"
+Colorectal cancer,other,winend,1334846041,201,0,percentage,up to 25%,mortality or death
+Colorectal cancer,other,winend,1334846041,219,0,duration,less than 10 years,life expectancy
+Colorectal cancer,other,winend,1334846041,312,0,duration,3 years,recurrence or relapse
+Colorectal cancer,other,winend,1334846041,318,0,duration,3-year,progression- or event-free survival
+Colorectal cancer,other,winend,1334846041,321,0,percentage,5%,recurrence or relapse
+Colorectal cancer,other,winend,1334846041,321,1,percentage,12%,recurrence or relapse
+Colorectal cancer,other,winend,1334846041,321,2,percentage,33%,recurrence or relapse
+Colorectal cancer,other,winend,1334846041,323,0,percentage,9%,recurrence or relapse
+Colorectal cancer,other,winend,1334846041,327,0,percentage,less than 60%,"survival, unspecified"
+Colorectal cancer,other,winend,1334846041,328,0,proportion,a third,mortality or death
+Colorectal cancer,other,winend,1334846041,331,0,percentage,100%,"survival, unspecified"
+Colorectal cancer,other,winend,1334846041,331,1,percentage,approximately 90%,"survival, unspecified"
+Colorectal cancer,other,winend,1334846041,332,0,percentage,approximately 70%,"survival, unspecified"
+Colorectal cancer,other,winend,1334846041,333,0,percentage,approximately 40%,"survival, unspecified"
+Colorectal cancer,other,winend,1334846041,333,1,percentage,<5 percent,"survival, unspecified"
+Colorectal cancer,other,winend,1334846041,333,2,percentage,31 percent,"survival, unspecified"
+Colorectal cancer,other,winend,1334846041,334,0,percentage,90%,overall survival
+Colorectal cancer,other,winend,1334846041,334,1,percentage,86%,overall survival
+Colorectal cancer,other,winend,1334846041,334,2,percentage,78%,overall survival
+Colorectal cancer,other,winend,1334846041,352,0,percentage,about 20%,mortality or death
+Colorectal cancer,other,winend,1334846041,352,1,percentage,about 40%,mortality or death
+Pancreatic cancer,other,ref,1333771022,1,0,percentage,13%,"survival, unspecified"
+Pancreatic cancer,other,ref,1333771022,33,0,percentage,9%,"survival, unspecified"
+Pancreatic cancer,other,ref,1333771022,33,1,percentage,13%,"survival, unspecified"
+Pancreatic cancer,other,ref,1333771022,34,0,percentage,about 20%,"survival, unspecified"
+Pancreatic cancer,other,ref,1333771022,35,0,percentage,65%,"survival, unspecified"
+Pancreatic cancer,other,ref,1333771022,268,0,duration,five-week,"survival, unspecified"
+Pancreatic cancer,other,ref,1333771022,334,0,percentage,16%,"survival, unspecified"
+Pancreatic cancer,other,ref,1333771022,336,0,percentage,2%,"survival, unspecified"
+Pancreatic cancer,other,ref,1333771022,336,1,percentage,4%,"survival, unspecified"
+Pancreatic cancer,other,ref,1333771022,337,0,percentage,about 20%,"survival, unspecified"
+Pancreatic cancer,other,ref,1333771022,370,0,duration,18 days,"survival, unspecified"
+Pancreatic cancer,other,ref,1333771022,381,0,percentage,about 25%,"survival, unspecified"
+Pancreatic cancer,other,ref,1333771022,383,0,percentage,less than 4%,mortality or death
+Pancreatic cancer,other,ref,1333771022,385,0,percentage,1%,mortality or death
+Pancreatic cancer,other,cur,1385091259,1,0,percentage,14%,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,33,0,percentage,9%,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,33,1,percentage,14%,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,34,0,percentage,about 20%,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,35,0,percentage,65%,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,238,0,duration,five-week,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,267,0,duration,7.4 months,progression- or event-free survival
+Pancreatic cancer,other,cur,1385091259,267,1,duration,3.8 months,progression- or event-free survival
+Pancreatic cancer,other,cur,1385091259,270,0,percentage,3%,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,275,0,duration,13.2 months,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,275,1,duration,6.7 months,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,329,0,percentage,16%,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,331,0,percentage,2%,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,331,1,percentage,4%,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,332,0,percentage,about 20%,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,366,0,duration,18 days,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,377,0,percentage,about 25%,"survival, unspecified"
+Pancreatic cancer,other,cur,1385091259,379,0,percentage,less than 4%,mortality or death
+Pancreatic cancer,other,cur,1385091259,381,0,percentage,1%,mortality or death
+Pancreatic cancer,other,winend,1334924652,1,0,percentage,13%,"survival, unspecified"
+Pancreatic cancer,other,winend,1334924652,33,0,percentage,9%,"survival, unspecified"
+Pancreatic cancer,other,winend,1334924652,33,1,percentage,13%,"survival, unspecified"
+Pancreatic cancer,other,winend,1334924652,34,0,percentage,about 20%,"survival, unspecified"
+Pancreatic cancer,other,winend,1334924652,35,0,percentage,65%,"survival, unspecified"
+Pancreatic cancer,other,winend,1334924652,268,0,duration,five-week,"survival, unspecified"
+Pancreatic cancer,other,winend,1334924652,334,0,percentage,16%,"survival, unspecified"
+Pancreatic cancer,other,winend,1334924652,336,0,percentage,2%,"survival, unspecified"
+Pancreatic cancer,other,winend,1334924652,336,1,percentage,4%,"survival, unspecified"
+Pancreatic cancer,other,winend,1334924652,337,0,percentage,about 20%,"survival, unspecified"
+Pancreatic cancer,other,winend,1334924652,370,0,duration,18 days,"survival, unspecified"
+Pancreatic cancer,other,winend,1334924652,381,0,percentage,about 25%,"survival, unspecified"
+Pancreatic cancer,other,winend,1334924652,383,0,percentage,less than 4%,mortality or death
+Pancreatic cancer,other,winend,1334924652,385,0,percentage,1%,mortality or death
+Melanoma,other,ref,1331707543,1,0,percentage,100%,"survival, unspecified"
+Melanoma,other,ref,1331707543,1,1,percentage,35%,"survival, unspecified"
+Melanoma,other,ref,1331707543,20,0,percentage,100%,"survival, unspecified"
+Melanoma,other,ref,1331707543,20,1,percentage,76%,"survival, unspecified"
+Melanoma,other,ref,1331707543,311,0,percentage,77%,cure or remission
+Melanoma,other,ref,1331707543,311,1,percentage,98.0%,cure or remission
+Melanoma,other,ref,1331707543,317,0,percentage,97%,"survival, unspecified"
+Melanoma,other,ref,1331707543,328,0,percentage,3%,"survival, unspecified"
+Melanoma,other,ref,1331707543,363,0,percentage,21%,progression- or event-free survival
+Melanoma,other,ref,1331707543,376,0,percentage,up to 50%,recurrence or relapse
+Melanoma,other,ref,1331707543,382,0,percentage,77%,cure or remission
+Melanoma,other,ref,1331707543,382,1,percentage,95%,cure or remission
+Melanoma,other,ref,1331707543,412,0,percentage,34.6%,"survival, unspecified"
+Melanoma,other,ref,1331707543,481,0,percentage,41%,progression- or event-free survival
+Melanoma,other,ref,1331707543,481,1,percentage,9%,progression- or event-free survival
+Melanoma,other,ref,1331707543,481,2,duration,5.8 months,progression- or event-free survival
+Melanoma,other,ref,1331707543,487,0,duration,6.4 to 10 months,"survival, unspecified"
+Melanoma,other,ref,1331707543,488,0,percentage,25%,"survival, unspecified"
+Melanoma,other,ref,1331707543,488,1,percentage,44%,"survival, unspecified"
+Melanoma,other,ref,1331707543,488,2,percentage,46%,"survival, unspecified"
+Melanoma,other,ref,1331707543,493,0,duration,11 months,"survival, unspecified"
+Melanoma,other,ref,1331707543,493,1,duration,9 months,"survival, unspecified"
+Melanoma,other,ref,1331707543,501,0,duration,4.4 months,"survival, unspecified"
+Melanoma,other,cur,1385073054,1,0,percentage,100%,"survival, unspecified"
+Melanoma,other,cur,1385073054,1,1,percentage,35%,"survival, unspecified"
+Melanoma,other,cur,1385073054,20,0,percentage,100%,"survival, unspecified"
+Melanoma,other,cur,1385073054,20,1,percentage,76%,"survival, unspecified"
+Melanoma,other,cur,1385073054,310,0,percentage,77%,cure or remission
+Melanoma,other,cur,1385073054,310,1,percentage,98.0%,cure or remission
+Melanoma,other,cur,1385073054,316,0,percentage,97%,"survival, unspecified"
+Melanoma,other,cur,1385073054,327,0,percentage,3%,"survival, unspecified"
+Melanoma,other,cur,1385073054,362,0,percentage,21%,progression- or event-free survival
+Melanoma,other,cur,1385073054,375,0,percentage,up to 50%,recurrence or relapse
+Melanoma,other,cur,1385073054,381,0,percentage,77%,cure or remission
+Melanoma,other,cur,1385073054,381,1,percentage,95%,cure or remission
+Melanoma,other,cur,1385073054,411,0,percentage,34.6%,"survival, unspecified"
+Melanoma,other,cur,1385073054,480,0,percentage,41%,progression- or event-free survival
+Melanoma,other,cur,1385073054,480,1,percentage,9%,progression- or event-free survival
+Melanoma,other,cur,1385073054,480,2,duration,5.8 months,progression- or event-free survival
+Melanoma,other,cur,1385073054,486,0,duration,6.4 to 10 months,"survival, unspecified"
+Melanoma,other,cur,1385073054,487,0,percentage,25%,"survival, unspecified"
+Melanoma,other,cur,1385073054,487,1,percentage,44%,"survival, unspecified"
+Melanoma,other,cur,1385073054,487,2,percentage,46%,"survival, unspecified"
+Melanoma,other,cur,1385073054,492,0,duration,11 months,"survival, unspecified"
+Melanoma,other,cur,1385073054,492,1,duration,9 months,"survival, unspecified"
+Melanoma,other,cur,1385073054,500,0,duration,4.4 months,"survival, unspecified"
+Melanoma,other,winend,1334277594,1,0,percentage,100%,"survival, unspecified"
+Melanoma,other,winend,1334277594,1,1,percentage,35%,"survival, unspecified"
+Melanoma,other,winend,1334277594,20,0,percentage,100%,"survival, unspecified"
+Melanoma,other,winend,1334277594,20,1,percentage,76%,"survival, unspecified"
+Melanoma,other,winend,1334277594,311,0,percentage,77%,cure or remission
+Melanoma,other,winend,1334277594,311,1,percentage,98.0%,cure or remission
+Melanoma,other,winend,1334277594,317,0,percentage,97%,"survival, unspecified"
+Melanoma,other,winend,1334277594,328,0,percentage,3%,"survival, unspecified"
+Melanoma,other,winend,1334277594,363,0,percentage,21%,progression- or event-free survival
+Melanoma,other,winend,1334277594,376,0,percentage,up to 50%,recurrence or relapse
+Melanoma,other,winend,1334277594,382,0,percentage,77%,cure or remission
+Melanoma,other,winend,1334277594,382,1,percentage,95%,cure or remission
+Melanoma,other,winend,1334277594,412,0,percentage,34.6%,"survival, unspecified"
+Melanoma,other,winend,1334277594,481,0,percentage,41%,progression- or event-free survival
+Melanoma,other,winend,1334277594,481,1,percentage,9%,progression- or event-free survival
+Melanoma,other,winend,1334277594,481,2,duration,5.8 months,progression- or event-free survival
+Melanoma,other,winend,1334277594,487,0,duration,6.4 to 10 months,"survival, unspecified"
+Melanoma,other,winend,1334277594,488,0,percentage,25%,"survival, unspecified"
+Melanoma,other,winend,1334277594,488,1,percentage,44%,"survival, unspecified"
+Melanoma,other,winend,1334277594,488,2,percentage,46%,"survival, unspecified"
+Melanoma,other,winend,1334277594,493,0,duration,11 months,"survival, unspecified"
+Melanoma,other,winend,1334277594,493,1,duration,9 months,"survival, unspecified"
+Melanoma,other,winend,1334277594,501,0,duration,4.4 months,"survival, unspecified"
+Acute myeloid leukemia,other,ref,1332829633,1,0,percentage,~33%,"survival, unspecified"
+Acute myeloid leukemia,other,ref,1332829633,21,0,percentage,about 35%,"survival, unspecified"
+Acute myeloid leukemia,other,ref,1332829633,21,1,percentage,10%,"survival, unspecified"
+Acute myeloid leukemia,other,ref,1332829633,22,0,duration,five to ten months,"survival, unspecified"
+Acute myeloid leukemia,other,ref,1332829633,134,0,percentage,60%,cure or remission
+Acute myeloid leukemia,other,ref,1332829633,134,1,percentage,80%,cure or remission
+Acute myeloid leukemia,other,ref,1332829633,134,2,percentage,33%,cure or remission
+Acute myeloid leukemia,other,ref,1332829633,134,3,percentage,60%,cure or remission
+Acute myeloid leukemia,other,ref,1332829633,175,0,duration,8.5 months,"survival, unspecified"
+Acute myeloid leukemia,other,ref,1332829633,175,1,percentage,24%,"survival, unspecified"
+Acute myeloid leukemia,other,ref,1332829633,176,0,duration,65 years,other or ambiguous
+Acute myeloid leukemia,other,ref,1332829633,177,0,percentage,20 to 45%,cure or remission
+Acute myeloid leukemia,other,ref,1332829633,180,0,percentage,≥80%,"survival, unspecified"
+Acute myeloid leukemia,other,cur,1386524030,1,0,percentage,~33%,"survival, unspecified"
+Acute myeloid leukemia,other,cur,1386524030,21,0,percentage,about 35%,"survival, unspecified"
+Acute myeloid leukemia,other,cur,1386524030,21,1,percentage,10%,"survival, unspecified"
+Acute myeloid leukemia,other,cur,1386524030,22,0,duration,five to ten months,"survival, unspecified"
+Acute myeloid leukemia,other,cur,1386524030,153,0,percentage,60%,cure or remission
+Acute myeloid leukemia,other,cur,1386524030,153,1,percentage,80%,cure or remission
+Acute myeloid leukemia,other,cur,1386524030,153,2,percentage,33%,cure or remission
+Acute myeloid leukemia,other,cur,1386524030,153,3,percentage,60%,cure or remission
+Acute myeloid leukemia,other,cur,1386524030,206,0,duration,8.5 months,"survival, unspecified"
+Acute myeloid leukemia,other,cur,1386524030,206,1,percentage,24%,"survival, unspecified"
+Acute myeloid leukemia,other,cur,1386524030,207,0,duration,65 years,other or ambiguous
+Acute myeloid leukemia,other,cur,1386524030,208,0,percentage,20 to 45%,cure or remission
+Acute myeloid leukemia,other,cur,1386524030,211,0,percentage,≥80%,"survival, unspecified"
+Hodgkin lymphoma,other,ref,1331806616,1,0,percentage,89%,"survival, unspecified"
+Hodgkin lymphoma,other,ref,1331806616,16,0,percentage,89%,"survival, unspecified"
+Hodgkin lymphoma,other,ref,1331806616,17,0,percentage,97%,"survival, unspecified"
+Hodgkin lymphoma,other,ref,1331806616,19,0,percentage,4.2%,mortality or death
+Hodgkin lymphoma,other,ref,1331806616,116,0,percentage,approximately 10–15%,cure or remission
+Hodgkin lymphoma,other,ref,1331806616,154,0,percentage,98%,progression- or event-free survival
+Hodgkin lymphoma,other,ref,1331806616,154,1,percentage,at least 85%,progression- or event-free survival
+Hodgkin lymphoma,other,cur,1387966998,1,0,percentage,89%,"survival, unspecified"
+Hodgkin lymphoma,other,cur,1387966998,16,0,percentage,89%,"survival, unspecified"
+Hodgkin lymphoma,other,cur,1387966998,17,0,percentage,97%,"survival, unspecified"
+Hodgkin lymphoma,other,cur,1387966998,19,0,percentage,4.2%,mortality or death
+Hodgkin lymphoma,other,cur,1387966998,116,0,percentage,approximately 10–15%,cure or remission
+Hodgkin lymphoma,other,cur,1387966998,153,0,percentage,98%,progression- or event-free survival
+Hodgkin lymphoma,other,cur,1387966998,153,1,percentage,at least 85%,progression- or event-free survival

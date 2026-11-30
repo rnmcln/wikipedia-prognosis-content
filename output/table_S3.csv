@@ -1,18 +1,10 @@
-Article,Current revision (date),Survival figures (Jan / Nov),U1 (Jan / Nov),U2a (Jan / Nov)
-Glioblastoma,1387617887 (2026-11-24),27 / 27,Yes / Yes,Yes / Yes
-Brain tumor,1388304525 (2026-11-27),9 / 9,No / No,No / No
-Meningioma,1388528272 (2026-11-28),6 / 6,No / No,No / No
-Astrocytoma,1388679166 (2026-11-29),9 / 9,No / No,No / No
-Medulloblastoma,1381084650 (2026-10-19),17 / 19,No / No,Yes / Yes
-Oligodendroglioma,1380532232 (2026-10-16),6 / 6,No / No,Yes / Yes
-Ependymoma,1329541409 (2025-12-26),1 / 1,No / No,No / No
-Brain metastasis,1379531826 (2026-10-10),3 / 3,Yes / Yes,No / No
-Anaplastic astrocytoma,1383749572 (2026-11-04),3 / 4,No / No,No / No
-Pancreatic cancer,1385091259 (2026-11-11),14 / 19,Yes / Yes,No / No
-Colorectal cancer,1383115743 (2026-11-01),23 / 23,Yes / Yes,No / Yes
-Melanoma,1385073054 (2026-11-11),23 / 23,No / No,Yes / Yes
-Prostate cancer,1382734472 (2026-10-30),11 / 11,Yes / Yes,No / No
-Hodgkin lymphoma,1387966998 (2026-11-26),7 / 7,No / No,No / No
-Acute myeloid leukemia,1386524030 (2026-11-19),13 / 13,No / No,Yes / Yes
-Lung cancer,1387383661 (2026-11-23),23 / 23,Yes / Yes,No / No
-Breast cancer,1387728470 (2026-11-25),24 / 24,Yes / Yes,No / No
+Statements,n,Geography,Clinical subgroup,Period,Time origin,Neither geography nor period,Citation,Endpoint specified,All four profile components
+"Neuro-oncology, lead or infobox",11,2 / 2 / 2,6 / 7 / 7,0 / 0 / 0,1 / 2 / 3,9 / 9 / 9,11 / 11 / 11,2,0 / 0 / 0
+"Neuro-oncology, remaining article",39,3 / 9 / 11,32 / 38 / 39,11 / 17 / 23,3 / 6 / 11,26 / 18 / 13,24 / 31 / 39,12,1 / 4 / 7
+"Neuro-oncology, all",50,5 / 11 / 13,38 / 45 / 46,11 / 17 / 23,4 / 8 / 14,35 / 27 / 22,35 / 42 / 50,14,1 / 4 / 7
+"Comparator, lead or infobox",22,13 / 16 / 18,12 / 15 / 15,6 / 8 / 11,2 / 4 / 5,8 / 5 / 4,20 / 20 / 20,1,1 / 1 / 1
+"Comparator, remaining article",72,14 / 20 / 31,52 / 61 / 68,12 / 18 / 25,10 / 15 / 21,51 / 41 / 28,50 / 62 / 71,30,2 / 4 / 7
+"Comparator, all",94,27 / 36 / 49,64 / 76 / 83,18 / 26 / 36,12 / 19 / 26,59 / 46 / 32,70 / 82 / 91,31,3 / 5 / 8
+"All, lead or infobox",33,15 / 18 / 20,18 / 22 / 22,6 / 8 / 11,3 / 6 / 8,17 / 14 / 13,31 / 31 / 31,3,1 / 1 / 1
+"All, remaining article",111,17 / 29 / 42,84 / 99 / 107,23 / 35 / 48,13 / 21 / 32,77 / 59 / 41,74 / 93 / 110,42,3 / 8 / 14
+"All, all",144,32 / 47 / 62,102 / 121 / 129,29 / 43 / 59,16 / 27 / 40,94 / 73 / 54,105 / 124 / 141,45,4 / 9 / 15

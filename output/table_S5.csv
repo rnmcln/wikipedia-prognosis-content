@@ -1,0 +1,16 @@
+Article,Location,Estimate,Endpoint,Statement,Source years,Source types
+Glioblastoma,infobox,~12 months,life expectancy,Prognosis: Life expectancy ~12 months with treatment (5 year survival <10%),2014 | 2019,book or chapter | registry or statistics resource
+Glioblastoma,infobox,<10%,"survival, unspecified",Prognosis: Life expectancy ~12 months with treatment (5 year survival <10%),2014 | 2019,book or chapter | registry or statistics resource
+Glioblastoma,lead,10–13 months,"survival, unspecified","The typical duration of survival following diagnosis is 10–13 months, with fewer than 5–10% of people surviving longer than five years.",2009 | 2019 | 2022,clinical trial | other journal article | registry or statistics resource
+Glioblastoma,lead,fewer than 5–10%,"survival, unspecified","The typical duration of survival following diagnosis is 10–13 months, with fewer than 5–10% of people surviving longer than five years.",2009 | 2019 | 2022,clinical trial | other journal article | registry or statistics resource
+Glioblastoma,lead,three months,"survival, unspecified","Without treatment, survival is typically three months.",2007,book or chapter
+Oligodendroglioma,infobox,74.1%,"survival, unspecified",Prognosis: Five-year survival rate : 74.1%,2018,registry or statistics resource
+Meningioma,infobox,95%,"survival, unspecified",Prognosis: 95% ten year survival with complete removal,2011,book or chapter
+Meningioma,lead,fewer than 20%,recurrence or relapse,Following complete removal fewer than 20% recur.,2017,book or chapter
+Ependymoma,infobox,83.9%,"survival, unspecified",Prognosis: Five-year survival rate : 83.9%,2018,registry or statistics resource
+Medulloblastoma,infobox,72.1%,"survival, unspecified",Prognosis: Five-year survival rate : 72.1%,2018,registry or statistics resource
+Medulloblastoma,lead,60%,relative or net survival,"The cumulative relative survival rate for all age groups and histology follow-up was 60%, 52%, and 47% at 5 years, 10 years, and 20 years, respectively, with children doing better than adults.",2012,other journal article
+Medulloblastoma,lead,52%,relative or net survival,"The cumulative relative survival rate for all age groups and histology follow-up was 60%, 52%, and 47% at 5 years, 10 years, and 20 years, respectively, with children doing better than adults.",2012,other journal article
+Medulloblastoma,lead,47%,relative or net survival,"The cumulative relative survival rate for all age groups and histology follow-up was 60%, 52%, and 47% at 5 years, 10 years, and 20 years, respectively, with children doing better than adults.",2012,other journal article
+Brain tumor,infobox,33%,"survival, unspecified",Prognosis: Average five-year survival rate 33% (US),undated,registry or statistics resource
+Brain tumor,lead,33%,"survival, unspecified",The average five-year survival rate for all (malignant) brain cancers in the United States is 33%.,undated,registry or statistics resource
