@@ -35,7 +35,6 @@ Astrocytoma,neuro,1321915366,44,2,37 weeks,duration,"survival, unspecified",Fals
 Astrocytoma,neuro,1321915366,44,3,under 3%,percentage,"survival, unspecified",False,Diagnosis,table_row
 Astrocytoma,neuro,1321915366,52,0,over 90%,percentage,"survival, unspecified",False,Treatment,prose
 Anaplastic astrocytoma,neuro,1311545399,22,0,23.6%,percentage,relative or net survival,False,Prognosis,prose
-Anaplastic astrocytoma,neuro,1311545399,24,0,three years,duration,other or ambiguous,False,Prognosis,prose
 Anaplastic astrocytoma,neuro,1311545399,26,0,2–3 years,duration,"survival, unspecified",False,Prognosis,prose
 Oligodendroglioma,neuro,1332711756,1,0,74.1%,percentage,"survival, unspecified",True,Lead,infobox
 Oligodendroglioma,neuro,1332711756,66,0,80%,percentage,"survival, unspecified",False,Treatment,prose
@@ -64,10 +63,9 @@ Medulloblastoma,neuro,1331762688,67,0,51%,percentage,"survival, unspecified",Fal
 Medulloblastoma,neuro,1331762688,75,0,85%,percentage,"survival, unspecified",False,Outcomes,list_item
 Medulloblastoma,neuro,1331762688,75,1,87%,percentage,"survival, unspecified",False,Outcomes,list_item
 Medulloblastoma,neuro,1331762688,76,0,Around 78%,percentage,progression- or event-free survival,False,Outcomes,list_item
-Medulloblastoma,neuro,1331762688,78,0,5 years,duration,"survival, unspecified",False,Outcomes,list_item
+Medulloblastoma,neuro,1331762688,78,0,four of 66 patients,proportion,"survival, unspecified",False,Outcomes,list_item
 Medulloblastoma,neuro,1331762688,81,0,82%,percentage,"survival, unspecified",False,Outcomes,list_item
 Medulloblastoma,neuro,1331762688,81,1,68%,percentage,"survival, unspecified",False,Outcomes,list_item
-Brain metastasis,neuro,1332710712,77,0,at least 3 months,duration,life expectancy,False,Treatment,prose
 Brain metastasis,neuro,1332710712,88,0,two months,duration,"survival, unspecified",False,Prognosis,prose
 Brain metastasis,neuro,1332710712,89,0,up to 13.5 months,duration,"survival, unspecified",False,Prognosis,prose
 Brain tumor,neuro,1332880111,1,0,33%,percentage,"survival, unspecified",True,Lead,infobox
@@ -84,7 +82,6 @@ Breast cancer,other,1332709539,1,1,66%,percentage,"survival, unspecified",True,L
 Breast cancer,other,1332709539,24,0,over 90%,percentage,"survival, unspecified",True,Lead,prose
 Breast cancer,other,1332709539,137,0,a third,proportion,recurrence or relapse,False,Management,prose
 Breast cancer,other,1332709539,149,0,a third,proportion,mortality or death,False,Management,prose
-Breast cancer,other,1332709539,159,0,7%,percentage,"survival, unspecified",False,Management,prose
 Breast cancer,other,1332709539,192,0,more than 90%,percentage,"survival, unspecified",False,Prognosis,prose
 Breast cancer,other,1332709539,194,0,66%,percentage,"survival, unspecified",False,Prognosis,prose
 Breast cancer,other,1332709539,196,0,92%,percentage,"survival, unspecified",False,Prognosis,prose
@@ -98,6 +95,7 @@ Breast cancer,other,1332709539,202,1,22%,percentage,"survival, unspecified",Fals
 Breast cancer,other,1332709539,245,0,2.3%,percentage,mortality or death,False,Risk factors,prose
 Breast cancer,other,1332709539,245,1,4.2%,percentage,mortality or death,False,Risk factors,prose
 Breast cancer,other,1332709539,245,2,7.6%,percentage,mortality or death,False,Risk factors,prose
+Breast cancer,other,1332709539,339,0,two of the 12 patients,proportion,cure or remission,False,History,prose
 Breast cancer,other,1332709539,361,0,10%,percentage,"survival, unspecified",False,History,prose
 Breast cancer,other,1332709539,361,1,50%,percentage,"survival, unspecified",False,History,prose
 Breast cancer,other,1332709539,373,0,15–20%,percentage,mortality or death,False,History,prose
@@ -106,22 +104,15 @@ Breast cancer,other,1332709539,388,1,92%,percentage,"survival, unspecified",Fals
 Prostate cancer,other,1333307646,1,0,30 to 99%,percentage,"survival, unspecified",True,Lead,infobox
 Prostate cancer,other,1333307646,19,0,99%,percentage,"survival, unspecified",True,Lead,prose
 Prostate cancer,other,1333307646,20,0,30–40%,percentage,"survival, unspecified",True,Lead,prose
-Prostate cancer,other,1333307646,53,0,less than 10 years,duration,life expectancy,False,Screening,prose
 Prostate cancer,other,1333307646,189,0,99%,percentage,"survival, unspecified",False,Prognosis,prose
-Prostate cancer,other,1333307646,189,1,10 years,duration,"survival, unspecified",False,Prognosis,prose
-Prostate cancer,other,1333307646,190,0,around 15%,percentage,"survival, unspecified",False,Prognosis,prose
-Prostate cancer,other,1333307646,190,1,60–80%,percentage,"survival, unspecified",False,Prognosis,prose
-Prostate cancer,other,1333307646,191,0,around 5%,percentage,"survival, unspecified",False,Prognosis,prose
-Prostate cancer,other,1333307646,191,1,30–40%,percentage,"survival, unspecified",False,Prognosis,prose
-Prostate cancer,other,1333307646,231,0,more than 40%,percentage,mortality or death,False,Epidemiology,prose
+Prostate cancer,other,1333307646,190,0,60–80%,percentage,"survival, unspecified",False,Prognosis,prose
+Prostate cancer,other,1333307646,191,0,30–40%,percentage,"survival, unspecified",False,Prognosis,prose
 Lung cancer,other,1333899306,1,0,10 to 20%,percentage,"survival, unspecified",True,Lead,infobox
 Lung cancer,other,1333899306,17,0,around 20%,percentage,"survival, unspecified",True,Lead,prose
-Lung cancer,other,1333899306,17,1,five years,duration,"survival, unspecified",True,Lead,prose
 Lung cancer,other,1333899306,180,0,up to 80%,percentage,cure or remission,False,Treatment,prose
 Lung cancer,other,1333899306,187,0,around 2 months,duration,life expectancy,False,Treatment,prose
 Lung cancer,other,1333899306,238,0,five years,duration,"survival, unspecified",False,Prognosis,caption
 Lung cancer,other,1333899306,250,0,Around 19%,percentage,"survival, unspecified",False,Prognosis,prose
-Lung cancer,other,1333899306,250,1,five years,duration,"survival, unspecified",False,Prognosis,prose
 Lung cancer,other,1333899306,251,0,97%,percentage,"survival, unspecified",False,Prognosis,prose
 Lung cancer,other,1333899306,251,1,92%,percentage,"survival, unspecified",False,Prognosis,prose
 Lung cancer,other,1333899306,252,0,10%,percentage,"survival, unspecified",False,Prognosis,prose
@@ -131,18 +122,12 @@ Lung cancer,other,1333899306,253,1,16%,percentage,"survival, unspecified",False,
 Lung cancer,other,1333899306,255,0,33%,percentage,"survival, unspecified",False,Prognosis,prose
 Lung cancer,other,1333899306,255,1,20%,percentage,"survival, unspecified",False,Prognosis,prose
 Lung cancer,other,1333899306,256,0,10–15%,percentage,"survival, unspecified",False,Prognosis,prose
-Lung cancer,other,1333899306,256,1,five years,duration,"survival, unspecified",False,Prognosis,prose
 Lung cancer,other,1333899306,258,0,12–20 months,duration,"survival, unspecified",False,Prognosis,prose
 Lung cancer,other,1333899306,258,1,around 12 months,duration,"survival, unspecified",False,Prognosis,prose
 Lung cancer,other,1333899306,259,0,3–4 months,duration,"survival, unspecified",False,Prognosis,prose
-Lung cancer,other,1333899306,260,0,50%,percentage,cure or remission,False,Prognosis,prose
-Lung cancer,other,1333899306,381,0,up to 80%,percentage,mortality or death,False,History,prose
 Colorectal cancer,other,1331805534,1,0,65%,percentage,"survival, unspecified",True,Lead,infobox
 Colorectal cancer,other,1331805534,22,0,around 65%,percentage,"survival, unspecified",True,Lead,prose
 Colorectal cancer,other,1331805534,201,0,up to 25%,percentage,mortality or death,False,Prevention,prose
-Colorectal cancer,other,1331805534,219,0,less than 10 years,duration,life expectancy,False,Prevention,prose
-Colorectal cancer,other,1331805534,312,0,3 years,duration,recurrence or relapse,False,Treatment,prose
-Colorectal cancer,other,1331805534,318,0,3-year,duration,progression- or event-free survival,False,Treatment,prose
 Colorectal cancer,other,1331805534,321,0,5%,percentage,recurrence or relapse,False,Prognosis,prose
 Colorectal cancer,other,1331805534,321,1,12%,percentage,recurrence or relapse,False,Prognosis,prose
 Colorectal cancer,other,1331805534,321,2,33%,percentage,recurrence or relapse,False,Prognosis,prose
@@ -158,8 +143,7 @@ Colorectal cancer,other,1331805534,333,2,31 percent,percentage,"survival, unspec
 Colorectal cancer,other,1331805534,334,0,90%,percentage,overall survival,False,Prognosis,prose
 Colorectal cancer,other,1331805534,334,1,86%,percentage,overall survival,False,Prognosis,prose
 Colorectal cancer,other,1331805534,334,2,78%,percentage,overall survival,False,Prognosis,prose
-Colorectal cancer,other,1331805534,350,0,about 20%,percentage,mortality or death,False,Epidemiology,prose
-Colorectal cancer,other,1331805534,350,1,about 40%,percentage,mortality or death,False,Epidemiology,prose
+Colorectal cancer,other,1331805534,350,0,about 40%,percentage,mortality or death,False,Epidemiology,prose
 Pancreatic cancer,other,1333771022,1,0,13%,percentage,"survival, unspecified",True,Lead,infobox
 Pancreatic cancer,other,1333771022,33,0,9%,percentage,"survival, unspecified",True,Lead,prose
 Pancreatic cancer,other,1333771022,33,1,13%,percentage,"survival, unspecified",True,Lead,prose
@@ -207,7 +191,6 @@ Acute myeloid leukemia,other,1332829633,134,2,33%,percentage,cure or remission,F
 Acute myeloid leukemia,other,1332829633,134,3,60%,percentage,cure or remission,False,Treatment,prose
 Acute myeloid leukemia,other,1332829633,175,0,8.5 months,duration,"survival, unspecified",False,Prognosis,prose
 Acute myeloid leukemia,other,1332829633,175,1,24%,percentage,"survival, unspecified",False,Prognosis,prose
-Acute myeloid leukemia,other,1332829633,176,0,65 years,duration,other or ambiguous,False,Prognosis,prose
 Acute myeloid leukemia,other,1332829633,177,0,20 to 45%,percentage,cure or remission,False,Prognosis,prose
 Acute myeloid leukemia,other,1332829633,180,0,≥80%,percentage,"survival, unspecified",False,Prognosis,prose
 Hodgkin lymphoma,other,1331806616,1,0,89%,percentage,"survival, unspecified",True,Lead,infobox

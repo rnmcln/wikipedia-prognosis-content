@@ -23,8 +23,10 @@ E = pd.read_csv(ROOT / "output/estimates_reference.csv")
 TR = pd.read_csv(ROOT / "output/neuro_headline_traceability.csv")
 meta = pd.DataFrame(json.loads((ROOT / "data/derived/revisions.json").read_text())["articles"]).set_index("title")
 ANCHOR = re.compile(r"surviv|prognos|mortality|\bcure|recurr|relaps|life expectancy|outlook|\bdie[sd]?\b", re.I)
-SCREEN = re.compile(r"statistic|estimat|average|individual|var(?:y|ies|iable|iation)|range|misleading|uncertain|"
-                    r"unclear|unknown|historical|outdated|may not|predict|survivors?|some (?:patients|people)|depend", re.I)
+SCREEN = re.compile(r"statistic|estimat|average|\bmedian\b|individual|\bperson\b|\beach\b|var(?:y|ies|iable|iation)|range|"
+                    r"misleading|uncertain|unpredictab|unclear|unknown|historical|outdated|representative|applicab|"
+                    r"limitation|cannot|may not|predict|survivors?|some (?:patients|people)|depend|despite|although|"
+                    r"even among", re.I)
 CON = ["V_general", "V_individual", "E_context", "E_caveat", "E_evidence"]
 
 # ---------------------------------------------------------------- sampling frames
@@ -68,7 +70,12 @@ for i, (a, uid) in enumerate(allkeys, 1):
     link = f"https://en.wikipedia.org/w/index.php?oldid={int(meta.loc[a, 'ref_revid'])}" + (
         "" if r.lead else "#" + anchor(r.section))
     rows.append({
-        "item_id": f"V{i:03d}", "frames": "; ".join(k for k, v in frames.items() if (a, uid) in v),
+        "item_id": f"V{i:03d}", "priority": (
+            "1 essential" if ((a, uid) in frames["F4 construct positive"] or
+                              ((a, uid) in frames["F2 lead or infobox statement"] and meta.loc[a, "group"] == "neuro"))
+            else "2 high" if ((a, uid) in frames["F5 screen candidate"] or (a, uid) in frames["F1 neuro statement"])
+            else "3 standard"),
+        "frames": "; ".join(k for k, v in frames.items() if (a, uid) in v),
         "article": a, "group": meta.loc[a, "group"], "section": r.section, "unit_type": r.unit_type,
         "location": loc, "permanent_link": link,
         "previous_sentence": prev.iloc[0] if len(prev) else "", "statement": r.text,
@@ -81,7 +88,8 @@ for i, (a, uid) in enumerate(allkeys, 1):
         "chk_endpoints": "", "chk_geography": "", "chk_period": "",
         "rev_Vg": "", "rev_Vi": "", "rev_Ec": "", "rev_Ex": "", "rev_Ee": "", "comment": "",
     })
-V = pd.DataFrame(rows)
+V = pd.DataFrame(rows).sort_values("priority", kind="stable").reset_index(drop=True)
+V["item_id"] = [f"V{i:03d}" for i in range(1, len(V) + 1)]
 V.to_csv(VER / "statement_verification_frame.csv", index=False)
 
 DROPS = {

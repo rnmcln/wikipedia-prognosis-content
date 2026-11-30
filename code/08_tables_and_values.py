@@ -70,7 +70,8 @@ V["est_per_1000"] = iqr(AR.estimates_per_1000_words, 1)
 V["est_per_1000_neuro"] = f"{AR.loc[NEURO, 'estimates_per_1000_words'].median():.1f}"
 V["est_per_1000_other"] = f"{AR.loc[OTHER, 'estimates_per_1000_words'].median():.1f}"
 V["est_neuro_median"] = num(AR.loc[NEURO, "estimates"].median())
-V["est_other_median"] = num(AR.loc[OTHER, "estimates"].median(), 1)
+_m = AR.loc[OTHER, "estimates"].median()
+V["est_other_median"] = num(_m, 0 if float(_m).is_integer() else 1)
 V["est_tables"] = str(int(AR.estimates_tables.sum()))
 V["est_tables_gbm_astro"] = str(int(AR.loc[["Glioblastoma", "Astrocytoma"], "estimates_tables"].sum()))
 h = ctx["all"]["headline"]
@@ -99,7 +100,7 @@ for g in ("all", "neuro", "other"):
     for loc in ("all", "headline", "body"):
         c = ctx[g][loc]
         n = c["statements"]
-        for f in ("geography", "period", "subgroup", "population", "time_origin", "citation",
+        for f in ("geography", "period", "subgroup", "population", "diagnostic_setting", "time_origin", "citation",
                   "neither_geo_nor_period", "neither_pop_nor_period"):
             for w in (1, 2, 3):
                 V[f"{g}_{loc}_{f}_W{w}"] = npct(c[f"{f}_W{w}"], n)
@@ -156,7 +157,7 @@ V["tr_registry_est"] = str(int(TR.source_types.fillna("").str.contains("registry
 # constructs
 for g in ("all", "neuro", "other"):
     for k in ("H", "V_general", "V_general_unattributed", "V_individual", "E_context", "E_caveat", "E_evidence",
-              "U1_initial", "U2a_initial", "jk_uncertainty_variability", "any_V_or_E"):
+              "U1_initial", "U2a_initial", "jk_uncertainty_variability", "any_V_or_E", "V_individual_strict"):
         V[f"{g}_{k}"] = str(D[g][k])
 V["views_E_caveat_pct"] = pct(D["all"]["views_E_caveat"], D["all"]["views"])
 V["views_E_caveat_neuro_pct"] = pct(D["neuro"]["views_E_caveat"], D["neuro"]["views"])
@@ -212,6 +213,25 @@ E[["article", "group", "revid", "unit_id", "estimate_idx", "value", "kind", "end
     OUT / "Supplementary_Data_2.csv", index=False)
 V["n_units_flagged"] = str(len(_sd1))
 assert len(E) == int(V["n_est"])
+SURVF = ["survival, unspecified", "overall survival", "relative or net survival", "disease-specific survival"]
+_sf = E[E.endpoint.isin(SURVF)]
+V["surv_family_n"] = str(len(_sf))
+V["surv_family_explicit"] = npct(int(_sf.endpoint.isin(SURVF[1:]).sum()), len(_sf))
+V["n_other_endpoint"] = str(int((E.endpoint == "other or ambiguous").sum()))
+V["cit_missing"] = str(ca["year_source"].get("missing", 0))
+_r0 = U[U.version == "ref"]
+V["est_initial_removed"] = str(int((_r0.n_estimates_initial - _r0.n_estimates).clip(lower=0).sum()))
+V["est_initial_added"] = str(int((_r0.n_estimates - _r0.n_estimates_initial).clip(lower=0).sum()))
+# content stability: statements whose text differs between versions
+def _stmt_texts(ver):
+    d = U[(U.version == ver) & (U.n_estimates > 0)]
+    return {a: set(g.text) for a, g in d.groupby("article")}
+_ref_t, _win_t, _cur_t = _stmt_texts("ref"), _stmt_texts("winend"), _stmt_texts("cur")
+_win_arts = set(U[U.version == "winend"].article)
+V["stab_window_stmt_changed"] = str(sum(len(_ref_t.get(a, set()) - _win_t.get(a, set())) for a in _ref_t if a in _win_arts))
+V["stab_window_art_text_changed"] = str(sum(1 for a in _ref_t if a in _win_arts and _ref_t.get(a, set()) != _win_t.get(a, set())))
+V["stab_cur_stmt_changed"] = str(sum(len(_ref_t.get(a, set()) - _cur_t.get(a, set())) for a in _ref_t))
+V["stab_cur_art_text_changed"] = str(sum(1 for a in _ref_t if _ref_t.get(a, set()) != _cur_t.get(a, set())))
 # references used in the Discussion
 V["gbm_headline_n"] = str(int(AR.loc["Glioblastoma", "estimates_headline"]))
 import re as _re
@@ -247,44 +267,53 @@ def cell(g, loc, f, w):
     return f"{c[f + f'_W{w}']}/{c['statements']} ({pct(c[f + f'_W{w}'], c['statements'], 0)}%)"
 
 
+GROUPS3 = ("neuro", "other", "all")
+
+
+def cnt(g, loc, f, w):
+    c = ctx[g][loc]
+    return f"{c[f + f'_W{w}']} ({pct(c[f + f'_W{w}'], c['statements'], 0)}%)"
+
+
+SPEC = ["progression- or event-free survival", "relative or net survival", "disease-specific survival",
+        "overall survival", "recurrence or relapse", "cure or remission", "mortality or death", "life expectancy"]
 t2 = []
 t2.append(["Numerical prognostic estimates", "", "", ""])
-for lab, fn in [
+for lab_, fn in [
+    ("Survival or prognostic figures, article-level assessment", lambda g: str(int(AR.loc[NEURO if g == 'neuro' else OTHER if g == 'other' else AR.index, 'jk_survival_statistics'].sum()))),
     ("Estimates; statements containing estimates", lambda g: f"{ctx[g]['all']['estimates']}; {ctx[g]['all']['statements']}"),
     ("Estimates per article, median (IQR)", lambda g: iqr(AR.loc[NEURO if g == 'neuro' else OTHER if g == 'other' else AR.index, 'estimates']).replace("IQR ", "")),
     ("Articles with estimates in lead or infobox", lambda g: str(D[g]["headline_estimate"])),
     ("Estimates in lead or infobox", lambda g: str(ctx[g]["headline"]["estimates"])),
-    ("Endpoint specified beyond 'survival', estimates", lambda g: npct(
-        int(E[(E.group == g) | (g == 'all')].endpoint.isin(
-            ["progression- or event-free survival", "relative or net survival", "disease-specific survival",
-             "overall survival", "recurrence or relapse", "cure or remission", "mortality or death",
-             "life expectancy"]).sum()), int(((E.group == g) | (g == 'all')).sum()))),
+    ("Endpoint stated beyond generic survival terms", lambda g: npct(
+        int(E[(E.group == g) | (g == 'all')].endpoint.isin(SPEC).sum()), int(((E.group == g) | (g == 'all')).sum()), 0)),
 ]:
-    t2.append([lab] + [fn(g) for g in ("neuro", "other", "all")])
-t2.append(["Context of statements, lead or infobox (sentence; paragraph)", "", "", ""])
-for f, lab in [("geography", "Source population or geography"), ("period", "Period"),
-               ("neither_geo_nor_period", "Neither"), ("citation", "Citation")]:
-    t2.append([lab] + [f"{cell(g, 'headline', f, 1)}; {ctx[g]['headline'][f + '_W3']}" for g in ("neuro", "other", "all")])
-t2.append(["Context of statements, remaining article (sentence; paragraph)", "", "", ""])
-for f, lab in [("geography", "Source population or geography"), ("period", "Period"),
-               ("neither_geo_nor_period", "Neither"), ("citation", "Citation")]:
-    t2.append([lab] + [f"{cell(g, 'body', f, 1)}; {ctx[g]['body'][f + '_W3']}" for g in ("neuro", "other", "all")])
+    t2.append([lab_] + [fn(g) for g in GROUPS3])
+for loc, ltxt in (("headline", "lead or infobox"), ("body", "remaining article")):
+    t2.append([f"Statements in {ltxt}: cue in sentence; in paragraph", "", "", ""])
+    t2.append(["Statements, n"] + [str(ctx[g][loc]["statements"]) for g in GROUPS3])
+    for f, lab_ in [("geography", "Geographical or registry source"), ("subgroup", "Clinical subgroup or treatment"),
+                    ("diagnostic_setting", "Molecular diagnosis or disease setting"), ("period", "Period"),
+                    ("citation", "Citation")]:
+        t2.append([lab_] + [f"{cnt(g, loc, f, 1)}; {cnt(g, loc, f, 3)}" for g in GROUPS3])
 t2.append(["Cited sources (citation occurrences)", "", "", ""])
-for lab, fn in [
+for lab_, fn in [
     ("Occurrences; unique sources", lambda g: f"{res['citations'][g]['occurrences']}; {res['citations'][g]['unique_sources']}"),
-    ("Publication year determinable", lambda g: npct(res['citations'][g]['occ_determinable'], res['citations'][g]['occurrences'])),
-    ("Published 2016 or earlier, of dated", lambda g: npct(res['citations'][g]['occ_le2016'], res['citations'][g]['occ_determinable'])),
-    ("Median publication year", lambda g: f"{res['citations'][g]['occ_median_year']:.0f}"),
+    ("Publication year determinable", lambda g: npct(res['citations'][g]['occ_determinable'], res['citations'][g]['occurrences'], 0)),
+    ("Published 2016 or earlier, of dated", lambda g: npct(res['citations'][g]['occ_le2016'], res['citations'][g]['occ_determinable'], 0)),
 ]:
-    t2.append([lab] + [fn(g) for g in ("neuro", "other", "all")])
+    t2.append([lab_] + [fn(g) for g in GROUPS3])
 t2.append(["Heterogeneity and uncertainty (articles)", "", "", ""])
-for k, lab in [("H", "Heterogeneity (H)"), ("V_general", "General variability or uncertainty (Vg)"),
-               ("V_individual", "Individual variability (Vi)"), ("E_context", "Contextual qualification of estimates (Ec)"),
-               ("E_caveat", "Explicit interpretive caveat (Ex)"), ("E_evidence", "Evidence uncertainty (Ee)")]:
-    t2.append([lab] + [str(D[g][k]) for g in ("neuro", "other", "all")])
-t2.append(["Sensitivity analyses", "", "", ""])
-t2.append(["Initial rule set: U1 / U2a (articles)"] + [f"{D[g]['U1_initial']} / {D[g]['U2a_initial']}" for g in ("neuro", "other", "all")])
-t2.append(["Manual item 'uncertainty or variability' (articles)"] + [str(D[g]["jk_uncertainty_variability"]) for g in ("neuro", "other", "all")])
+t2.append(["Uncertainty or variability addressed (article-level assessment)"] + [str(D[g]["jk_uncertainty_variability"]) for g in GROUPS3])
+for k, lab_ in [("H", "Heterogeneity (H)"), ("V_general", "General variability or uncertainty (Vg)"),
+                ("V_individual", "Individual variability (Vi), broader definition"),
+                ("V_individual_strict", "Individual variability (Vi), strict definition"),
+                ("E_context", "Contextual qualification of estimates (Ec)"),
+                ("E_caveat", "Explicit interpretive caveat (Ex)"), ("E_evidence", "Evidence uncertainty (Ee)")]:
+    t2.append([lab_] + [str(D[g][k]) for g in GROUPS3])
+t2.append(["Sensitivity analysis: initial rule set", "", "", ""])
+t2.append(["Estimates"] + [str(int(U[(U.version == "ref") & ((U.group == g) | (g == "all"))].n_estimates_initial.sum())) for g in GROUPS3])
+t2.append(["U1 (variability) / U2a (caveat or qualification), articles"] + [f"{D[g]['U1_initial']} / {D[g]['U2a_initial']}" for g in GROUPS3])
 T["table2"] = {"header": ["Measure", f"Neuro-oncology (n = 9)", f"Comparator cancers (n = 8)", "All (n = 17)"],
                "rows": t2, "subheads": [r[0] for r in t2 if r[1:] == ["", "", ""]]}
 
@@ -315,10 +344,11 @@ for g, gl in (("neuro", "Neuro-oncology"), ("other", "Comparator"), ("all", "All
         n = c["statements"]
         wr.append([f"{gl}, {ll}", str(n)] + [
             " / ".join(str(c[f"{f}_W{w}"]) for w in (1, 2, 3)) for f in
-            ("geography", "subgroup", "period", "time_origin", "neither_geo_nor_period", "citation")]
+            ("geography", "subgroup", "diagnostic_setting", "period", "time_origin", "citation")]
             + [f"{c['endpoint_specified']}", " / ".join(str(c[f'all_four_W{w}']) for w in (1, 2, 3))])
-T["S3"] = {"header": ["Statements", "n", "Geography", "Clinical subgroup", "Period", "Time origin",
-                      "Neither geography nor period", "Citation", "Endpoint specified", "All four profile components"],
+T["S3"] = {"header": ["Statements", "n", "Geographical or registry source", "Clinical subgroup or treatment",
+                      "Molecular diagnosis or disease setting", "Period", "Time origin", "Citation",
+                      "Endpoint stated", "All four profile components"],
            "rows": wr}
 
 src = []
@@ -357,8 +387,8 @@ T["S8"] = {"header": ["Article", "Estimates, manual", "Estimates, rule-based", "
                      str(int(AR.loc[a, "jk_positive_neutral_terms"])), str(int(AR.loc[a, "pos_terms"]))]
                     for a in NEURO + OTHER]}
 yn = lambda v: "Yes" if v else "No"
-T["S9"] = {"header": ["Article", "U1 (initial)", "U2a (initial)", "Vg", "Vi", "Ec", "Ex", "Ee"],
-           "rows": [[a] + [yn(AR.loc[a, c]) for c in ["U1_initial", "U2a_initial", "V_general", "V_individual",
+T["S9"] = {"header": ["Article", "U1 (initial)", "U2a (initial)", "Vg", "Vi (broader)", "Vi (strict)", "Ec", "Ex", "Ee"],
+           "rows": [[a] + [yn(AR.loc[a, c]) for c in ["U1_initial", "U2a_initial", "V_general", "V_individual", "V_individual_strict",
                                                        "E_context", "E_caveat", "E_evidence"]] for a in NEURO + OTHER]}
 srows = []
 for r in ST.set_index("article").loc[NEURO + OTHER].reset_index().itertuples():
@@ -369,16 +399,16 @@ for r in ST.set_index("article").loc[NEURO + OTHER].reset_index().itertuples():
 T["S10"] = {"header": ["Article", "Edits 22 to 28 Jan 2026", "Estimates (reference / 28 Jan)",
                        "Revision of 30 Nov 2026", "Estimates (reference / 30 Nov)", "Constructs"], "rows": srows}
 
-# Table 3: consultation approaches (corpus observations computed; citations as keys resolved at build)
+# Table 4: consultation approaches (corpus observations computed; citations as keys resolved at build)
 nh = ctx["neuro"]["headline"]
-T["table3"] = {"header": ["Feature of the online text", "Observation in this corpus", "Possible reading", "Approach in consultation"],
+T["table4"] = {"header": ["Feature of the online text", "Observation in this corpus", "Possible difficulty (hypothetical)", "Approach in consultation"],
     "rows": [
         ["Typical or median survival without its distribution",
          "Glioblastoma lead: typical survival of 10 to 13 months, with no statement that individual outcomes vary",
-         "Median read as an expected or maximum survival time",
-         "Explain that a median describes a population distribution; if the patient wishes, describe a range of scenarios [@gould,@kirkeboen,@kiely,@nahm]"],
-        ["Source population not stated",
-         f"Population or geography in the sentence for {ctx['neuro']['all']['geography_W1']} of {ctx['neuro']['all']['statements']} neuro-oncology statements",
+         "Figure read as an expected or maximum survival time",
+         "Clarify what the figure represents (for example a median); explain that it describes a population distribution and, if the patient wishes, describe a range of scenarios [@gould,@kirkeboen,@kiely,@nahm]"],
+        ["Clinical population incompletely specified",
+         f"No neuro-oncology lead or infobox statement named a molecular diagnosis or disease setting; {nh['geography_W1']} of {nh['statements']} named a geographical or registry source",
          "Estimate assumed to apply to everyone with the diagnosis",
          "Establish the integrated diagnosis, disease setting and the cohort to which the patient belongs [@louis,@weller,@sperduto]"],
         ["Period not stated",
@@ -388,13 +418,13 @@ T["table3"] = {"header": ["Feature of the online text", "Observation in this cor
         ["Non-identical estimates for the same quantity",
          "Glioblastoma five-year survival given as below 10%, fewer than 5 to 10%, fewer than 1 to 3% and 6.8%",
          "Perceived contradiction; uncertainty about which figure to trust",
-         "Explain differences in population, endpoint and period rather than identifying one figure as correct [@gilligan]"],
+         "Establish whether differences reflect population, endpoint, period or source accuracy before discussing which estimates are relevant to the patient [@gilligan]"],
         ["Prognostic factors without individual variability",
-         f"Heterogeneity in {D['all']['H']} of 17 articles; individual variability in {D['all']['V_individual']}",
+         f"Heterogeneity in {D['all']['H']} of 17 articles; individual variability in {D['all']['V_individual']} (broader definition)",
          "Subgroup membership read as determining the individual outcome",
          "Explain that outcomes vary within clinically similar groups [@han,@kirkeboen]"],
         ["Different endpoints in one article",
-         f"More than one endpoint category in {ep['articles_with_more_than_one_endpoint']} articles; endpoint unspecified for {ep['all'].get('survival, unspecified', 0)} of {ep['n_all']} estimates",
+         f"More than one endpoint category in {ep['articles_with_more_than_one_endpoint']} articles; generic survival terms for {ep['all'].get('survival, unspecified', 0)} of {ep['n_all']} estimates",
          "Survival, progression-free survival and recurrence treated as interchangeable",
          "Name the endpoint and its time origin when discussing any figure"],
         ["Technical prognostic text",
@@ -406,6 +436,33 @@ T["table3"] = {"header": ["Feature of the online text", "Observation in this cor
          "Information exceeds the level of detail the patient wished to receive",
          "Ask what has been read and establish information preferences before further discussion [@malmstrom,@applebaum,@gilligan]"],
     ]}
+
+# Table 3: neuro-oncology lead and infobox statements with estimates
+Sx = S[(S.group == "neuro") & S.headline].copy()
+Ex_ = E[(E.group == "neuro") & E.headline]
+C_ = C[C.group == "neuro"] if "group" in C.columns else C
+t3 = []
+order_a = [a for a in NEURO if a in set(Sx.article)]
+for a in order_a:
+    for r in Sx[Sx.article == a].itertuples():
+        ests = Ex_[(Ex_.article == a) & (Ex_.unit_id == r.unit_id)]
+        cits = C[(C.article == a) & (C.unit_id == r.unit_id)].drop_duplicates("source_key")
+        yrs = sorted(int(y) for y in cits.pub_year.dropna())
+        types = sorted(set(cits.source_type))
+        src = "; ".join(f"{t}" for t in types) + (f" ({', '.join(map(str, yrs))})" if yrs else " (undated)")
+        loc_ = "Infobox" if r.unit_type == "infobox" else "Lead"
+        quals = []
+        if r.geography_W3:
+            quals.append("geographical source")
+        if r.subgroup_W1:
+            quals.append("clinical subgroup or treatment")
+        if r.diagnostic_setting_W3:
+            quals.append("molecular diagnosis or setting")
+        t3.append([a, loc_, ", ".join(ests.value.str.replace("–", " to ", regex=False)),
+                   "; ".join(sorted(set(ests.endpoint))), ", ".join(quals) or "none",
+                   "yes" if r.period_W3 else "no", src])
+T["table3"] = {"header": ["Article", "Location", "Estimates", "Endpoint category", "Context cues (sentence or paragraph)", "Period stated", "Cited sources (publication years)"],
+               "rows": t3}
 
 T["S11"] = {"header": ["Item (original German)", "English translation", "Response"], "rows": [
     ["Anzahl expliziter Überlebenskennzahlen (z.B. medianes Überleben, 5-Jahres-Überleben)",

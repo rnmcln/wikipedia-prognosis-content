@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24686320.svg)](https://doi.org/10.5281/zenodo.24686320)
 
-Analysis code and data for a rule-based content analysis of numerical prognostic estimates, their context, and statements on heterogeneity and uncertainty in 17 English Wikipedia articles.
+Analysis code and data for a two-level (article-level and statement-level) content analysis of numerical prognostic estimates, their context, and statements on heterogeneity and uncertainty in 17 English Wikipedia articles.
 
 ## Summary
 
@@ -11,24 +11,24 @@ Nine neuro-oncology articles (Glioblastoma, Astrocytoma, Anaplastic astrocytoma,
 The deterministic rule set identifies:
 
 - numerical prognostic estimates (percentages, proportions and durations for survival, mortality among patients, cure, remission, recurrence, relapse, progression or life expectancy; a range counts as one estimate) and their endpoint category;
-- cues to source population or geography, clinical subgroup, period and time origin, and attached citations, in three nested windows (statement; with adjacent sentences; whole paragraph);
-- heterogeneity (H), general variability or uncertainty (Vg, with or without attribution to named factors), individual variability (Vi), contextual qualification of estimates (Ec), explicit interpretive caveats (Ex) and evidence uncertainty (Ee).
+- cues to a geographical or registry source, clinical subgroup or treatment, molecular diagnosis or disease setting, period and time origin, and attached citations, in three nested windows (statement; with adjacent sentences; whole paragraph);
+- heterogeneity (H), general variability or uncertainty (Vg, with or without attribution to named factors), individual variability (Vi, strict and broader definitions), contextual qualification of estimates (Ec), explicit interpretive caveats (Ex) and evidence uncertainty (Ee).
 
-Further measures: publication years and types of cited sources (structured citation metadata, Crossref, PubMed), legacy and current CNS tumour designations, readability, 2025 page views, and stability across revisions (28 January 2026; 30 November 2026). An article-level manual assessment (one rater) is compared descriptively.
+Further measures: publication years and types of cited sources (structured citation metadata, Crossref, PubMed), legacy and current CNS tumour designations, readability, 2025 page views, and stability across revisions (28 January 2026; 30 November 2026). A structured article-level assessment (one investigator) characterises prognostic content at article level.
 
 Principal results at the reference revisions:
 
 | Measure | Value |
 |---|---|
-| Estimates; statements containing estimates | 218; 144 |
-| Endpoint specified | 70 (32.1%) of estimates |
+| Estimates; statements containing estimates | 201; 134 |
+| Endpoint stated beyond generic survival terms | 62 (30.8%) of estimates |
 | Articles with estimates in lead or infobox | 14 of 17 (6 of 9 neuro-oncology; 91.2% of neuro-oncology page views) |
-| Statements naming population or geography, sentence / paragraph | 32 (22.2%) / 62 (43.1%) |
-| Statements stating a period, sentence / paragraph | 29 (20.1%) / 59 (41.0%) |
-| Neuro-oncology lead or infobox statements stating a period | 0 of 11 |
-| Dated citations published 2016 or earlier | 66 (56.4%) |
-| Articles with H / Vg / Vi / Ec / Ex / Ee | 17 / 6 / 1 / 4 / 2 / 4 |
-| Manual versus rule-based estimate counts (Lin's CCC) | 0.38 (95% CI −0.01 to 0.73) |
+| Neuro-oncology lead or infobox statements stating a period / a molecular diagnosis or disease setting / a geographical source | 0 / 0 / 2 of 11 |
+| Statements naming a geographical or registry source, sentence / paragraph | 32 (23.9%) / 58 (43.3%) |
+| Statements stating a period, sentence / paragraph | 28 (20.9%) / 56 (41.8%) |
+| Dated citations published 2016 or earlier | 65 (59.6%) |
+| Articles: uncertainty or variability addressed (article-level assessment) | 17 |
+| Articles with H / Vg / Vi broader / Vi strict / Ec / Ex / Ee | 17 / 6 / 1 / 0 / 4 / 2 / 4 |
 
 ## Repository structure
 

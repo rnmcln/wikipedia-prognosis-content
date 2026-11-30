@@ -35,7 +35,7 @@ views = pv.groupby("article")["views"].sum()
 GROUP = dict(zip(meta.title, meta.group))
 NEURO = [a for a in meta.title if GROUP[a] == "neuro"]
 OTHER = [a for a in meta.title if GROUP[a] == "other"]
-CONSTRUCTS = ["H", "V_general", "V_general_attributed", "V_individual", "E_context", "E_caveat", "E_evidence"]
+CONSTRUCTS = ["H", "V_general", "V_general_attributed", "V_individual", "V_individual_strict", "E_context", "E_caveat", "E_evidence"]
 res = {"seed": SEED, "bootstrap_replicates": B}
 
 
@@ -85,6 +85,7 @@ for r in S.itertuples():
         rec[f"geography_W{w}"] = cues["geography"]
         rec[f"subgroup_W{w}"] = cues["subgroup"]
         rec[f"population_W{w}"] = cues["geography"] or cues["subgroup"]
+        rec[f"diagnostic_setting_W{w}"] = cues["diagnostic_setting"]
         rec[f"period_W{w}"] = cues["period"]
         rec[f"time_origin_W{w}"] = cues["time_origin"]
         rec[f"citation_W{w}"] = bool(sel.has_cite.any())
@@ -105,7 +106,7 @@ S.to_csv(OUT / "statements.csv", index=False)
 E = E.merge(S[["article", "unit_id", "headline", "section", "unit_type"]], on=["article", "unit_id"])
 E.to_csv(OUT / "estimates_reference.csv", index=False)
 
-FLAGS = ["geography", "subgroup", "population", "period", "time_origin", "citation"]
+FLAGS = ["geography", "subgroup", "population", "diagnostic_setting", "period", "time_origin", "citation"]
 
 
 def context_summary(d):
@@ -273,9 +274,11 @@ A.to_csv(OUT / "article_summary_all_versions.csv", index=False)
 AR = A[A.version == "ref"].merge(jk, on="article").set_index("article")
 AR["pageviews_2025"] = views
 AR["headline_estimate"] = AR.estimates_headline > 0
-hd = S[S.headline].groupby("article").agg(hl_geo_W2=("geography_W2", "any"), hl_period_W2=("period_W2", "any"))
+hd = S[S.headline].groupby("article").agg(hl_geo_W2=("geography_W2", "any"), hl_period_W2=("period_W2", "any"),
+                                          hl_sub_W2=("subgroup_W2", "any"), hl_dx_W2=("diagnostic_setting_W2", "any"))
 AR = AR.join(hd)
-AR[["hl_geo_W2", "hl_period_W2"]] = AR[["hl_geo_W2", "hl_period_W2"]].fillna(False).astype(bool)
+_hl = ["hl_geo_W2", "hl_period_W2", "hl_sub_W2", "hl_dx_W2"]
+AR[_hl] = AR[_hl].fillna(False).astype(bool)
 AR["E_caveat_headline"] = [bool(((S.article == a) & S.headline & S.caveat_same_section).any()) for a in AR.index]
 AR = AR.join(meta.set_index("title")[["ref_revid", "ref_timestamp", "cur_revid", "cur_timestamp"]])
 ctx_art = S.groupby("article").agg(st_geo_W1=("geography_W1", "sum"), st_period_W1=("period_W1", "sum"))

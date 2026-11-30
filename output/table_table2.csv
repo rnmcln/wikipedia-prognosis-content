@@ -1,32 +1,38 @@
 Measure,Neuro-oncology (n = 9),Comparator cancers (n = 8),All (n = 17)
 Numerical prognostic estimates,,,
-Estimates; statements containing estimates,80; 50,138; 94,218; 144
-"Estimates per article, median (IQR)",6 (3 to 9),18.5 (12.5 to 23),11 (6 to 23)
+"Survival or prognostic figures, article-level assessment",74,50,124
+Estimates; statements containing estimates,78; 48,123; 86,201; 134
+"Estimates per article, median (IQR)",6 (2 to 9),16 (10.8 to 20),9 (6 to 18)
 Articles with estimates in lead or infobox,6,8,14
-Estimates in lead or infobox,15,28,43
-"Endpoint specified beyond 'survival', estimates",24 (30.0%),46 (33.3%),70 (32.1%)
-"Context of statements, lead or infobox (sentence; paragraph)",,,
-Source population or geography,2/11 (18%); 2,13/22 (59%); 18,15/33 (45%); 20
-Period,0/11 (0%); 0,6/22 (27%); 11,6/33 (18%); 11
-Neither,9/11 (82%); 9,8/22 (36%); 4,17/33 (52%); 13
-Citation,11/11 (100%); 11,20/22 (91%); 20,31/33 (94%); 31
-"Context of statements, remaining article (sentence; paragraph)",,,
-Source population or geography,3/39 (8%); 11,14/72 (19%); 31,17/111 (15%); 42
-Period,11/39 (28%); 23,12/72 (17%); 25,23/111 (21%); 48
-Neither,26/39 (67%); 13,51/72 (71%); 28,77/111 (69%); 41
-Citation,24/39 (62%); 39,50/72 (69%); 71,74/111 (67%); 110
+Estimates in lead or infobox,15,27,42
+Endpoint stated beyond generic survival terms,23 (29%),39 (32%),62 (31%)
+Statements in lead or infobox: cue in sentence; in paragraph,,,
+"Statements, n",11,22,33
+Geographical or registry source,2 (18%); 2 (18%),13 (59%); 18 (82%),15 (45%); 20 (61%)
+Clinical subgroup or treatment,6 (55%); 7 (64%),12 (55%); 15 (68%),18 (55%); 22 (67%)
+Molecular diagnosis or disease setting,0 (0%); 0 (0%),0 (0%); 0 (0%),0 (0%); 0 (0%)
+Period,0 (0%); 0 (0%),6 (27%); 11 (50%),6 (18%); 11 (33%)
+Citation,11 (100%); 11 (100%),20 (91%); 20 (91%),31 (94%); 31 (94%)
+Statements in remaining article: cue in sentence; in paragraph,,,
+"Statements, n",37,64,101
+Geographical or registry source,3 (8%); 11 (30%),14 (22%); 27 (42%),17 (17%); 38 (38%)
+Clinical subgroup or treatment,30 (81%); 37 (100%),46 (72%); 60 (94%),76 (75%); 97 (96%)
+Molecular diagnosis or disease setting,4 (11%); 7 (19%),2 (3%); 6 (9%),6 (6%); 13 (13%)
+Period,11 (30%); 22 (59%),11 (17%); 23 (36%),22 (22%); 45 (45%)
+Citation,23 (62%); 37 (100%),44 (69%); 63 (98%),67 (66%); 100 (99%)
 Cited sources (citation occurrences),,,
-Occurrences; unique sources,55; 40,91; 62,146; 102
-Publication year determinable,41 (74.5%),76 (83.5%),117 (80.1%)
-"Published 2016 or earlier, of dated",27 (65.9%),39 (51.3%),66 (56.4%)
-Median publication year,2014,2016,2015
+Occurrences; unique sources,54; 39,83; 58,137; 97
+Publication year determinable,41 (76%),68 (82%),109 (80%)
+"Published 2016 or earlier, of dated",27 (66%),38 (56%),65 (60%)
 Heterogeneity and uncertainty (articles),,,
+Uncertainty or variability addressed (article-level assessment),9,8,17
 Heterogeneity (H),9,8,17
 General variability or uncertainty (Vg),2,4,6
-Individual variability (Vi),1,0,1
+"Individual variability (Vi), broader definition",1,0,1
+"Individual variability (Vi), strict definition",0,0,0
 Contextual qualification of estimates (Ec),3,1,4
 Explicit interpretive caveat (Ex),1,1,2
 Evidence uncertainty (Ee),1,3,4
-Sensitivity analyses,,,
-Initial rule set: U1 / U2a (articles),1 / 2,4 / 1,5 / 3
-Manual item 'uncertainty or variability' (articles),9,8,17
+Sensitivity analysis: initial rule set,,,
+Estimates,81,138,219
+"U1 (variability) / U2a (caveat or qualification), articles",1 / 2,4 / 1,5 / 3

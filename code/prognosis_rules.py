@@ -256,11 +256,42 @@ def heterogeneity(text: str) -> bool:
 
 
 # ================================================================ final rule set
+# final rule set only: further exclusions for durations and inclusion of "x of y patients"
+FINAL_DUR_TIMEFRAME_BEFORE = re.compile(r"(?:surviv\w*|alive|living)\s+(?:for\s+)?$", re.I)
+FINAL_DUR_TIMEFRAME_AFTER = re.compile(r"^\s*(?:on\s+)?(?:from|after|following|post)\b", re.I)
+FINAL_DUR_CUTOFF_BEFORE = re.compile(r"(?:life expectancy|lifespan) of\s*$|\bthe first\s*$|\bduring the first\s*$|"
+                                     r"\bage (?:greater|older|younger|less|more) than\s*$|\bage\s*(?:>|<|≥|≤)\s*$", re.I)
+FINAL_DUR_PROGRAMME_AFTER = re.compile(r"^\s*(?:-|\s)?(?:[a-z]+ )?(?:programme|program|course|regimen|plan)\b", re.I)
+FINAL_X_OF_Y = re.compile(rf"\b(?:{WORDNUM}|\d{{1,3}}) (?:of|out of) (?:the )?\d{{1,4}} (?:patients|people|children|adults|cases)\b", re.I)
+
+
+FINAL_PCT_EXCLUDE_AFTER = re.compile(
+    r"^\)?\s*(?:of (?:all )?(?:new )?(?:diagnoses|cases)\b|of (?:men|women|people|adults) (?:over|aged|older)\b|"
+    r"of (?:miners|workers|smokers)\b|(?:more|less) likely to (?:get|develop)\b|"
+    r"(?:chance|risk) of (?:cancer occurring|developing|brain metastas\w*|metastas\w*|occurrence)\b)", re.I)
+
+
+def _final_keep(text, s, e, kind):
+    if kind in ("percentage", "proportion"):
+        return not FINAL_PCT_EXCLUDE_AFTER.match(text[e:e + 40])
+    if kind != "duration":
+        return True
+    before, after = text[max(0, s - 40):s], text[e:e + 30]
+    if (FINAL_DUR_TIMEFRAME_BEFORE.search(before) and FINAL_DUR_TIMEFRAME_AFTER.match(after)
+            and (PCT.search(text) or PROPORTION.search(text) or FINAL_X_OF_Y.search(text))):
+        return False
+    if FINAL_DUR_CUTOFF_BEFORE.search(before) or FINAL_DUR_PROGRAMME_AFTER.match(after):
+        return False
+    return True
+
+
 def estimates(text: str):
     """Numerical prognostic estimates with character spans.
 
-    Inclusion logic of the initial rule set, with one added exclusion (values attached
-    to tumour size, and values from animal or cell models); returns a list of
+    Inclusion logic of the initial rule set with added exclusions (values attached to
+    tumour size; animal or cell models; durations that are the time frame of a survival
+    statement, eligibility or age cut-offs, surveillance or programme durations) and one
+    added inclusion ("x of y patients"); returns a list of
     dicts with kind, value, start and end."""
     if not SURVIVAL_ANCHOR.search(text):
         return []
@@ -282,7 +313,14 @@ def estimates(text: str):
             continue
         if YEAR.fullmatch(val.strip()):
             continue
+        if not _final_keep(text, s, e, kind):
+            continue
         out.append({"kind": kind, "value": val.strip(), "start": s, "end": e})
+    for m in FINAL_X_OF_Y.finditer(text):
+        if any(not (m.end() <= d["start"] or m.start() >= d["end"]) for d in out):
+            continue
+        if SURVIVAL_ANCHOR.search(text[max(0, m.start() - 120): m.end() + 120]) and not MODEL_CONTEXT.search(text):
+            out.append({"kind": "proportion", "value": m.group(0), "start": m.start(), "end": m.end()})
     return sorted(out, key=lambda d: d["start"])
 
 
@@ -374,6 +412,14 @@ V_INDIVIDUAL = re.compile(
     r"why some (?:patients|people) survive|(?:a few|a small number of|a minority of) (?:patients|people) (?:live|survive)|"
     r"long[- ]term survivors?|outliv\w*|"
     r"(?:cannot|can't|can not|do not|does not) (?:predict|determine|tell) (?:what|how|an individual|individual|the outcome)", re.I)
+# strict subset of Vi: explicit variation between individuals within a group, or explicit
+# statement that a population estimate does not determine an individual's outcome
+# (excludes references to unexplained longer survival of some patients or long-term survivors)
+V_INDIVIDUAL_STRICT = re.compile(
+    r"\bindividual (?:patients?|people|persons?|outcomes?|prognos\w*|cases?|survival)|"
+    r"(?:each|every) (?:patient|person|individual|case) is different|case[- ]by[- ]case|"
+    r"(?:even|also) (?:among|within|in) (?:patients|people|those) (?:with|who)|"
+    r"(?:cannot|can't|can not|do not|does not) (?:predict|determine|tell) (?:what|how|an individual|individual|the outcome)", re.I)
 E_CONTEXT = re.compile(
     r"historical(?: \w+){0,2} (?:survival|data|figures|estimates|series|median)|"
     r"(?:older|earlier) (?:data|figures|estimates|series)|"
@@ -410,12 +456,20 @@ def constructs(text: str) -> dict:
         "V_general": vg,
         "V_general_attributed": vg and bool(ATTRIBUTED.search(text)),
         "V_individual": vi,
+        "V_individual_strict": prog and bool(V_INDIVIDUAL_STRICT.search(text)),
         "E_context": prog and bool(E_CONTEXT.search(text)),
         "E_caveat": prog and bool(E_CAVEAT.search(text)),
         "E_evidence": prog and bool(E_EVIDENCE.search(text)),
     }
 
 
+# molecular diagnosis or disease setting (subset of clinical population context)
+DIAGNOSTIC_SETTING = re.compile(
+    r"\bidh\w*|\bmgmt\b|1p/19q|codelet\w*|h3 k27|\bwnt\b|\bshh\b|\bmolecular\w*|newly diagnosed|"
+    r"\brecurren(?:t|ce)\b(?! rate)|\bprogressive disease\b|first[- ]line|second[- ]line", re.I)
+
+
 def context_cues(text: str) -> dict:
     return {"geography": bool(GEOGRAPHY.search(text)), "subgroup": bool(SUBGROUP.search(text)),
+            "diagnostic_setting": bool(DIAGNOSTIC_SETTING.search(text)),
             "period": bool(PERIOD.search(text)), "time_origin": bool(TIME_ORIGIN.search(text))}

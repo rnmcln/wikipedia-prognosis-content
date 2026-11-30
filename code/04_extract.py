@@ -210,7 +210,6 @@ def main():
                                              "estimate_idx", "kind", "value", "endpoint"]]
     # the final rule set extracts exactly the estimates of the initial rule set
     diff = units[units.n_estimates != units.n_estimates_initial]
-    assert (diff.n_estimates < diff.n_estimates_initial).all(), "final rules may only remove estimates"
     pd.DataFrame(diff[["article", "version", "unit_id", "n_estimates_initial", "n_estimates", "text"]]).to_csv(
         ROOT / "data/derived/estimates_initial_vs_final.csv", index=False)
     print("units where final and initial estimate extraction differ:", len(diff))

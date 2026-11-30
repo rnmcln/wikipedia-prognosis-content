@@ -96,9 +96,9 @@
     "1332710712 (2026-01-13)",
     "2,038",
     "Yes",
-    "3 (0)",
-    "3",
-    "2009 (2)",
+    "2 (0)",
+    "2",
+    "2009 (1)",
     "25.2"
    ],
    [
@@ -106,8 +106,8 @@
     "1311545399 (2025-09-15)",
     "519",
     "Yes",
-    "3 (0)",
-    "3",
+    "2 (0)",
+    "2",
     "2014",
     "18.1"
    ],
@@ -136,9 +136,9 @@
     "1331805534 (2026-01-08)",
     "7,683",
     "Yes",
-    "23 (2)",
-    "15",
-    "2016 (3)",
+    "19 (2)",
+    "12",
+    "2010 (3)",
     "682.4"
    ],
    [
@@ -156,8 +156,8 @@
     "1333307646 (2026-01-16)",
     "6,173",
     "Yes",
-    "11 (3)",
-    "8",
+    "6 (3)",
+    "6",
     "2021",
     "449.6"
    ],
@@ -176,8 +176,8 @@
     "1332829633 (2026-01-14)",
     "4,588",
     "Yes",
-    "13 (4)",
-    "8",
+    "12 (4)",
+    "7",
     "2015 (1)",
     "425.3"
    ],
@@ -186,8 +186,8 @@
     "1333899306 (2026-01-20)",
     "6,991",
     "Yes",
-    "23 (3)",
-    "15",
+    "18 (2)",
+    "13",
     "2022",
     "392.3"
    ],
@@ -198,7 +198,7 @@
     "Yes",
     "24 (3)",
     "16",
-    "2023 (4)",
+    "2022 (4)",
     "276.5"
    ]
   ]
@@ -218,16 +218,22 @@
     ""
    ],
    [
+    "Survival or prognostic figures, article-level assessment",
+    "74",
+    "50",
+    "124"
+   ],
+   [
     "Estimates; statements containing estimates",
-    "80; 50",
-    "138; 94",
-    "218; 144"
+    "78; 48",
+    "123; 86",
+    "201; 134"
    ],
    [
     "Estimates per article, median (IQR)",
-    "6 (3 to 9)",
-    "18.5 (12.5 to 23)",
-    "11 (6 to 23)"
+    "6 (2 to 9)",
+    "16 (10.8 to 20)",
+    "9 (6 to 18)"
    ],
    [
     "Articles with estimates in lead or infobox",
@@ -238,74 +244,98 @@
    [
     "Estimates in lead or infobox",
     "15",
-    "28",
-    "43"
+    "27",
+    "42"
    ],
    [
-    "Endpoint specified beyond 'survival', estimates",
-    "24 (30.0%)",
-    "46 (33.3%)",
-    "70 (32.1%)"
+    "Endpoint stated beyond generic survival terms",
+    "23 (29%)",
+    "39 (32%)",
+    "62 (31%)"
    ],
    [
-    "Context of statements, lead or infobox (sentence; paragraph)",
+    "Statements in lead or infobox: cue in sentence; in paragraph",
     "",
     "",
     ""
    ],
    [
-    "Source population or geography",
-    "2/11 (18%); 2",
-    "13/22 (59%); 18",
-    "15/33 (45%); 20"
+    "Statements, n",
+    "11",
+    "22",
+    "33"
+   ],
+   [
+    "Geographical or registry source",
+    "2 (18%); 2 (18%)",
+    "13 (59%); 18 (82%)",
+    "15 (45%); 20 (61%)"
+   ],
+   [
+    "Clinical subgroup or treatment",
+    "6 (55%); 7 (64%)",
+    "12 (55%); 15 (68%)",
+    "18 (55%); 22 (67%)"
+   ],
+   [
+    "Molecular diagnosis or disease setting",
+    "0 (0%); 0 (0%)",
+    "0 (0%); 0 (0%)",
+    "0 (0%); 0 (0%)"
    ],
    [
     "Period",
-    "0/11 (0%); 0",
-    "6/22 (27%); 11",
-    "6/33 (18%); 11"
-   ],
-   [
-    "Neither",
-    "9/11 (82%); 9",
-    "8/22 (36%); 4",
-    "17/33 (52%); 13"
+    "0 (0%); 0 (0%)",
+    "6 (27%); 11 (50%)",
+    "6 (18%); 11 (33%)"
    ],
    [
     "Citation",
-    "11/11 (100%); 11",
-    "20/22 (91%); 20",
-    "31/33 (94%); 31"
+    "11 (100%); 11 (100%)",
+    "20 (91%); 20 (91%)",
+    "31 (94%); 31 (94%)"
    ],
    [
-    "Context of statements, remaining article (sentence; paragraph)",
+    "Statements in remaining article: cue in sentence; in paragraph",
     "",
     "",
     ""
    ],
    [
-    "Source population or geography",
-    "3/39 (8%); 11",
-    "14/72 (19%); 31",
-    "17/111 (15%); 42"
+    "Statements, n",
+    "37",
+    "64",
+    "101"
+   ],
+   [
+    "Geographical or registry source",
+    "3 (8%); 11 (30%)",
+    "14 (22%); 27 (42%)",
+    "17 (17%); 38 (38%)"
+   ],
+   [
+    "Clinical subgroup or treatment",
+    "30 (81%); 37 (100%)",
+    "46 (72%); 60 (94%)",
+    "76 (75%); 97 (96%)"
+   ],
+   [
+    "Molecular diagnosis or disease setting",
+    "4 (11%); 7 (19%)",
+    "2 (3%); 6 (9%)",
+    "6 (6%); 13 (13%)"
    ],
    [
     "Period",
-    "11/39 (28%); 23",
-    "12/72 (17%); 25",
-    "23/111 (21%); 48"
-   ],
-   [
-    "Neither",
-    "26/39 (67%); 13",
-    "51/72 (71%); 28",
-    "77/111 (69%); 41"
+    "11 (30%); 22 (59%)",
+    "11 (17%); 23 (36%)",
+    "22 (22%); 45 (45%)"
    ],
    [
     "Citation",
-    "24/39 (62%); 39",
-    "50/72 (69%); 71",
-    "74/111 (67%); 110"
+    "23 (62%); 37 (100%)",
+    "44 (69%); 63 (98%)",
+    "67 (66%); 100 (99%)"
    ],
    [
     "Cited sources (citation occurrences)",
@@ -315,33 +345,33 @@
    ],
    [
     "Occurrences; unique sources",
-    "55; 40",
-    "91; 62",
-    "146; 102"
+    "54; 39",
+    "83; 58",
+    "137; 97"
    ],
    [
     "Publication year determinable",
-    "41 (74.5%)",
-    "76 (83.5%)",
-    "117 (80.1%)"
+    "41 (76%)",
+    "68 (82%)",
+    "109 (80%)"
    ],
    [
     "Published 2016 or earlier, of dated",
-    "27 (65.9%)",
-    "39 (51.3%)",
-    "66 (56.4%)"
-   ],
-   [
-    "Median publication year",
-    "2014",
-    "2016",
-    "2015"
+    "27 (66%)",
+    "38 (56%)",
+    "65 (60%)"
    ],
    [
     "Heterogeneity and uncertainty (articles)",
     "",
     "",
     ""
+   ],
+   [
+    "Uncertainty or variability addressed (article-level assessment)",
+    "9",
+    "8",
+    "17"
    ],
    [
     "Heterogeneity (H)",
@@ -356,10 +386,16 @@
     "6"
    ],
    [
-    "Individual variability (Vi)",
+    "Individual variability (Vi), broader definition",
     "1",
     "0",
     "1"
+   ],
+   [
+    "Individual variability (Vi), strict definition",
+    "0",
+    "0",
+    "0"
    ],
    [
     "Contextual qualification of estimates (Ec)",
@@ -380,31 +416,31 @@
     "4"
    ],
    [
-    "Sensitivity analyses",
+    "Sensitivity analysis: initial rule set",
     "",
     "",
     ""
    ],
    [
-    "Initial rule set: U1 / U2a (articles)",
+    "Estimates",
+    "81",
+    "138",
+    "219"
+   ],
+   [
+    "U1 (variability) / U2a (caveat or qualification), articles",
     "1 / 2",
     "4 / 1",
     "5 / 3"
-   ],
-   [
-    "Manual item 'uncertainty or variability' (articles)",
-    "9",
-    "8",
-    "17"
    ]
   ],
   "subheads": [
    "Numerical prognostic estimates",
-   "Context of statements, lead or infobox (sentence; paragraph)",
-   "Context of statements, remaining article (sentence; paragraph)",
+   "Statements in lead or infobox: cue in sentence; in paragraph",
+   "Statements in remaining article: cue in sentence; in paragraph",
    "Cited sources (citation occurrences)",
    "Heterogeneity and uncertainty (articles)",
-   "Sensitivity analyses"
+   "Sensitivity analysis: initial rule set"
   ]
  },
  "S1": {
@@ -585,9 +621,9 @@
    [
     "survival, unspecified",
     "55",
-    "91",
-    "37",
-    "146"
+    "84",
+    "36",
+    "139"
    ],
    [
     "overall survival",
@@ -613,16 +649,16 @@
    [
     "progression- or event-free survival",
     "6",
-    "7",
+    "6",
     "0",
-    "13"
+    "12"
    ],
    [
     "recurrence or relapse",
     "1",
-    "7",
+    "6",
     "1",
-    "8"
+    "7"
    ],
    [
     "cure or remission",
@@ -634,23 +670,23 @@
    [
     "mortality or death",
     "2",
-    "14",
+    "11",
     "1",
-    "16"
+    "13"
    ],
    [
     "life expectancy",
-    "2",
-    "3",
     "1",
-    "5"
+    "1",
+    "1",
+    "2"
    ],
    [
     "other or ambiguous",
-    "1",
-    "1",
     "0",
-    "2"
+    "0",
+    "0",
+    "0"
    ]
   ]
  },
@@ -658,13 +694,13 @@
   "header": [
    "Statements",
    "n",
-   "Geography",
-   "Clinical subgroup",
+   "Geographical or registry source",
+   "Clinical subgroup or treatment",
+   "Molecular diagnosis or disease setting",
    "Period",
    "Time origin",
-   "Neither geography nor period",
    "Citation",
-   "Endpoint specified",
+   "Endpoint stated",
    "All four profile components"
   ],
   "rows": [
@@ -674,34 +710,34 @@
     "2 / 2 / 2",
     "6 / 7 / 7",
     "0 / 0 / 0",
+    "0 / 0 / 0",
     "1 / 2 / 3",
-    "9 / 9 / 9",
     "11 / 11 / 11",
     "2",
     "0 / 0 / 0"
    ],
    [
     "Neuro-oncology, remaining article",
-    "39",
+    "37",
     "3 / 9 / 11",
-    "32 / 38 / 39",
-    "11 / 17 / 23",
-    "3 / 6 / 11",
-    "26 / 18 / 13",
-    "24 / 31 / 39",
-    "12",
+    "30 / 36 / 37",
+    "4 / 4 / 7",
+    "11 / 17 / 22",
+    "2 / 5 / 10",
+    "23 / 29 / 37",
+    "11",
     "1 / 4 / 7"
    ],
    [
     "Neuro-oncology, all",
-    "50",
+    "48",
     "5 / 11 / 13",
-    "38 / 45 / 46",
-    "11 / 17 / 23",
-    "4 / 8 / 14",
-    "35 / 27 / 22",
-    "35 / 42 / 50",
-    "14",
+    "36 / 43 / 44",
+    "4 / 4 / 7",
+    "11 / 17 / 22",
+    "3 / 7 / 13",
+    "34 / 40 / 48",
+    "13",
     "1 / 4 / 7"
    ],
    [
@@ -709,72 +745,72 @@
     "22",
     "13 / 16 / 18",
     "12 / 15 / 15",
+    "0 / 0 / 0",
     "6 / 8 / 11",
     "2 / 4 / 5",
-    "8 / 5 / 4",
     "20 / 20 / 20",
     "1",
     "1 / 1 / 1"
    ],
    [
     "Comparator, remaining article",
-    "72",
-    "14 / 20 / 31",
-    "52 / 61 / 68",
-    "12 / 18 / 25",
-    "10 / 15 / 21",
-    "51 / 41 / 28",
-    "50 / 62 / 71",
-    "30",
-    "2 / 4 / 7"
+    "64",
+    "14 / 18 / 27",
+    "46 / 53 / 60",
+    "2 / 3 / 6",
+    "11 / 16 / 23",
+    "11 / 15 / 21",
+    "44 / 55 / 63",
+    "24",
+    "2 / 3 / 6"
    ],
    [
     "Comparator, all",
-    "94",
-    "27 / 36 / 49",
-    "64 / 76 / 83",
-    "18 / 26 / 36",
-    "12 / 19 / 26",
-    "59 / 46 / 32",
-    "70 / 82 / 91",
-    "31",
-    "3 / 5 / 8"
+    "86",
+    "27 / 34 / 45",
+    "58 / 68 / 75",
+    "2 / 3 / 6",
+    "17 / 24 / 34",
+    "13 / 19 / 26",
+    "64 / 75 / 83",
+    "25",
+    "3 / 4 / 7"
    ],
    [
     "All, lead or infobox",
     "33",
     "15 / 18 / 20",
     "18 / 22 / 22",
+    "0 / 0 / 0",
     "6 / 8 / 11",
     "3 / 6 / 8",
-    "17 / 14 / 13",
     "31 / 31 / 31",
     "3",
     "1 / 1 / 1"
    ],
    [
     "All, remaining article",
-    "111",
-    "17 / 29 / 42",
-    "84 / 99 / 107",
-    "23 / 35 / 48",
-    "13 / 21 / 32",
-    "77 / 59 / 41",
-    "74 / 93 / 110",
-    "42",
-    "3 / 8 / 14"
+    "101",
+    "17 / 27 / 38",
+    "76 / 89 / 97",
+    "6 / 7 / 13",
+    "22 / 33 / 45",
+    "13 / 20 / 31",
+    "67 / 84 / 100",
+    "35",
+    "3 / 7 / 13"
    ],
    [
     "All, all",
-    "144",
-    "32 / 47 / 62",
-    "102 / 121 / 129",
-    "29 / 43 / 59",
-    "16 / 27 / 40",
-    "94 / 73 / 54",
-    "105 / 124 / 141",
-    "45",
-    "4 / 9 / 15"
+    "134",
+    "32 / 45 / 58",
+    "94 / 111 / 119",
+    "6 / 7 / 13",
+    "28 / 41 / 56",
+    "16 / 26 / 39",
+    "98 / 115 / 131",
+    "38",
+    "4 / 8 / 14"
    ]
   ]
  },
@@ -794,39 +830,39 @@
   "rows": [
    [
     "Neuro-oncology",
-    "55",
-    "40",
+    "54",
+    "39",
     "41",
-    "14",
+    "13",
     "2014",
     "27 (65.9%)",
     "2012",
     "23 (71.9%)",
-    "other journal article 9; registry or statistics resource 8; web page or other 7; book or chapter 5; clinical trial 5; review or meta-analysis 5; guideline or consensus 1"
+    "other journal article 9; registry or statistics resource 8; web page or other 6; book or chapter 5; clinical trial 5; review or meta-analysis 5; guideline or consensus 1"
    ],
    [
     "Comparator",
-    "91",
-    "62",
-    "76",
+    "83",
+    "58",
+    "68",
     "15",
     "2016",
-    "39 (51.3%)",
-    "2015",
-    "31 (58.5%)",
-    "other journal article 19; registry or statistics resource 12; book or chapter 10; review or meta-analysis 8; web page or other 6; clinical trial 5; guideline or consensus 2"
+    "38 (55.9%)",
+    "2014",
+    "30 (61.2%)",
+    "other journal article 16; registry or statistics resource 12; book or chapter 11; review or meta-analysis 8; web page or other 6; clinical trial 4; guideline or consensus 1"
    ],
    [
     "All",
-    "146",
-    "102",
-    "117",
-    "29",
+    "137",
+    "97",
+    "109",
+    "28",
     "2015",
-    "66 (56.4%)",
+    "65 (59.6%)",
     "2014",
-    "54 (63.5%)",
-    "other journal article 28; registry or statistics resource 20; book or chapter 15; review or meta-analysis 13; web page or other 13; clinical trial 10; guideline or consensus 3"
+    "53 (65.4%)",
+    "other journal article 25; registry or statistics resource 20; book or chapter 16; review or meta-analysis 13; web page or other 12; clinical trial 9; guideline or consensus 2"
    ]
   ]
  },
@@ -1045,18 +1081,18 @@
    [
     "Estimates, whole article",
     "124",
-    "218",
-    "0.44 (−0.12 to 0.83)",
-    "0.38 (−0.01 to 0.73)",
-    "5.5 (−8.7 to 19.8)"
+    "201",
+    "0.43 (−0.13 to 0.83)",
+    "0.43 (−0.03 to 0.79)",
+    "4.5 (−9.1 to 18.2)"
    ],
    [
     "Estimates, lead, infobox and prognosis sections",
     "124",
-    "145",
-    "0.40 (−0.16 to 0.83)",
-    "0.62 (0.05 to 0.82)",
-    "1.2 (−9.7 to 12.2)"
+    "136",
+    "0.40 (−0.14 to 0.81)",
+    "0.65 (0.10 to 0.85)",
+    "0.7 (−9.6 to 11.0)"
    ],
    [
     "Evaluative terms, all",
@@ -1161,7 +1197,7 @@
    [
     "Brain metastasis",
     "5",
-    "3",
+    "2",
     "5",
     "3",
     "0",
@@ -1170,7 +1206,7 @@
    [
     "Anaplastic astrocytoma",
     "5",
-    "3",
+    "2",
     "4",
     "0",
     "0",
@@ -1188,7 +1224,7 @@
    [
     "Colorectal cancer",
     "8",
-    "23",
+    "19",
     "4",
     "8",
     "2",
@@ -1206,7 +1242,7 @@
    [
     "Prostate cancer",
     "3",
-    "11",
+    "6",
     "3",
     "5",
     "3",
@@ -1224,7 +1260,7 @@
    [
     "Acute myeloid leukemia",
     "3",
-    "13",
+    "12",
     "4",
     "12",
     "2",
@@ -1233,7 +1269,7 @@
    [
     "Lung cancer",
     "13",
-    "23",
+    "18",
     "6",
     "10",
     "2",
@@ -1256,7 +1292,8 @@
    "U1 (initial)",
    "U2a (initial)",
    "Vg",
-   "Vi",
+   "Vi (broader)",
+   "Vi (strict)",
    "Ec",
    "Ex",
    "Ee"
@@ -1268,12 +1305,14 @@
     "Yes",
     "No",
     "Yes",
+    "No",
     "Yes",
     "No",
     "Yes"
    ],
    [
     "Brain tumor",
+    "No",
     "No",
     "No",
     "No",
@@ -1290,6 +1329,7 @@
     "No",
     "No",
     "No",
+    "No",
     "No"
    ],
    [
@@ -1300,10 +1340,12 @@
     "No",
     "No",
     "No",
+    "No",
     "No"
    ],
    [
     "Medulloblastoma",
+    "No",
     "No",
     "No",
     "No",
@@ -1318,12 +1360,14 @@
     "Yes",
     "No",
     "No",
+    "No",
     "Yes",
     "Yes",
     "No"
    ],
    [
     "Ependymoma",
+    "No",
     "No",
     "No",
     "No",
@@ -1340,10 +1384,12 @@
     "No",
     "No",
     "No",
+    "No",
     "No"
    ],
    [
     "Anaplastic astrocytoma",
+    "No",
     "No",
     "No",
     "No",
@@ -1360,11 +1406,13 @@
     "No",
     "No",
     "No",
+    "No",
     "No"
    ],
    [
     "Colorectal cancer",
     "Yes",
+    "No",
     "No",
     "No",
     "No",
@@ -1376,6 +1424,7 @@
     "Melanoma",
     "No",
     "Yes",
+    "No",
     "No",
     "No",
     "Yes",
@@ -1390,6 +1439,7 @@
     "No",
     "No",
     "No",
+    "No",
     "No"
    ],
    [
@@ -1400,10 +1450,12 @@
     "No",
     "No",
     "No",
+    "No",
     "Yes"
    ],
    [
     "Acute myeloid leukemia",
+    "No",
     "No",
     "No",
     "No",
@@ -1420,6 +1472,7 @@
     "No",
     "No",
     "No",
+    "No",
     "No"
    ],
    [
@@ -1427,6 +1480,7 @@
     "Yes",
     "No",
     "Yes",
+    "No",
     "No",
     "No",
     "No",
@@ -1503,17 +1557,17 @@
    [
     "Brain metastasis",
     "0",
-    "3 / 3",
+    "2 / 2",
     "1379531826 (2026-10-10)",
-    "3 / 3",
+    "2 / 2",
     "unchanged"
    ],
    [
     "Anaplastic astrocytoma",
     "0",
-    "3 / 3",
+    "2 / 2",
     "1383749572 (2026-11-04)",
-    "3 / 4",
+    "2 / 3",
     "unchanged"
    ],
    [
@@ -1527,9 +1581,9 @@
    [
     "Colorectal cancer",
     "13",
-    "23 / 23",
+    "19 / 19",
     "1383115743 (2026-11-01)",
-    "23 / 23",
+    "19 / 19",
     "unchanged"
    ],
    [
@@ -1543,9 +1597,9 @@
    [
     "Prostate cancer",
     "0",
-    "11 / 11",
+    "6 / 6",
     "1382734472 (2026-10-30)",
-    "11 / 11",
+    "6 / 6",
     "unchanged"
    ],
    [
@@ -1559,17 +1613,17 @@
    [
     "Acute myeloid leukemia",
     "0",
-    "13 / 13",
+    "12 / 12",
     "1386524030 (2026-11-19)",
-    "13 / 13",
+    "12 / 12",
     "unchanged"
    ],
    [
     "Lung cancer",
     "0",
-    "23 / 23",
+    "18 / 18",
     "1387383661 (2026-11-23)",
-    "23 / 23",
+    "18 / 18",
     "unchanged"
    ],
    [
@@ -1582,23 +1636,23 @@
    ]
   ]
  },
- "table3": {
+ "table4": {
   "header": [
    "Feature of the online text",
    "Observation in this corpus",
-   "Possible reading",
+   "Possible difficulty (hypothetical)",
    "Approach in consultation"
   ],
   "rows": [
    [
     "Typical or median survival without its distribution",
     "Glioblastoma lead: typical survival of 10 to 13 months, with no statement that individual outcomes vary",
-    "Median read as an expected or maximum survival time",
-    "Explain that a median describes a population distribution; if the patient wishes, describe a range of scenarios [@gould,@kirkeboen,@kiely,@nahm]"
+    "Figure read as an expected or maximum survival time",
+    "Clarify what the figure represents (for example a median); explain that it describes a population distribution and, if the patient wishes, describe a range of scenarios [@gould,@kirkeboen,@kiely,@nahm]"
    ],
    [
-    "Source population not stated",
-    "Population or geography in the sentence for 5 of 50 neuro-oncology statements",
+    "Clinical population incompletely specified",
+    "No neuro-oncology lead or infobox statement named a molecular diagnosis or disease setting; 2 of 11 named a geographical or registry source",
     "Estimate assumed to apply to everyone with the diagnosis",
     "Establish the integrated diagnosis, disease setting and the cohort to which the patient belongs [@louis,@weller,@sperduto]"
    ],
@@ -1612,17 +1666,17 @@
     "Non-identical estimates for the same quantity",
     "Glioblastoma five-year survival given as below 10%, fewer than 5 to 10%, fewer than 1 to 3% and 6.8%",
     "Perceived contradiction; uncertainty about which figure to trust",
-    "Explain differences in population, endpoint and period rather than identifying one figure as correct [@gilligan]"
+    "Establish whether differences reflect population, endpoint, period or source accuracy before discussing which estimates are relevant to the patient [@gilligan]"
    ],
    [
     "Prognostic factors without individual variability",
-    "Heterogeneity in 17 of 17 articles; individual variability in 1",
+    "Heterogeneity in 17 of 17 articles; individual variability in 1 (broader definition)",
     "Subgroup membership read as determining the individual outcome",
     "Explain that outcomes vary within clinically similar groups [@han,@kirkeboen]"
    ],
    [
     "Different endpoints in one article",
-    "More than one endpoint category in 15 articles; endpoint unspecified for 146 of 218 estimates",
+    "More than one endpoint category in 13 articles; generic survival terms for 139 of 201 estimates",
     "Survival, progression-free survival and recurrence treated as interchangeable",
     "Name the endpoint and its time origin when discussing any figure"
    ],
@@ -1637,6 +1691,118 @@
     "Estimates in the lead or infobox of 6 of 9 neuro-oncology articles",
     "Information exceeds the level of detail the patient wished to receive",
     "Ask what has been read and establish information preferences before further discussion [@malmstrom,@applebaum,@gilligan]"
+   ]
+  ]
+ },
+ "table3": {
+  "header": [
+   "Article",
+   "Location",
+   "Estimates",
+   "Endpoint category",
+   "Context cues (sentence or paragraph)",
+   "Period stated",
+   "Cited sources (publication years)"
+  ],
+  "rows": [
+   [
+    "Glioblastoma",
+    "Infobox",
+    "~12 months, <10%",
+    "life expectancy; survival, unspecified",
+    "clinical subgroup or treatment",
+    "no",
+    "book or chapter; registry or statistics resource (2014, 2019)"
+   ],
+   [
+    "Glioblastoma",
+    "Lead",
+    "10 to 13 months, fewer than 5 to 10%",
+    "survival, unspecified",
+    "none",
+    "no",
+    "clinical trial; other journal article; registry or statistics resource (2009, 2019, 2022)"
+   ],
+   [
+    "Glioblastoma",
+    "Lead",
+    "three months",
+    "survival, unspecified",
+    "clinical subgroup or treatment",
+    "no",
+    "book or chapter (2007)"
+   ],
+   [
+    "Brain tumor",
+    "Infobox",
+    "33%",
+    "survival, unspecified",
+    "geographical source",
+    "no",
+    "registry or statistics resource (undated)"
+   ],
+   [
+    "Brain tumor",
+    "Lead",
+    "33%",
+    "survival, unspecified",
+    "geographical source, clinical subgroup or treatment",
+    "no",
+    "registry or statistics resource (undated)"
+   ],
+   [
+    "Meningioma",
+    "Infobox",
+    "95%",
+    "survival, unspecified",
+    "clinical subgroup or treatment",
+    "no",
+    "book or chapter (2011)"
+   ],
+   [
+    "Meningioma",
+    "Lead",
+    "fewer than 20%",
+    "recurrence or relapse",
+    "clinical subgroup or treatment",
+    "no",
+    "book or chapter (2017)"
+   ],
+   [
+    "Medulloblastoma",
+    "Infobox",
+    "72.1%",
+    "survival, unspecified",
+    "none",
+    "no",
+    "registry or statistics resource (2018)"
+   ],
+   [
+    "Medulloblastoma",
+    "Lead",
+    "60%, 52%, 47%",
+    "relative or net survival",
+    "clinical subgroup or treatment",
+    "no",
+    "other journal article (2012)"
+   ],
+   [
+    "Oligodendroglioma",
+    "Infobox",
+    "74.1%",
+    "survival, unspecified",
+    "none",
+    "no",
+    "registry or statistics resource (2018)"
+   ],
+   [
+    "Ependymoma",
+    "Infobox",
+    "83.9%",
+    "survival, unspecified",
+    "none",
+    "no",
+    "registry or statistics resource (2018)"
    ]
   ]
  },

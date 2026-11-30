@@ -1,7 +1,7 @@
 {
-  "title": "Numerical prognostic estimates and uncertainty in English Wikipedia articles on brain tumours and common cancers: analysis code and data",
+  "title": "Contextualisation and uncertainty of numerical prognostic estimates in Wikipedia articles on brain tumours and other cancers: analysis code and data",
   "upload_type": "software",
-  "description": "Analysis code and data for a rule-based content analysis of numerical prognostic estimates, their endpoints and textual context, cited sources, and statements on heterogeneity, individual variability and the limitations of estimates in 17 English Wikipedia articles on brain tumours and common cancers, pinned to revisions of 22 January 2026. Includes archived revisions with checksums, initial and corpus-refined rule sets, unit tests, article-level manual assessment, derived data, analysis outputs and an investigator verification package.",
+  "description": "Analysis code and data for a two-level content analysis (structured article-level assessment and rule-based statement-level analysis) of numerical prognostic estimates, their endpoints and textual context, cited sources, and statements on heterogeneity, individual variability and the limitations of estimates in 17 English Wikipedia articles on brain tumours and other cancers, pinned to revisions of 22 January 2026. Includes archived revisions with checksums, initial and corpus-refined rule sets, unit tests, the article-level assessment, derived data, analysis outputs and an investigator verification package.",
   "creators": [
     {
       "name": "Lawson McLean, Aaron",
@@ -31,5 +31,5 @@
     "content analysis"
   ],
   "access_right": "open",
-  "version": "1.1.0"
+  "version": "1.2.0"
 }

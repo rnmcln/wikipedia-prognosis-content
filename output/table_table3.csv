@@ -1,9 +1,12 @@
-Feature of the online text,Observation in this corpus,Possible reading,Approach in consultation
-Typical or median survival without its distribution,"Glioblastoma lead: typical survival of 10 to 13 months, with no statement that individual outcomes vary",Median read as an expected or maximum survival time,"Explain that a median describes a population distribution; if the patient wishes, describe a range of scenarios [@gould,@kirkeboen,@kiely,@nahm]"
-Source population not stated,Population or geography in the sentence for 5 of 50 neuro-oncology statements,Estimate assumed to apply to everyone with the diagnosis,"Establish the integrated diagnosis, disease setting and the cohort to which the patient belongs [@louis,@weller,@sperduto]"
-Period not stated,"No period stated for any of the 11 neuro-oncology lead or infobox statements, even at paragraph level",Older estimates taken to reflect current diagnosis and treatment,"Discuss changes in classification and treatment since the source cohort was diagnosed [@louis,@weller]"
-Non-identical estimates for the same quantity,"Glioblastoma five-year survival given as below 10%, fewer than 5 to 10%, fewer than 1 to 3% and 6.8%",Perceived contradiction; uncertainty about which figure to trust,"Explain differences in population, endpoint and period rather than identifying one figure as correct [@gilligan]"
-Prognostic factors without individual variability,Heterogeneity in 17 of 17 articles; individual variability in 1,Subgroup membership read as determining the individual outcome,"Explain that outcomes vary within clinically similar groups [@han,@kirkeboen]"
-Different endpoints in one article,More than one endpoint category in 15 articles; endpoint unspecified for 146 of 218 estimates,"Survival, progression-free survival and recurrence treated as interchangeable",Name the endpoint and its time origin when discussing any figure
-Technical prognostic text,Median Flesch-Kincaid grade 12.8 in prognosis sections,Difficulty interpreting the text without support,Use plain language and check understanding [@gilligan]
-Estimates encountered before preferences are known,Estimates in the lead or infobox of 6 of 9 neuro-oncology articles,Information exceeds the level of detail the patient wished to receive,"Ask what has been read and establish information preferences before further discussion [@malmstrom,@applebaum,@gilligan]"
+Article,Location,Estimates,Endpoint category,Context cues (sentence or paragraph),Period stated,Cited sources (publication years)
+Glioblastoma,Infobox,"~12 months, <10%","life expectancy; survival, unspecified",clinical subgroup or treatment,no,"book or chapter; registry or statistics resource (2014, 2019)"
+Glioblastoma,Lead,"10 to 13 months, fewer than 5 to 10%","survival, unspecified",none,no,"clinical trial; other journal article; registry or statistics resource (2009, 2019, 2022)"
+Glioblastoma,Lead,three months,"survival, unspecified",clinical subgroup or treatment,no,book or chapter (2007)
+Brain tumor,Infobox,33%,"survival, unspecified",geographical source,no,registry or statistics resource (undated)
+Brain tumor,Lead,33%,"survival, unspecified","geographical source, clinical subgroup or treatment",no,registry or statistics resource (undated)
+Meningioma,Infobox,95%,"survival, unspecified",clinical subgroup or treatment,no,book or chapter (2011)
+Meningioma,Lead,fewer than 20%,recurrence or relapse,clinical subgroup or treatment,no,book or chapter (2017)
+Medulloblastoma,Infobox,72.1%,"survival, unspecified",none,no,registry or statistics resource (2018)
+Medulloblastoma,Lead,"60%, 52%, 47%",relative or net survival,clinical subgroup or treatment,no,other journal article (2012)
+Oligodendroglioma,Infobox,74.1%,"survival, unspecified",none,no,registry or statistics resource (2018)
+Ependymoma,Infobox,83.9%,"survival, unspecified",none,no,registry or statistics resource (2018)

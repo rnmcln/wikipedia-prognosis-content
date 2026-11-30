@@ -56,17 +56,18 @@ def order():
 
 # ------------------------------------------------------------------ Figure 1
 names, y = order()
-cols = [("headline_estimate", "Lead"), ("hl_geo_W2", "Pop"), ("hl_period_W2", "Per"),
-        ("H", "H"), ("V_general", "Vg"), ("V_individual", "Vi"), ("E_context", "Ec"),
+cols = [("headline_estimate", "Lead"), ("hl_geo_W2", "Src"), ("hl_sub_W2", "Clin"), ("hl_period_W2", "Per"),
+        ("jk_uncertainty_variability", "Art"), ("H", "H"), ("V_general", "Vg"), ("V_individual", "Vi"), ("E_context", "Ec"),
         ("E_caveat", "Ex")]
 fig = plt.figure(figsize=(6.85, 3.3))
-gs = fig.add_gridspec(1, 2, width_ratios=[1.15, 1], wspace=0.06)
+gs = fig.add_gridspec(1, 2, width_ratios=[1.35, 0.85], wspace=0.06)
 ax = fig.add_subplot(gs[0])
 for j, (c, lab) in enumerate(cols):
     v = AR.loc[names, c].astype(bool).values
     ax.scatter(np.full(v.sum(), j), y[v], s=20, color=INK, linewidths=0)
     ax.scatter(np.full((~v).sum(), j), y[~v], s=20, facecolors="white", edgecolors=LIGHT, linewidths=0.6)
-ax.axvline(2.5, color=FAINT, lw=0.5)
+ax.axvline(3.5, color=FAINT, lw=0.5)
+ax.axvline(4.5, color=FAINT, lw=0.5, ls=(0, (2, 2)))
 ax.set_xticks(range(len(cols)), [c[1] for c in cols], fontsize=6.5)
 ax.xaxis.tick_top()
 ax.tick_params(axis="x", length=0, pad=2)
@@ -92,11 +93,11 @@ bx.text(0.0, 1.07, "B", transform=bx.transAxes, fontsize=8, va="top")
 save(fig, "Figure1")
 
 # ------------------------------------------------------------------ Figure 2
-rows = [("geography", "Source population or geography"), ("period", "Period"),
-        ("neither_geo_nor_period", "Neither of these"), ("citation", "Citation")]
+rows = [("geography", "Geographical or registry source"), ("subgroup", "Clinical subgroup or treatment"),
+        ("diagnostic_setting", "Molecular diagnosis or disease setting"), ("period", "Period"), ("citation", "Citation")]
 groups = [("neuro", "Neuro-oncology"), ("other", "Comparator cancers")]
 locs = [("headline", "Lead or infobox"), ("body", "Remaining article")]
-fig, axes = plt.subplots(1, 2, figsize=(6.85, 2.6), sharey=True)
+fig, axes = plt.subplots(1, 2, figsize=(6.85, 3.1), sharey=True)
 fig.subplots_adjust(wspace=0.22)
 for k, (g, glab) in enumerate(groups):
     ax = axes[k]
@@ -116,7 +117,7 @@ for k, (g, glab) in enumerate(groups):
             else:
                 ax.scatter([p[0]], [yv], facecolors="white", edgecolors=INK, **mk)
             ax.scatter([p[2]], [yv], marker="|", s=30, color=INK, zorder=3, linewidths=0.8)
-            ax.text(102, yv, f"n = {n}", fontsize=5.5, color=MID, va="center", clip_on=False)
+            ax.text(106, yv, f"n = {n}", fontsize=5.5, color=MID, va="center", clip_on=False)
         yt.append(yy - 0.16)
         yl.append(flab)
         yy -= 1
@@ -160,7 +161,7 @@ ax.set_xlabel("Publication year of cited source")
 ax.spines["left"].set_visible(False)
 ax.text(2016.2, y.max() + 1.0, "published 2016\nor earlier", ha="right", va="bottom", fontsize=5.8, color=MID)
 ax.set_ylim(-0.8, y.max() + 2.6)
-save(fig, "Figure3")
+save(fig, "SupplementaryFigure2")
 
 # ------------------------------------------------------------------ Supplementary Figure 1
 d = AR.copy()

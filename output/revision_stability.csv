@@ -1,18 +1,18 @@
 article,cur_revid,cur_date,revised,edits_to_window_end,estimates_ref,estimates_cur,estimates_winend,V_individual_ref,E_context_ref,E_caveat_ref,V_general_ref,V_individual_cur,E_context_cur,E_caveat_cur,V_general_cur
 Glioblastoma,1387617887,2026-11-24,True,1,26,26,26,True,True,False,False,True,True,False,False
 Astrocytoma,1388679166,2026-11-29,True,1,9,9,9,False,False,False,True,False,False,False,True
-Anaplastic astrocytoma,1383749572,2026-11-04,True,0,3,4,3,False,False,False,False,False,False,False,False
+Anaplastic astrocytoma,1383749572,2026-11-04,True,0,2,3,2,False,False,False,False,False,False,False,False
 Oligodendroglioma,1380532232,2026-10-16,True,0,6,6,6,False,True,True,False,False,True,True,False
 Meningioma,1388528272,2026-11-28,True,0,6,6,6,False,False,False,False,False,False,False,False
 Ependymoma,1329541409,2025-12-26,False,0,1,1,1,False,False,False,False,False,False,False,False
 Medulloblastoma,1381084650,2026-10-19,True,0,17,19,17,False,True,False,False,False,True,False,False
-Brain metastasis,1379531826,2026-10-10,True,0,3,3,3,False,False,False,True,False,False,False,True
+Brain metastasis,1379531826,2026-10-10,True,0,2,2,2,False,False,False,True,False,False,False,True
 Brain tumor,1388304525,2026-11-27,True,1,9,9,9,False,False,False,False,False,False,False,False
 Breast cancer,1387728470,2026-11-25,True,3,24,24,24,False,False,False,True,False,False,False,True
-Prostate cancer,1382734472,2026-10-30,True,0,11,11,11,False,False,False,True,False,False,False,True
-Lung cancer,1387383661,2026-11-23,True,0,23,23,23,False,False,False,True,False,False,False,True
-Colorectal cancer,1383115743,2026-11-01,True,13,23,23,23,False,False,False,False,False,False,False,False
+Prostate cancer,1382734472,2026-10-30,True,0,6,6,6,False,False,False,True,False,False,False,True
+Lung cancer,1387383661,2026-11-23,True,0,18,18,18,False,False,False,True,False,False,False,True
+Colorectal cancer,1383115743,2026-11-01,True,13,19,19,19,False,False,False,False,False,False,False,False
 Pancreatic cancer,1385091259,2026-11-11,True,1,14,19,14,False,False,False,True,False,False,False,True
 Melanoma,1385073054,2026-11-11,True,1,23,23,23,False,True,False,False,False,True,False,False
-Acute myeloid leukemia,1386524030,2026-11-19,True,0,13,13,13,False,False,True,False,False,False,True,False
+Acute myeloid leukemia,1386524030,2026-11-19,True,0,12,12,12,False,False,True,False,False,False,True,False
 Hodgkin lymphoma,1387966998,2026-11-26,True,0,7,7,7,False,False,False,False,False,False,False,False

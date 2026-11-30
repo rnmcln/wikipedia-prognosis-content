@@ -22,7 +22,7 @@ reported alongside them.
 
 | File | Content | Rows | Estimated time |
 |---|---|---|---|
-| `statement_verification.xlsx` | Statements and units to check (frames F1 to F6, see CODEBOOK section 2) | 191 | 3 to 4 hours |
+| `statement_verification.xlsx` | Statements and units to check (frames F1 to F6, see CODEBOOK section 2), sorted by `priority` | 221 | priority 1: about 1 hour; all rows: 4 to 5 hours |
 | `source_traceability.xlsx` | Neuro-oncology lead and infobox estimates, with cited sources to open | 15 | 2 to 3 hours |
 | `CODEBOOK.md` | Definitions and completion rules | | read first (15 min) |
 | `*_frame.csv` | The same sampling frames as plain CSV (for reference; do not edit) | | |
@@ -30,6 +30,12 @@ reported alongside them.
 
 Random samples (F3, F6) are drawn with seed 20260130 by `code/09_verification_package.py`;
 re-running the script reproduces the same rows.
+
+## Priorities
+
+- **Priority 1 (essential, 37 rows):** all units classified under an uncertainty construct (including the single individual-variability statement and the two explicit caveats) and all neuro-oncology lead and infobox statements. Together with `source_traceability.xlsx`, this is the minimum needed to report investigator verification of the principal findings.
+- **Priority 2 (high):** remaining neuro-oncology statements and keyword-enriched candidates for missed uncertainty statements (terms such as individual, each, median, average, cannot, may not, misleading, historical, representative, applicable, despite, although, even among). The enriched sample supports a targeted check, not an unbiased estimate of sensitivity.
+- **Priority 3 (standard):** random comparator statements and random units without estimates or flags.
 
 ## Procedure
 

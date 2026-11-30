@@ -1,11 +1,11 @@
 Endpoint category,Neuro-oncology,Comparator,Lead or infobox,All
-"survival, unspecified",55,91,37,146
+"survival, unspecified",55,84,36,139
 overall survival,3,3,0,6
 relative or net survival,10,0,3,10
 disease-specific survival,0,0,0,0
-progression- or event-free survival,6,7,0,13
-recurrence or relapse,1,7,1,8
+progression- or event-free survival,6,6,0,12
+recurrence or relapse,1,6,1,7
 cure or remission,0,12,0,12
-mortality or death,2,14,1,16
-life expectancy,2,3,1,5
-other or ambiguous,1,1,0,2
+mortality or death,2,11,1,13
+life expectancy,1,1,1,2
+other or ambiguous,0,0,0,0

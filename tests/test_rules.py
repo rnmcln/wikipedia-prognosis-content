@@ -82,3 +82,16 @@ def test_tumour_size_and_model_values_excluded_in_final_rules():
     t = ("Treatment in mice was effective in shrinking tumor size by 20% and increasing duration of survival.")
     assert vals(t) == []
     assert R0.survival_statistics(t) == [("percentage", "20%")]
+
+
+def test_final_rule_refinements():
+    assert vals("Only four of 66 patients were still alive 5 years after a relapse.") == ["four of 66 patients"]
+    assert vals("Around 20% of people survive five years from their diagnosis.") == ["Around 20%"]
+    assert vals("For those with a life expectancy of less than 10 years, screening is not recommended; survival is high.") == []
+    assert vals("Prognosis across age groups differs especially during the first three years post-diagnosis.") == []
+    assert vals("The poorer prognosis is associated with an age greater than 65 years.") == []
+
+
+def test_final_rule_occurrence_and_case_shares_excluded():
+    assert vals("Those whose cancer has spread nearby (around 15% of diagnoses) have five-year survival rates of 60–80%.") == ["60–80%"]
+    assert vals("Patients in remission have a 50% chance of brain metastases developing; survival is poor.") == []
