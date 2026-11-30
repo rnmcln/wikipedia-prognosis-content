@@ -278,7 +278,8 @@ def _final_keep(text, s, e, kind):
         return True
     before, after = text[max(0, s - 40):s], text[e:e + 30]
     if (FINAL_DUR_TIMEFRAME_BEFORE.search(before) and FINAL_DUR_TIMEFRAME_AFTER.match(after)
-            and (PCT.search(text) or PROPORTION.search(text) or FINAL_X_OF_Y.search(text))):
+            and (PCT.search(text) or PROPORTION.search(text) or FINAL_X_OF_Y.search(text)
+                 or re.search(r"\bper ?cent(?:age)?\b|\bproportion\b", text, re.I))):
         return False
     if FINAL_DUR_CUTOFF_BEFORE.search(before) or FINAL_DUR_PROGRAMME_AFTER.match(after):
         return False

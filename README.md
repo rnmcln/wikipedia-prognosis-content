@@ -20,12 +20,12 @@ Principal results at the reference revisions:
 
 | Measure | Value |
 |---|---|
-| Estimates; statements containing estimates | 201; 134 |
-| Endpoint stated beyond generic survival terms | 62 (30.8%) of estimates |
+| Estimates; statements containing estimates | 200; 133 |
+| Endpoint stated beyond generic survival terms | 62 (31.0%) of estimates |
 | Articles with estimates in lead or infobox | 14 of 17 (6 of 9 neuro-oncology; 91.2% of neuro-oncology page views) |
 | Neuro-oncology lead or infobox statements stating a period / a molecular diagnosis or disease setting / a geographical source | 0 / 0 / 2 of 11 |
-| Statements naming a geographical or registry source, sentence / paragraph | 32 (23.9%) / 58 (43.3%) |
-| Statements stating a period, sentence / paragraph | 28 (20.9%) / 56 (41.8%) |
+| Statements naming a geographical or registry source, sentence / paragraph | 31 (23.3%) / 57 (42.9%) |
+| Statements stating a period, sentence / paragraph | 28 (21.1%) / 56 (42.1%) |
 | Dated citations published 2016 or earlier | 65 (59.6%) |
 | Articles: uncertainty or variability addressed (article-level assessment) | 17 |
 | Articles with H / Vg / Vi broader / Vi strict / Ec / Ex / Ee | 17 / 6 / 1 / 0 / 4 / 2 / 4 |
@@ -44,6 +44,7 @@ code/
   08_tables_and_values.py       tables, supplementary data and the value dictionary
   09_verification_package.py    workbooks for investigator verification (fixed seed)
   10_ingest_verification.py     summary of completed verification workbooks
+  11_audit_package.py           targeted investigator audit workbook of the final outputs
   prognosis_rules.py            corpus-refined rule set (primary)
   rules/initial_rules.py        initial rule set (checksum in data/derived/rules_sha256_initial.txt)
 data/
@@ -51,7 +52,7 @@ data/
   derived/                      revisions, page views, text units, estimates, citations, metadata cache
   human_coding/                 article-level manual assessment and its rules
 output/                         results.json, values.json, tables, supplementary data
-verification/                   codebook and verification workbooks
+verification/                   codebook, investigator audit and verification workbooks
 tests/                          unit tests of the rules on synthetic sentences
 ```
 

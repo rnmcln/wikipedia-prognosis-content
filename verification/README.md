@@ -1,5 +1,21 @@
 # Investigator verification (to be completed by ALM)
 
+## Start here: targeted investigator audit (about 1 to 1.5 hours)
+
+`investigator_audit.xlsx` contains the minimum audit of the final outputs recommended before submission:
+
+| Sheet | Content | Rows |
+|---|---|---|
+| A_headline | all neuro-oncology lead and infobox statements: estimates, endpoints, context cues | 11 |
+| B_constructs | all units classified Vi (broader), Ec or Ex | 11 |
+| C_rule_changes | every value excluded or added by the refined rules | 21 |
+| D_negatives | keyword-enriched units not classified Vi or Ex | 21 |
+| E_sample | random sample of 20 other estimates (seed 20260130) | 20 |
+
+Each row has a `prescreen` note written during rule development; record your own `decision` (confirmed, incorrect, ambiguous) and any `correction`. Two rows need particular attention: the *Melanoma* statement that prognosis cannot be adequately given for rare melanoma types (D_negatives; not classified under any uncertainty construct) and the *Brain tumor* relative mortality difference by ethnicity (E_sample; ambiguous whether a prognostic estimate). Return the completed workbook; corrections are applied in the rules and the wording in `text_after_verification.md` is added to the manuscript.
+
+The larger workbook `statement_verification.xlsx` (below) is optional and supports a more extensive verification.
+
 ## Why this is needed
 
 The rule-based extraction is deterministic and every output is listed, which makes the
@@ -22,7 +38,7 @@ reported alongside them.
 
 | File | Content | Rows | Estimated time |
 |---|---|---|---|
-| `statement_verification.xlsx` | Statements and units to check (frames F1 to F6, see CODEBOOK section 2), sorted by `priority` | 221 | priority 1: about 1 hour; all rows: 4 to 5 hours |
+| `statement_verification.xlsx` | Optional extended verification (frames F1 to F6, see CODEBOOK section 2), sorted by `priority` | 221 | 4 to 5 hours |
 | `source_traceability.xlsx` | Neuro-oncology lead and infobox estimates, with cited sources to open | 15 | 2 to 3 hours |
 | `CODEBOOK.md` | Definitions and completion rules | | read first (15 min) |
 | `*_frame.csv` | The same sampling frames as plain CSV (for reference; do not edit) | | |

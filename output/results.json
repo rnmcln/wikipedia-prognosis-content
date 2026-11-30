@@ -4,11 +4,11 @@
  "context": {
   "all": {
    "all": {
-    "statements": 134,
-    "estimates": 201,
-    "geography_W1": 32,
-    "subgroup_W1": 94,
-    "population_W1": 111,
+    "statements": 133,
+    "estimates": 200,
+    "geography_W1": 31,
+    "subgroup_W1": 93,
+    "population_W1": 110,
     "diagnostic_setting_W1": 6,
     "period_W1": 28,
     "time_origin_W1": 16,
@@ -17,15 +17,15 @@
     "neither_geo_nor_period_W1": 85,
     "profile_W1": {
      "0": 1,
-     "1": 32,
+     "1": 31,
      "2": 64,
      "3": 33,
      "4": 4
     },
     "all_four_W1": 4,
-    "geography_W2": 45,
-    "subgroup_W2": 111,
-    "population_W2": 122,
+    "geography_W2": 44,
+    "subgroup_W2": 110,
+    "population_W2": 121,
     "diagnostic_setting_W2": 7,
     "period_W2": 41,
     "time_origin_W2": 26,
@@ -33,15 +33,15 @@
     "neither_pop_nor_period_W2": 9,
     "neither_geo_nor_period_W2": 66,
     "profile_W2": {
-     "1": 15,
+     "1": 14,
      "2": 64,
      "3": 47,
      "4": 8
     },
     "all_four_W2": 8,
-    "geography_W3": 58,
-    "subgroup_W3": 119,
-    "population_W3": 128,
+    "geography_W3": 57,
+    "subgroup_W3": 118,
+    "population_W3": 127,
     "diagnostic_setting_W3": 13,
     "period_W3": 56,
     "time_origin_W3": 39,
@@ -49,7 +49,7 @@
     "neither_pop_nor_period_W3": 3,
     "neither_geo_nor_period_W3": 49,
     "profile_W3": {
-     "1": 6,
+     "1": 5,
      "2": 51,
      "3": 63,
      "4": 14
@@ -113,11 +113,11 @@
     "caveat_same_section": 0
    },
    "body": {
-    "statements": 101,
-    "estimates": 159,
-    "geography_W1": 17,
-    "subgroup_W1": 76,
-    "population_W1": 82,
+    "statements": 100,
+    "estimates": 158,
+    "geography_W1": 16,
+    "subgroup_W1": 75,
+    "population_W1": 81,
     "diagnostic_setting_W1": 6,
     "period_W1": 22,
     "time_origin_W1": 13,
@@ -126,15 +126,15 @@
     "neither_geo_nor_period_W1": 68,
     "profile_W1": {
      "0": 1,
-     "1": 26,
+     "1": 25,
      "2": 45,
      "3": 26,
      "4": 3
     },
     "all_four_W1": 3,
-    "geography_W2": 27,
-    "subgroup_W2": 89,
-    "population_W2": 92,
+    "geography_W2": 26,
+    "subgroup_W2": 88,
+    "population_W2": 91,
     "diagnostic_setting_W2": 7,
     "period_W2": 33,
     "time_origin_W2": 20,
@@ -142,15 +142,15 @@
     "neither_pop_nor_period_W2": 6,
     "neither_geo_nor_period_W2": 52,
     "profile_W2": {
-     "1": 10,
+     "1": 9,
      "2": 46,
      "3": 38,
      "4": 7
     },
     "all_four_W2": 7,
-    "geography_W3": 38,
-    "subgroup_W3": 97,
-    "population_W3": 98,
+    "geography_W3": 37,
+    "subgroup_W3": 96,
+    "population_W3": 97,
     "diagnostic_setting_W3": 13,
     "period_W3": 45,
     "time_origin_W3": 31,
@@ -158,7 +158,6 @@
     "neither_pop_nor_period_W3": 0,
     "neither_geo_nor_period_W3": 36,
     "profile_W3": {
-     "1": 1,
      "2": 36,
      "3": 51,
      "4": 13
@@ -330,11 +329,11 @@
   },
   "other": {
    "all": {
-    "statements": 86,
-    "estimates": 123,
-    "geography_W1": 27,
-    "subgroup_W1": 58,
-    "population_W1": 73,
+    "statements": 85,
+    "estimates": 122,
+    "geography_W1": 26,
+    "subgroup_W1": 57,
+    "population_W1": 72,
     "diagnostic_setting_W1": 2,
     "period_W1": 17,
     "time_origin_W1": 13,
@@ -343,15 +342,15 @@
     "neither_geo_nor_period_W1": 52,
     "profile_W1": {
      "0": 1,
-     "1": 19,
+     "1": 18,
      "2": 41,
      "3": 22,
      "4": 3
     },
     "all_four_W1": 3,
-    "geography_W2": 34,
-    "subgroup_W2": 68,
-    "population_W2": 77,
+    "geography_W2": 33,
+    "subgroup_W2": 67,
+    "population_W2": 76,
     "diagnostic_setting_W2": 3,
     "period_W2": 24,
     "time_origin_W2": 19,
@@ -359,15 +358,15 @@
     "neither_pop_nor_period_W2": 6,
     "neither_geo_nor_period_W2": 41,
     "profile_W2": {
-     "1": 10,
+     "1": 9,
      "2": 41,
      "3": 31,
      "4": 4
     },
     "all_four_W2": 4,
-    "geography_W3": 45,
-    "subgroup_W3": 75,
-    "population_W3": 83,
+    "geography_W3": 44,
+    "subgroup_W3": 74,
+    "population_W3": 82,
     "diagnostic_setting_W3": 6,
     "period_W3": 34,
     "time_origin_W3": 26,
@@ -375,7 +374,7 @@
     "neither_pop_nor_period_W3": 0,
     "neither_geo_nor_period_W3": 28,
     "profile_W3": {
-     "1": 3,
+     "1": 2,
      "2": 34,
      "3": 42,
      "4": 7
@@ -439,11 +438,11 @@
     "caveat_same_section": 0
    },
    "body": {
-    "statements": 64,
-    "estimates": 96,
-    "geography_W1": 14,
-    "subgroup_W1": 46,
-    "population_W1": 51,
+    "statements": 63,
+    "estimates": 95,
+    "geography_W1": 13,
+    "subgroup_W1": 45,
+    "population_W1": 50,
     "diagnostic_setting_W1": 2,
     "period_W1": 11,
     "time_origin_W1": 11,
@@ -452,15 +451,15 @@
     "neither_geo_nor_period_W1": 44,
     "profile_W1": {
      "0": 1,
-     "1": 17,
+     "1": 16,
      "2": 27,
      "3": 17,
      "4": 2
     },
     "all_four_W1": 2,
-    "geography_W2": 18,
-    "subgroup_W2": 53,
-    "population_W2": 55,
+    "geography_W2": 17,
+    "subgroup_W2": 52,
+    "population_W2": 54,
     "diagnostic_setting_W2": 3,
     "period_W2": 16,
     "time_origin_W2": 15,
@@ -468,15 +467,15 @@
     "neither_pop_nor_period_W2": 6,
     "neither_geo_nor_period_W2": 36,
     "profile_W2": {
-     "1": 8,
+     "1": 7,
      "2": 29,
      "3": 24,
      "4": 3
     },
     "all_four_W2": 3,
-    "geography_W3": 27,
-    "subgroup_W3": 60,
-    "population_W3": 61,
+    "geography_W3": 26,
+    "subgroup_W3": 59,
+    "population_W3": 60,
     "diagnostic_setting_W3": 6,
     "period_W3": 23,
     "time_origin_W3": 21,
@@ -484,7 +483,6 @@
     "neither_pop_nor_period_W3": 0,
     "neither_geo_nor_period_W3": 24,
     "profile_W3": {
-     "1": 1,
      "2": 25,
      "3": 32,
      "4": 6
@@ -497,7 +495,7 @@
  },
  "article_level_context": {
   "geography_W1": {
-   "median": 0.21428571428571427,
+   "median": 0.16666666666666666,
    "min": 0.0,
    "max": 0.8333333333333334,
    "articles_zero": 7
@@ -509,7 +507,7 @@
    "articles_zero": 7
   },
   "population_W1": {
-   "median": 0.8461538461538461,
+   "median": 0.8333333333333334,
    "min": 0.0,
    "max": 1.0,
    "articles_zero": 1
@@ -553,7 +551,7 @@
  },
  "endpoints": {
   "all": {
-   "survival, unspecified": 139,
+   "survival, unspecified": 138,
    "mortality or death": 13,
    "progression- or event-free survival": 12,
    "cure or remission": 12,
@@ -572,7 +570,7 @@
    "recurrence or relapse": 1
   },
   "other": {
-   "survival, unspecified": 84,
+   "survival, unspecified": 83,
    "cure or remission": 12,
    "mortality or death": 11,
    "recurrence or relapse": 6,
@@ -588,7 +586,7 @@
    "mortality or death": 1
   },
   "specified_all": 62,
-  "n_all": 201,
+  "n_all": 200,
   "specified_neuro": 23,
   "n_neuro": 78,
   "specified_headline": 6,
@@ -776,10 +774,10 @@
    "estimates": {
     "median": 9.0,
     "q1": 6.0,
-    "q3": 18.0,
+    "q3": 17.0,
     "min": 1.0,
     "max": 26.0,
-    "sum": 201.0,
+    "sum": 200.0,
     "n": 17
    },
    "statements": {
@@ -788,16 +786,16 @@
     "q3": 12.0,
     "min": 1.0,
     "max": 16.0,
-    "sum": 134.0,
+    "sum": 133.0,
     "n": 17
    },
    "estimates_per_1000_words": {
-    "median": 2.5747389500786726,
+    "median": 2.5402201524132093,
     "q1": 1.6975870013338183,
     "q3": 3.156233561283535,
     "min": 0.8880994671403197,
     "max": 10.09501187648456,
-    "sum": 55.703938564212095,
+    "sum": 55.56089751142995,
     "n": 17
    },
    "estimates_headline": {
@@ -1026,30 +1024,30 @@
     "n": 8
    },
    "estimates": {
-    "median": 16.0,
+    "median": 15.5,
     "q1": 10.75,
     "q3": 20.0,
     "min": 6.0,
     "max": 24.0,
-    "sum": 123.0,
+    "sum": 122.0,
     "n": 8
    },
    "statements": {
     "median": 12.0,
     "q1": 6.75,
-    "q3": 13.25,
+    "q3": 12.5,
     "min": 6.0,
     "max": 16.0,
-    "sum": 86.0,
+    "sum": 85.0,
     "n": 8
    },
    "estimates_per_1000_words": {
-    "median": 2.5238656353933644,
+    "median": 2.45234510900229,
     "q1": 1.890877197260829,
     "q3": 2.6502618129042697,
     "min": 0.9719747286570549,
     "max": 2.805376972530684,
-    "sum": 17.847986998393193,
+    "sum": 17.704945945611044,
     "n": 8
    },
    "estimates_headline": {
@@ -1183,28 +1181,28 @@
  },
  "manual_comparison": {
   "estimates_whole": {
-   "rule_total": 201,
+   "rule_total": 200,
    "manual_total": 124,
    "rule_median": 9.0,
    "manual_median": 8.0,
-   "spearman": 0.4343276603591317,
+   "spearman": 0.4271564229830219,
    "spearman_ci": [
-    -0.1339592029802535,
-    0.8313347036632338
+    -0.14070370924262696,
+    0.8234642543374646
    ],
-   "ccc": 0.42973432328473027,
+   "ccc": 0.4283820427839712,
    "ccc_ci": [
-    -0.026312685438346493,
-    0.7944161122839997
+    -0.031347214787316495,
+    0.7975324898999069
    ],
-   "mean_diff": 4.529411764705882,
+   "mean_diff": 4.470588235294118,
    "loa": [
-    -9.122477998899999,
-    18.181301528311764
+    -9.181301528311765,
+    18.122477998900003
    ]
   },
   "estimates_prognosis_scope": {
-   "rule_total": 136,
+   "rule_total": 135,
    "manual_total": 124,
    "rule_median": 6.0,
    "manual_median": 8.0,
@@ -1213,15 +1211,15 @@
     -0.14189296998918793,
     0.8076665750732271
    ],
-   "ccc": 0.6517027863777087,
+   "ccc": 0.651141341941434,
    "ccc_ci": [
-    0.09566570033690122,
-    0.8517208608315688
+    0.09220404230266556,
+    0.8538699356064482
    ],
-   "mean_diff": 0.7058823529411765,
+   "mean_diff": 0.6470588235294118,
    "loa": [
-    -9.590292265076231,
-    11.002056970958582
+    -9.60650411533123,
+    10.900621762390053
    ]
   },
   "evaluative_all": {
@@ -1287,7 +1285,7 @@
     9.314447757702837
    ]
   },
-  "length_rule_spearman": 0.6715912882012389,
+  "length_rule_spearman": 0.6609292091231218,
   "length_manual_spearman": 0.09506433650591438,
   "manual_uncertainty_positive": 17,
   "manual_heterogeneity_positive": 17
@@ -1295,8 +1293,8 @@
  "stability": {
   "revised_by_nov": 16,
   "estimate_count_changed": 3,
-  "estimates_ref_total": 201,
-  "estimates_cur_total": 209,
+  "estimates_ref_total": 200,
+  "estimates_cur_total": 208,
   "max_change": 5,
   "construct_changes": {
    "V_individual": 0,

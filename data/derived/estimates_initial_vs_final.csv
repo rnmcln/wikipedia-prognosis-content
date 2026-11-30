@@ -23,11 +23,13 @@ Prostate cancer,cur,192,2,1,"Men whose cancer has metastasized to a nearby part 
 Prostate cancer,cur,193,2,1,"Those with metastases in distant body sites (around 5% of diagnoses) have relatively poor prognoses, with five-year survival rates of 30–40%."
 Prostate cancer,cur,235,1,0,Autopsies of men who died at various ages have shown cancer in the prostates of more than 40% of men over age 50.
 Lung cancer,ref,17,2,1,"Even with treatment, only around 20% of people survive five years on from their diagnosis."
+Lung cancer,ref,238,1,0,"Percent of people who survive five years from a lung cancer diagnosis over time, according to the NIH SEER program"
 Lung cancer,ref,250,2,1,"Around 19% of people diagnosed with lung cancer survive five years from diagnosis, though prognosis varies based on the stage of the disease at diagnosis and the type of lung cancer."
 Lung cancer,ref,256,2,1,SCLC is particularly aggressive. 10–15% of people survive five years after a SCLC diagnosis.
 Lung cancer,ref,260,1,0,Those with limited stage SCLC that go into complete remission after chemotherapy and radiotherapy have a 50% chance of brain metastases developing within the next two years – a chance reduced by prophylactic cranial irradiation.
 Lung cancer,ref,381,1,0,"By 1938, up to 80% of miners in affected regions died from the disease."
 Lung cancer,cur,17,2,1,"Even with treatment, only around 20% of people survive five years on from their diagnosis."
+Lung cancer,cur,238,1,0,"Percentage of people who survive five years from a lung cancer diagnosis over time in the United States, according to the NIH SEER program"
 Lung cancer,cur,250,2,1,"Around 19% of people diagnosed with lung cancer survive five years from diagnosis, though prognosis varies based on the stage of the disease at diagnosis and the type of lung cancer."
 Lung cancer,cur,256,2,1,SCLC is particularly aggressive. 10–15% of people survive five years after a SCLC diagnosis.
 Lung cancer,cur,260,1,0,Those with limited stage SCLC that go into complete remission after chemotherapy and radiotherapy have a 50% chance of brain metastases developing within the next two years – a chance reduced by prophylactic cranial irradiation.

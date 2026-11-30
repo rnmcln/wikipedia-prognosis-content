@@ -95,3 +95,7 @@ def test_final_rule_refinements():
 def test_final_rule_occurrence_and_case_shares_excluded():
     assert vals("Those whose cancer has spread nearby (around 15% of diagnoses) have five-year survival rates of 60–80%.") == ["60–80%"]
     assert vals("Patients in remission have a 50% chance of brain metastases developing; survival is poor.") == []
+
+
+def test_time_frame_in_caption_without_numeric_percentage():
+    assert vals("Percent of people who survive five years from a lung cancer diagnosis over time") == []

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
 title: "Contextualisation and uncertainty of numerical prognostic estimates in Wikipedia articles on brain tumours and other cancers: analysis code and data"
-version: 1.2.0
+version: 1.3.0
 date-released: 2026-11-30
 license: MIT
 authors:

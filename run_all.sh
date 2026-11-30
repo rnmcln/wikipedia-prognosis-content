@@ -20,4 +20,5 @@ python3 code/06_analysis.py
 python3 code/07_figures.py
 python3 code/08_tables_and_values.py
 python3 code/09_verification_package.py
+python3 code/11_audit_package.py
 echo "done"

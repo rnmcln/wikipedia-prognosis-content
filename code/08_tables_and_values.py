@@ -410,7 +410,7 @@ T["table4"] = {"header": ["Feature of the online text", "Observation in this cor
         ["Clinical population incompletely specified",
          f"No neuro-oncology lead or infobox statement named a molecular diagnosis or disease setting; {nh['geography_W1']} of {nh['statements']} named a geographical or registry source",
          "Estimate assumed to apply to everyone with the diagnosis",
-         "Establish the integrated diagnosis, disease setting and the cohort to which the patient belongs [@louis,@weller,@sperduto]"],
+         "Establish the integrated diagnosis and disease setting, and determine whether the population underlying the estimate is clinically relevant to the patient [@louis,@weller,@sperduto]"],
         ["Period not stated",
          f"No period stated for any of the {nh['statements']} neuro-oncology lead or infobox statements, even at paragraph level",
          "Older estimates taken to reflect current diagnosis and treatment",

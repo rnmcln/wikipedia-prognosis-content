@@ -111,7 +111,6 @@ Lung cancer,other,1333899306,1,0,10 to 20%,percentage,"survival, unspecified",Tr
 Lung cancer,other,1333899306,17,0,around 20%,percentage,"survival, unspecified",True,Lead,prose
 Lung cancer,other,1333899306,180,0,up to 80%,percentage,cure or remission,False,Treatment,prose
 Lung cancer,other,1333899306,187,0,around 2 months,duration,life expectancy,False,Treatment,prose
-Lung cancer,other,1333899306,238,0,five years,duration,"survival, unspecified",False,Prognosis,caption
 Lung cancer,other,1333899306,250,0,Around 19%,percentage,"survival, unspecified",False,Prognosis,prose
 Lung cancer,other,1333899306,251,0,97%,percentage,"survival, unspecified",False,Prognosis,prose
 Lung cancer,other,1333899306,251,1,92%,percentage,"survival, unspecified",False,Prognosis,prose

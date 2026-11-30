@@ -1,8 +1,8 @@
 Measure,Neuro-oncology (n = 9),Comparator cancers (n = 8),All (n = 17)
 Numerical prognostic estimates,,,
 "Survival or prognostic figures, article-level assessment",74,50,124
-Estimates; statements containing estimates,78; 48,123; 86,201; 134
-"Estimates per article, median (IQR)",6 (2 to 9),16 (10.8 to 20),9 (6 to 18)
+Estimates; statements containing estimates,78; 48,122; 85,200; 133
+"Estimates per article, median (IQR)",6 (2 to 9),15.5 (10.8 to 20),9 (6 to 17)
 Articles with estimates in lead or infobox,6,8,14
 Estimates in lead or infobox,15,27,42
 Endpoint stated beyond generic survival terms,23 (29%),39 (32%),62 (31%)
@@ -14,12 +14,12 @@ Molecular diagnosis or disease setting,0 (0%); 0 (0%),0 (0%); 0 (0%),0 (0%); 0 (
 Period,0 (0%); 0 (0%),6 (27%); 11 (50%),6 (18%); 11 (33%)
 Citation,11 (100%); 11 (100%),20 (91%); 20 (91%),31 (94%); 31 (94%)
 Statements in remaining article: cue in sentence; in paragraph,,,
-"Statements, n",37,64,101
-Geographical or registry source,3 (8%); 11 (30%),14 (22%); 27 (42%),17 (17%); 38 (38%)
-Clinical subgroup or treatment,30 (81%); 37 (100%),46 (72%); 60 (94%),76 (75%); 97 (96%)
-Molecular diagnosis or disease setting,4 (11%); 7 (19%),2 (3%); 6 (9%),6 (6%); 13 (13%)
-Period,11 (30%); 22 (59%),11 (17%); 23 (36%),22 (22%); 45 (45%)
-Citation,23 (62%); 37 (100%),44 (69%); 63 (98%),67 (66%); 100 (99%)
+"Statements, n",37,63,100
+Geographical or registry source,3 (8%); 11 (30%),13 (21%); 26 (41%),16 (16%); 37 (37%)
+Clinical subgroup or treatment,30 (81%); 37 (100%),45 (71%); 59 (94%),75 (75%); 96 (96%)
+Molecular diagnosis or disease setting,4 (11%); 7 (19%),2 (3%); 6 (10%),6 (6%); 13 (13%)
+Period,11 (30%); 22 (59%),11 (17%); 23 (37%),22 (22%); 45 (45%)
+Citation,23 (62%); 37 (100%),44 (70%); 63 (100%),67 (67%); 100 (100%)
 Cited sources (citation occurrences),,,
 Occurrences; unique sources,54; 39,83; 58,137; 97
 Publication year determinable,41 (76%),68 (82%),109 (80%)
