@@ -1,0 +1,18 @@
+Article,"U1, frozen rules","U1, revised rules","U2a, frozen rules","U2a, revised rules"
+Glioblastoma,Yes,Yes,Yes,Yes
+Brain tumor,No,No,No,No
+Meningioma,No,No,No,No
+Astrocytoma,No,No,No,No
+Medulloblastoma,No,No,No,Yes
+Oligodendroglioma,No,No,Yes,Yes
+Ependymoma,No,No,No,No
+Brain metastasis,No,Yes,No,No
+Anaplastic astrocytoma,No,No,No,No
+Pancreatic cancer,Yes,Yes,No,No
+Colorectal cancer,Yes,Yes,No,No
+Melanoma,No,No,Yes,Yes
+Prostate cancer,Yes,Yes,No,No
+Hodgkin lymphoma,No,No,No,No
+Acute myeloid leukemia,No,No,No,Yes
+Lung cancer,No,Yes,No,No
+Breast cancer,Yes,Yes,No,No

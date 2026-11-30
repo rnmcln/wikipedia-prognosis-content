@@ -1,0 +1,18 @@
+Article,Section,Construct,Statement
+Brain metastasis,Prognosis,U1,"The prognosis for brain metastases is variable; it depends on the type of primary cancer, the age of the patient, the absence or presence of extracranial metastases, and the number of metastatic sites in the brain."
+Glioblastoma,Prognosis,U1,"However, much remains unknown about why some patients survive longer with glioblastoma."
+Glioblastoma,Prognosis,U2a,"Table columns headed ""Historical Median Survival Time"" and ""Historical 1-Year/3-Year/5-Year Survival"" for recursive partitioning analysis classes III to VI"
+Medulloblastoma,Outcomes,U2a,"The historical cumulative relative survival rate for all age groups and histology follow-up was 60%, 52%, and 47% at 5 years, 10 years, and 20 years, respectively."
+Oligodendroglioma,Treatment,U2a,Reported survival figures can be misleading since they do not always factor in the types of treatment nor the genetic signature of the tumors.
+Oligodendroglioma,Treatment,U2a,A 2005 study analyzed survival based on chromosomal deletions and the effects of radiation or chemotherapy as treatment [...]
+Oligodendroglioma,Treatment,U2a,"Researchers found that there was a statistically significant advantage for ""long term"" treatment (median progression free survival for ""short term"" patients was 95 weeks (follow-up of 73 weeks) [...]"
+Acute myeloid leukemia,Prognosis,U2a,"As of 2001, cure rates in clinical trials have ranged from 20 to 45%; although clinical trials often include only younger people and those able to tolerate aggressive therapies."
+Breast cancer,Prognosis,U1,Breast cancer prognosis varies widely depending on how far the tumor has spread at the time of diagnosis.
+Colorectal cancer,Prognosis,U1,While the impact of colorectal cancer on those who survive varies greatly there will often be a need to adapt to both physical and psychological outcomes of the illness and its treatment.
+Lung cancer,Prognosis,U1,"The uncertainty of lung cancer prognosis often causes stress, and makes future planning difficult, for those with lung cancer and their families."
+Melanoma,Treatment,U2a,Mohs surgery has been reported with cure rate as low as 77% and as high as 98.0% for melanoma-in-situ.
+Melanoma,Treatment,U2a,"Mohs surgery has been done with cure rate reported to be as low as 77%, and as high as 95% by another author."
+Pancreatic cancer,Lead,U1,"Neuroendocrine cancers have better outcomes; at five years from diagnosis, 65% of those diagnosed are living, though survival considerably varies depending on the type of tumor."
+Pancreatic cancer,Management,U1,The range of possible outcomes varies greatly; some types have a very high survival rate after surgery while others have a poor outlook.
+Pancreatic cancer,Prognosis,U1,"Outcomes are much better for PanNETs: Many are benign and completely without clinical symptoms, and even those cases not treatable with surgery have an average five-year survival rate of 16% [...]"
+Prostate cancer,Prognosis,U1,The prognosis of diagnosed prostate cancer varies widely based on the cancer's grade and stage at the time of diagnosis; those with lower stage disease have vastly improved prognoses.

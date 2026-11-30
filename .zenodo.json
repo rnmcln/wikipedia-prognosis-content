@@ -1,0 +1,14 @@
+{
+  "title": "Prognostic information in English Wikipedia articles on brain tumours and common cancers: analysis code and data",
+  "upload_type": "software",
+  "description": "Analysis code and data for a content analysis of survival figures, prognostic heterogeneity and uncertainty in 17 English Wikipedia articles on brain tumours and common cancers, pinned to revisions of 22 January 2026. Includes archived revisions, the sentence-level rule set, article-level manual coding, derived data and analysis outputs.",
+  "creators": [
+    {"name": "Lawson McLean, Aaron", "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena", "orcid": "0000-0001-5528-6905"},
+    {"name": "Kahr, Julian", "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"},
+    {"name": "Schmidt, Sarah", "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"},
+    {"name": "Senft, Christian", "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"}
+  ],
+  "license": "MIT",
+  "keywords": ["Wikipedia", "prognosis", "brain neoplasms", "health communication", "uncertainty", "content analysis"],
+  "access_right": "open"
+}

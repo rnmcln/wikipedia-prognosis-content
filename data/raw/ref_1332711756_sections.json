@@ -1,0 +1,112 @@
+[
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Signs and symptoms",
+  "number": "1",
+  "index": "1",
+  "fromtitle": "Oligodendroglioma",
+  "byteoffset": 2054,
+  "anchor": "Signs_and_symptoms",
+  "linkAnchor": "Signs_and_symptoms"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Cause",
+  "number": "2",
+  "index": "2",
+  "fromtitle": "Oligodendroglioma",
+  "byteoffset": 3642,
+  "anchor": "Cause",
+  "linkAnchor": "Cause"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Diagnosis",
+  "number": "3",
+  "index": "3",
+  "fromtitle": "Oligodendroglioma",
+  "byteoffset": 4373,
+  "anchor": "Diagnosis",
+  "linkAnchor": "Diagnosis"
+ },
+ {
+  "toclevel": 2,
+  "level": "3",
+  "line": "Microscopic appearance",
+  "number": "3.1",
+  "index": "4",
+  "fromtitle": "Oligodendroglioma",
+  "byteoffset": 4387,
+  "anchor": "Microscopic_appearance",
+  "linkAnchor": "Microscopic_appearance"
+ },
+ {
+  "toclevel": 2,
+  "level": "3",
+  "line": "Histopathological grading",
+  "number": "3.2",
+  "index": "5",
+  "fromtitle": "Oligodendroglioma",
+  "byteoffset": 8146,
+  "anchor": "Histopathological_grading",
+  "linkAnchor": "Histopathological_grading"
+ },
+ {
+  "toclevel": 2,
+  "level": "3",
+  "line": "Molecular genetics",
+  "number": "3.3",
+  "index": "6",
+  "fromtitle": "Oligodendroglioma",
+  "byteoffset": 10919,
+  "anchor": "Molecular_genetics",
+  "linkAnchor": "Molecular_genetics"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Treatment",
+  "number": "4",
+  "index": "7",
+  "fromtitle": "Oligodendroglioma",
+  "byteoffset": 18416,
+  "anchor": "Treatment",
+  "linkAnchor": "Treatment"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Prognosis",
+  "number": "5",
+  "index": "8",
+  "fromtitle": "Oligodendroglioma",
+  "byteoffset": 24558,
+  "anchor": "Prognosis",
+  "linkAnchor": "Prognosis"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "References",
+  "number": "6",
+  "index": "9",
+  "fromtitle": "Oligodendroglioma",
+  "byteoffset": 27327,
+  "anchor": "References",
+  "linkAnchor": "References"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "External links",
+  "number": "7",
+  "index": "10",
+  "fromtitle": "Oligodendroglioma",
+  "byteoffset": 27357,
+  "anchor": "External_links",
+  "linkAnchor": "External_links"
+ }
+]

@@ -1,0 +1,123 @@
+[
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Signs and symptoms",
+  "number": "1",
+  "index": "1",
+  "fromtitle": "Medulloblastoma",
+  "byteoffset": 3827,
+  "anchor": "Signs_and_symptoms",
+  "linkAnchor": "Signs_and_symptoms"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Pathogenesis",
+  "number": "2",
+  "index": "2",
+  "fromtitle": "Medulloblastoma",
+  "byteoffset": 5123,
+  "anchor": "Pathogenesis",
+  "linkAnchor": "Pathogenesis"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Diagnosis",
+  "number": "3",
+  "index": "3",
+  "fromtitle": "Medulloblastoma",
+  "byteoffset": 15130,
+  "anchor": "Diagnosis",
+  "linkAnchor": "Diagnosis"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Treatment",
+  "number": "4",
+  "index": "4",
+  "fromtitle": "Medulloblastoma",
+  "byteoffset": 17302,
+  "anchor": "Treatment",
+  "linkAnchor": "Treatment"
+ },
+ {
+  "toclevel": 2,
+  "level": "3",
+  "line": "Chemotherapy",
+  "number": "4.1",
+  "index": "5",
+  "fromtitle": "Medulloblastoma",
+  "byteoffset": 19898,
+  "anchor": "Chemotherapy",
+  "linkAnchor": "Chemotherapy"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Outcomes",
+  "number": "5",
+  "index": "6",
+  "fromtitle": "Medulloblastoma",
+  "byteoffset": 21588,
+  "anchor": "Outcomes",
+  "linkAnchor": "Outcomes"
+ },
+ {
+  "toclevel": 2,
+  "level": "3",
+  "line": "Survival",
+  "number": "5.1",
+  "index": "7",
+  "fromtitle": "Medulloblastoma",
+  "byteoffset": 23160,
+  "anchor": "Survival",
+  "linkAnchor": "Survival"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Epidemiology",
+  "number": "6",
+  "index": "8",
+  "fromtitle": "Medulloblastoma",
+  "byteoffset": 28622,
+  "anchor": "Epidemiology",
+  "linkAnchor": "Epidemiology"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Research models",
+  "number": "7",
+  "index": "9",
+  "fromtitle": "Medulloblastoma",
+  "byteoffset": 32162,
+  "anchor": "Research_models",
+  "linkAnchor": "Research_models"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "References",
+  "number": "8",
+  "index": "10",
+  "fromtitle": "Medulloblastoma",
+  "byteoffset": 35098,
+  "anchor": "References",
+  "linkAnchor": "References"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "External links",
+  "number": "9",
+  "index": "11",
+  "fromtitle": "Medulloblastoma",
+  "byteoffset": 35128,
+  "anchor": "External_links",
+  "linkAnchor": "External_links"
+ }
+]

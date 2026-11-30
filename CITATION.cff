@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Prognostic information in English Wikipedia articles on brain tumours and common cancers: analysis code and data"
+version: 1.0.0
+date-released: 2026-11-30
+license: MIT
+authors:
+  - family-names: Lawson McLean
+    given-names: Aaron
+    orcid: "https://orcid.org/0000-0001-5528-6905"
+    affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+  - family-names: Kahr
+    given-names: Julian
+    affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+  - family-names: Schmidt
+    given-names: Sarah
+    affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+  - family-names: Senft
+    given-names: Christian
+    affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+repository-code: "https://github.com/rnmcln/wikipedia-prognosis-content"

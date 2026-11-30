@@ -1,0 +1,1029 @@
+{
+ "table1": {
+  "header": [
+   "Article",
+   "Revision ID (date)",
+   "Prose words",
+   "Prognosis section",
+   "Survival figures, rule-based (lead or infobox)",
+   "Survival figures, manual",
+   "Statements with figures: population / period / total",
+   "Median citation year",
+   "Page views 2025 (thousands)"
+  ],
+  "rows": [
+   [
+    "Neuro-oncology",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Glioblastoma",
+    "1332713678 (2026-01-13)",
+    "4,053",
+    "Yes",
+    "27 (5)",
+    "26",
+    "1 / 7 / 12",
+    "2015",
+    "1,038.7"
+   ],
+   [
+    "Brain tumor",
+    "1332880111 (2026-01-14)",
+    "6,002",
+    "Yes",
+    "9 (2)",
+    "2",
+    "2 / 0 / 9",
+    "2021",
+    "210.5"
+   ],
+   [
+    "Meningioma",
+    "1329248172 (2025-12-24)",
+    "2,362",
+    "No",
+    "6 (2)",
+    "10",
+    "0 / 1 / 4",
+    "2011",
+    "208.1"
+   ],
+   [
+    "Astrocytoma",
+    "1321915366 (2025-11-13)",
+    "1,068",
+    "No",
+    "9 (0)",
+    "9",
+    "0 / 1 / 4",
+    "2017",
+    "107.9"
+   ],
+   [
+    "Medulloblastoma",
+    "1331762688 (2026-01-08)",
+    "1,684",
+    "Yes",
+    "17 (4)",
+    "8",
+    "2 / 1 / 9",
+    "2012",
+    "47.3"
+   ],
+   [
+    "Oligodendroglioma",
+    "1332711756 (2026-01-13)",
+    "1,901",
+    "Yes",
+    "6 (1)",
+    "8",
+    "0 / 3 / 6",
+    "2013",
+    "34.0"
+   ],
+   [
+    "Ependymoma",
+    "1329541409 (2025-12-26)",
+    "1,126",
+    "No",
+    "1 (1)",
+    "1",
+    "0 / 0 / 1",
+    "2018",
+    "27.6"
+   ],
+   [
+    "Brain metastasis",
+    "1332710712 (2026-01-13)",
+    "2,038",
+    "Yes",
+    "3 (0)",
+    "5",
+    "0 / 0 / 3",
+    "2010",
+    "25.2"
+   ],
+   [
+    "Anaplastic astrocytoma",
+    "1311545399 (2025-09-15)",
+    "519",
+    "Yes",
+    "3 (0)",
+    "5",
+    "0 / 0 / 3",
+    "2014",
+    "18.1"
+   ],
+   [
+    "Comparator cancers",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Pancreatic cancer",
+    "1333771022 (2026-01-19)",
+    "8,247",
+    "Yes",
+    "14 (5)",
+    "9",
+    "4 / 5 / 12",
+    "2014",
+    "730.2"
+   ],
+   [
+    "Colorectal cancer",
+    "1331805534 (2026-01-08)",
+    "7,683",
+    "Yes",
+    "23 (2)",
+    "8",
+    "5 / 1 / 15",
+    "2014",
+    "682.4"
+   ],
+   [
+    "Melanoma",
+    "1331707543 (2026-01-07)",
+    "8,350",
+    "Yes",
+    "23 (4)",
+    "1",
+    "3 / 4 / 14",
+    "2015",
+    "663.3"
+   ],
+   [
+    "Prostate cancer",
+    "1333307646 (2026-01-16)",
+    "6,173",
+    "Yes",
+    "11 (3)",
+    "3",
+    "0 / 0 / 8",
+    "2021",
+    "449.6"
+   ],
+   [
+    "Hodgkin lymphoma",
+    "1331806616 (2026-01-08)",
+    "3,580",
+    "Yes",
+    "7 (4)",
+    "3",
+    "5 / 2 / 6",
+    "2014",
+    "432.6"
+   ],
+   [
+    "Acute myeloid leukemia",
+    "1332829633 (2026-01-14)",
+    "4,588",
+    "Yes",
+    "13 (4)",
+    "3",
+    "2 / 5 / 8",
+    "2016",
+    "425.3"
+   ],
+   [
+    "Lung cancer",
+    "1333899306 (2026-01-20)",
+    "6,991",
+    "Yes",
+    "23 (3)",
+    "13",
+    "3 / 1 / 15",
+    "2022",
+    "392.3"
+   ],
+   [
+    "Breast cancer",
+    "1332709539 (2026-01-13)",
+    "8,555",
+    "Yes",
+    "24 (3)",
+    "10",
+    "5 / 0 / 16",
+    "2024",
+    "276.5"
+   ]
+  ],
+  "group_rows": {}
+ },
+ "table2": {
+  "header": [
+   "Measure",
+   "Neuro-oncology (n = 9)",
+   "Comparator cancers (n = 8)",
+   "All (n = 17)"
+  ],
+  "rows": [
+   [
+    "Article characteristics",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Prose words, median (IQR)",
+    "1,901 (1,126 to 2,362)",
+    "7,337 (5,777 to 8,273)",
+    "4,053 (1,901 to 6,991)"
+   ],
+   [
+    "Prognosis, outcome or survival section, n",
+    "6",
+    "8",
+    "14"
+   ],
+   [
+    "Page views 2025, total (millions)",
+    "1.72",
+    "4.05",
+    "5.77"
+   ],
+   [
+    "Lead-section Flesch-Kincaid grade, median (IQR)",
+    "10.1 (9.1 to 10.4)",
+    "10.6 (9.5 to 11.4)",
+    "10.1 (9.1 to 11.3)"
+   ],
+   [
+    "Prognosis-section Flesch-Kincaid grade, median (IQR)",
+    "12.6 (11.3 to 12.9); n = 6",
+    "12.9 (11.9 to 14.3); n = 8",
+    "12.8 (11.3 to 13.7); n = 14"
+   ],
+   [
+    "Survival figures",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Rule-based count per article, median (IQR)",
+    "6 (3 to 9)",
+    "18.5 (12.5 to 23)",
+    "11 (6 to 23)"
+   ],
+   [
+    "Rule-based count per 1,000 words, median (IQR)",
+    "3.2 (1.5 to 6.7)",
+    "2.8 (1.9 to 2.9)",
+    "2.8 (1.8 to 3.3)"
+   ],
+   [
+    "Manual count per article, median (IQR)",
+    "8 (5 to 9)",
+    "5.5 (3 to 9.2)",
+    "8 (3 to 9)"
+   ],
+   [
+    "Articles with a figure in lead or infobox, n",
+    "6",
+    "8",
+    "14"
+   ],
+   [
+    "Statements containing figures, n",
+    "51",
+    "94",
+    "145"
+   ],
+   [
+    "  naming a population or geography, n (%)",
+    "5 (9.8)",
+    "27 (28.7)",
+    "32 (22.1)"
+   ],
+   [
+    "  specifying a period, n (%)",
+    "13 (25.5)",
+    "18 (19.1)",
+    "31 (21.4)"
+   ],
+   [
+    "  with at least one citation, n (%)",
+    "36 (70.6)",
+    "70 (74.5)",
+    "106 (73.1)"
+   ],
+   [
+    "Citations attached to these statements, n",
+    "54",
+    "91",
+    "145"
+   ],
+   [
+    "  published 2016 or earlier, n (%)",
+    "29 (53.7)",
+    "43 (47.3)",
+    "72 (49.7)"
+   ],
+   [
+    "  publication year, median",
+    "2016",
+    "2018",
+    "2017"
+   ],
+   [
+    "Heterogeneity and uncertainty (articles, n)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Heterogeneity (H)",
+    "9",
+    "8",
+    "17"
+   ],
+   [
+    "Individual variability (U1)",
+    "2",
+    "5",
+    "7"
+   ],
+   [
+    "Caveat on survival figures (U2a)",
+    "3",
+    "2",
+    "5"
+   ],
+   [
+    "Evidence uncertainty (U2b)",
+    "1",
+    "3",
+    "4"
+   ],
+   [
+    "Any of U1, U2a or U2b",
+    "4",
+    "8",
+    "12"
+   ],
+   [
+    "Manual item: uncertainty or variability addressed",
+    "9",
+    "8",
+    "17"
+   ]
+  ],
+  "subheads": [
+   "Article characteristics",
+   "Survival figures",
+   "Heterogeneity and uncertainty (articles, n)"
+  ]
+ },
+ "table3": {
+  "header": [
+   "Article",
+   "Section",
+   "Construct",
+   "Statement"
+  ],
+  "rows": [
+   [
+    "Brain metastasis",
+    "Prognosis",
+    "U1",
+    "The prognosis for brain metastases is variable; it depends on the type of primary cancer, the age of the patient, the absence or presence of extracranial metastases, and the number of metastatic sites in the brain.",
+    true
+   ],
+   [
+    "Glioblastoma",
+    "Prognosis",
+    "U1",
+    "However, much remains unknown about why some patients survive longer with glioblastoma.",
+    true
+   ],
+   [
+    "Glioblastoma",
+    "Prognosis",
+    "U2a",
+    "Table columns headed \"Historical Median Survival Time\" and \"Historical 1-Year/3-Year/5-Year Survival\" for recursive partitioning analysis classes III to VI",
+    false
+   ],
+   [
+    "Medulloblastoma",
+    "Outcomes",
+    "U2a",
+    "The historical cumulative relative survival rate for all age groups and histology follow-up was 60%, 52%, and 47% at 5 years, 10 years, and 20 years, respectively.",
+    true
+   ],
+   [
+    "Oligodendroglioma",
+    "Treatment",
+    "U2a",
+    "Reported survival figures can be misleading since they do not always factor in the types of treatment nor the genetic signature of the tumors.",
+    true
+   ],
+   [
+    "Oligodendroglioma",
+    "Treatment",
+    "U2a",
+    "A 2005 study analyzed survival based on chromosomal deletions and the effects of radiation or chemotherapy as treatment [...]",
+    true
+   ],
+   [
+    "Oligodendroglioma",
+    "Treatment",
+    "U2a",
+    "Researchers found that there was a statistically significant advantage for \"long term\" treatment (median progression free survival for \"short term\" patients was 95 weeks (follow-up of 73 weeks) [...]",
+    true
+   ],
+   [
+    "Acute myeloid leukemia",
+    "Prognosis",
+    "U2a",
+    "As of 2001, cure rates in clinical trials have ranged from 20 to 45%; although clinical trials often include only younger people and those able to tolerate aggressive therapies.",
+    true
+   ],
+   [
+    "Breast cancer",
+    "Prognosis",
+    "U1",
+    "Breast cancer prognosis varies widely depending on how far the tumor has spread at the time of diagnosis.",
+    true
+   ],
+   [
+    "Colorectal cancer",
+    "Prognosis",
+    "U1",
+    "While the impact of colorectal cancer on those who survive varies greatly there will often be a need to adapt to both physical and psychological outcomes of the illness and its treatment.",
+    true
+   ],
+   [
+    "Lung cancer",
+    "Prognosis",
+    "U1",
+    "The uncertainty of lung cancer prognosis often causes stress, and makes future planning difficult, for those with lung cancer and their families.",
+    true
+   ],
+   [
+    "Melanoma",
+    "Treatment",
+    "U2a",
+    "Mohs surgery has been reported with cure rate as low as 77% and as high as 98.0% for melanoma-in-situ.",
+    true
+   ],
+   [
+    "Melanoma",
+    "Treatment",
+    "U2a",
+    "Mohs surgery has been done with cure rate reported to be as low as 77%, and as high as 95% by another author.",
+    true
+   ],
+   [
+    "Pancreatic cancer",
+    "Lead",
+    "U1",
+    "Neuroendocrine cancers have better outcomes; at five years from diagnosis, 65% of those diagnosed are living, though survival considerably varies depending on the type of tumor.",
+    true
+   ],
+   [
+    "Pancreatic cancer",
+    "Management",
+    "U1",
+    "The range of possible outcomes varies greatly; some types have a very high survival rate after surgery while others have a poor outlook.",
+    true
+   ],
+   [
+    "Pancreatic cancer",
+    "Prognosis",
+    "U1",
+    "Outcomes are much better for PanNETs: Many are benign and completely without clinical symptoms, and even those cases not treatable with surgery have an average five-year survival rate of 16% [...]",
+    true
+   ],
+   [
+    "Prostate cancer",
+    "Prognosis",
+    "U1",
+    "The prognosis of diagnosed prostate cancer varies widely based on the cancer's grade and stage at the time of diagnosis; those with lower stage disease have vastly improved prognoses.",
+    true
+   ]
+  ]
+ },
+ "S1": {
+  "header": [
+   "Measure",
+   "Manual total",
+   "Rule-based total",
+   "Spearman ρ (95% CI)",
+   "CCC (95% CI)",
+   "Mean difference (95% LoA)",
+   "Wilcoxon P"
+  ],
+  "rows": [
+   [
+    "Survival figures, whole article",
+    "124",
+    "219",
+    "0.44 (-0.12 to 0.82)",
+    "0.39 (-0.02 to 0.73)",
+    "5.6 (-8.6 to 19.8)",
+    "0.010"
+   ],
+   [
+    "Survival figures, lead, infobox and prognosis sections",
+    "124",
+    "145",
+    "0.40 (-0.17 to 0.82)",
+    "0.62 (0.07 to 0.82)",
+    "1.2 (-9.7 to 12.2)",
+    "0.332"
+   ],
+   [
+    "Evaluative terms, all",
+    "114",
+    "192",
+    "0.00 (-0.55 to 0.56)",
+    "0.01 (-0.17 to 0.21)",
+    "4.6 (-6.3 to 15.5)",
+    "0.008"
+   ],
+   [
+    "Evaluative terms, negative",
+    "84",
+    "103",
+    "0.04 (-0.48 to 0.53)",
+    "0.10 (-0.21 to 0.39)",
+    "1.1 (-6.4 to 8.6)",
+    "0.287"
+   ],
+   [
+    "Evaluative terms, positive or neutral",
+    "30",
+    "89",
+    "0.18 (-0.34 to 0.63)",
+    "0.06 (-0.07 to 0.25)",
+    "3.5 (-2.4 to 9.3)",
+    "0.001"
+   ]
+  ]
+ },
+ "S1b": {
+  "header": [
+   "Article",
+   "Negative, manual",
+   "Negative, rule-based",
+   "Positive or neutral, manual",
+   "Positive or neutral, rule-based"
+  ],
+  "rows": [
+   [
+    "Glioblastoma",
+    "8",
+    "10",
+    "0",
+    "3"
+   ],
+   [
+    "Brain tumor",
+    "2",
+    "5",
+    "2",
+    "11"
+   ],
+   [
+    "Meningioma",
+    "5",
+    "6",
+    "2",
+    "2"
+   ],
+   [
+    "Astrocytoma",
+    "6",
+    "3",
+    "2",
+    "8"
+   ],
+   [
+    "Medulloblastoma",
+    "6",
+    "3",
+    "4",
+    "7"
+   ],
+   [
+    "Oligodendroglioma",
+    "5",
+    "3",
+    "1",
+    "5"
+   ],
+   [
+    "Ependymoma",
+    "7",
+    "2",
+    "2",
+    "2"
+   ],
+   [
+    "Brain metastasis",
+    "5",
+    "3",
+    "0",
+    "2"
+   ],
+   [
+    "Anaplastic astrocytoma",
+    "4",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "Pancreatic cancer",
+    "7",
+    "10",
+    "0",
+    "9"
+   ],
+   [
+    "Colorectal cancer",
+    "4",
+    "8",
+    "2",
+    "6"
+   ],
+   [
+    "Melanoma",
+    "5",
+    "9",
+    "1",
+    "8"
+   ],
+   [
+    "Prostate cancer",
+    "3",
+    "5",
+    "3",
+    "3"
+   ],
+   [
+    "Hodgkin lymphoma",
+    "3",
+    "3",
+    "4",
+    "6"
+   ],
+   [
+    "Acute myeloid leukemia",
+    "4",
+    "12",
+    "2",
+    "8"
+   ],
+   [
+    "Lung cancer",
+    "6",
+    "10",
+    "2",
+    "3"
+   ],
+   [
+    "Breast cancer",
+    "4",
+    "11",
+    "3",
+    "5"
+   ]
+  ]
+ },
+ "S2": {
+  "header": [
+   "Article",
+   "Edits 22 to 28 Jan 2026",
+   "End-of-window revision",
+   "Survival figures (reference / end of window)",
+   "Evaluative terms (reference / end of window)"
+  ],
+  "rows": [
+   [
+    "Glioblastoma",
+    "1",
+    "1334493311 (2026-01-23)",
+    "27 / 27",
+    "13 / 13"
+   ],
+   [
+    "Brain tumor",
+    "1",
+    "1334296221 (2026-01-22)",
+    "9 / 9",
+    "16 / 16"
+   ],
+   [
+    "Astrocytoma",
+    "1",
+    "1334203997 (2026-01-22)",
+    "9 / 9",
+    "11 / 11"
+   ],
+   [
+    "Pancreatic cancer",
+    "1",
+    "1334924652 (2026-01-26)",
+    "14 / 14",
+    "19 / 19"
+   ],
+   [
+    "Colorectal cancer",
+    "13",
+    "1334846041 (2026-01-25)",
+    "23 / 23",
+    "14 / 14"
+   ],
+   [
+    "Melanoma",
+    "1",
+    "1334277594 (2026-01-22)",
+    "23 / 23",
+    "17 / 17"
+   ],
+   [
+    "Breast cancer",
+    "3",
+    "1334828483 (2026-01-25)",
+    "24 / 24",
+    "16 / 16"
+   ]
+  ]
+ },
+ "S3": {
+  "header": [
+   "Article",
+   "Current revision (date)",
+   "Survival figures (Jan / Nov)",
+   "U1 (Jan / Nov)",
+   "U2a (Jan / Nov)"
+  ],
+  "rows": [
+   [
+    "Glioblastoma",
+    "1387617887 (2026-11-24)",
+    "27 / 27",
+    "Yes / Yes",
+    "Yes / Yes"
+   ],
+   [
+    "Brain tumor",
+    "1388304525 (2026-11-27)",
+    "9 / 9",
+    "No / No",
+    "No / No"
+   ],
+   [
+    "Meningioma",
+    "1388528272 (2026-11-28)",
+    "6 / 6",
+    "No / No",
+    "No / No"
+   ],
+   [
+    "Astrocytoma",
+    "1388679166 (2026-11-29)",
+    "9 / 9",
+    "No / No",
+    "No / No"
+   ],
+   [
+    "Medulloblastoma",
+    "1381084650 (2026-10-19)",
+    "17 / 19",
+    "No / No",
+    "Yes / Yes"
+   ],
+   [
+    "Oligodendroglioma",
+    "1380532232 (2026-10-16)",
+    "6 / 6",
+    "No / No",
+    "Yes / Yes"
+   ],
+   [
+    "Ependymoma",
+    "1329541409 (2025-12-26)",
+    "1 / 1",
+    "No / No",
+    "No / No"
+   ],
+   [
+    "Brain metastasis",
+    "1379531826 (2026-10-10)",
+    "3 / 3",
+    "Yes / Yes",
+    "No / No"
+   ],
+   [
+    "Anaplastic astrocytoma",
+    "1383749572 (2026-11-04)",
+    "3 / 4",
+    "No / No",
+    "No / No"
+   ],
+   [
+    "Pancreatic cancer",
+    "1385091259 (2026-11-11)",
+    "14 / 19",
+    "Yes / Yes",
+    "No / No"
+   ],
+   [
+    "Colorectal cancer",
+    "1383115743 (2026-11-01)",
+    "23 / 23",
+    "Yes / Yes",
+    "No / Yes"
+   ],
+   [
+    "Melanoma",
+    "1385073054 (2026-11-11)",
+    "23 / 23",
+    "No / No",
+    "Yes / Yes"
+   ],
+   [
+    "Prostate cancer",
+    "1382734472 (2026-10-30)",
+    "11 / 11",
+    "Yes / Yes",
+    "No / No"
+   ],
+   [
+    "Hodgkin lymphoma",
+    "1387966998 (2026-11-26)",
+    "7 / 7",
+    "No / No",
+    "No / No"
+   ],
+   [
+    "Acute myeloid leukemia",
+    "1386524030 (2026-11-19)",
+    "13 / 13",
+    "No / No",
+    "Yes / Yes"
+   ],
+   [
+    "Lung cancer",
+    "1387383661 (2026-11-23)",
+    "23 / 23",
+    "Yes / Yes",
+    "No / No"
+   ],
+   [
+    "Breast cancer",
+    "1387728470 (2026-11-25)",
+    "24 / 24",
+    "Yes / Yes",
+    "No / No"
+   ]
+  ]
+ },
+ "S4": {
+  "header": [
+   "Article",
+   "U1, frozen rules",
+   "U1, revised rules",
+   "U2a, frozen rules",
+   "U2a, revised rules"
+  ],
+  "rows": [
+   [
+    "Glioblastoma",
+    "Yes",
+    "Yes",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "Brain tumor",
+    "No",
+    "No",
+    "No",
+    "No"
+   ],
+   [
+    "Meningioma",
+    "No",
+    "No",
+    "No",
+    "No"
+   ],
+   [
+    "Astrocytoma",
+    "No",
+    "No",
+    "No",
+    "No"
+   ],
+   [
+    "Medulloblastoma",
+    "No",
+    "No",
+    "No",
+    "Yes"
+   ],
+   [
+    "Oligodendroglioma",
+    "No",
+    "No",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "Ependymoma",
+    "No",
+    "No",
+    "No",
+    "No"
+   ],
+   [
+    "Brain metastasis",
+    "No",
+    "Yes",
+    "No",
+    "No"
+   ],
+   [
+    "Anaplastic astrocytoma",
+    "No",
+    "No",
+    "No",
+    "No"
+   ],
+   [
+    "Pancreatic cancer",
+    "Yes",
+    "Yes",
+    "No",
+    "No"
+   ],
+   [
+    "Colorectal cancer",
+    "Yes",
+    "Yes",
+    "No",
+    "No"
+   ],
+   [
+    "Melanoma",
+    "No",
+    "No",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "Prostate cancer",
+    "Yes",
+    "Yes",
+    "No",
+    "No"
+   ],
+   [
+    "Hodgkin lymphoma",
+    "No",
+    "No",
+    "No",
+    "No"
+   ],
+   [
+    "Acute myeloid leukemia",
+    "No",
+    "No",
+    "No",
+    "Yes"
+   ],
+   [
+    "Lung cancer",
+    "No",
+    "Yes",
+    "No",
+    "No"
+   ],
+   [
+    "Breast cancer",
+    "Yes",
+    "Yes",
+    "No",
+    "No"
+   ]
+  ]
+ }
+}

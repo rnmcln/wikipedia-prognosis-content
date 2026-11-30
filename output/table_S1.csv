@@ -1,0 +1,6 @@
+Measure,Manual total,Rule-based total,Spearman ρ (95% CI),CCC (95% CI),Mean difference (95% LoA),Wilcoxon P
+"Survival figures, whole article",124,219,0.44 (-0.12 to 0.82),0.39 (-0.02 to 0.73),5.6 (-8.6 to 19.8),0.010
+"Survival figures, lead, infobox and prognosis sections",124,145,0.40 (-0.17 to 0.82),0.62 (0.07 to 0.82),1.2 (-9.7 to 12.2),0.332
+"Evaluative terms, all",114,192,0.00 (-0.55 to 0.56),0.01 (-0.17 to 0.21),4.6 (-6.3 to 15.5),0.008
+"Evaluative terms, negative",84,103,0.04 (-0.48 to 0.53),0.10 (-0.21 to 0.39),1.1 (-6.4 to 8.6),0.287
+"Evaluative terms, positive or neutral",30,89,0.18 (-0.34 to 0.63),0.06 (-0.07 to 0.25),3.5 (-2.4 to 9.3),0.001

@@ -1,0 +1,205 @@
+article,month,views
+Glioblastoma,202501,103422
+Glioblastoma,202502,62717
+Glioblastoma,202503,104233
+Glioblastoma,202504,68198
+Glioblastoma,202505,109982
+Glioblastoma,202506,82031
+Glioblastoma,202507,80046
+Glioblastoma,202508,79780
+Glioblastoma,202509,81235
+Glioblastoma,202510,81578
+Glioblastoma,202511,68331
+Glioblastoma,202512,117194
+Astrocytoma,202501,6796
+Astrocytoma,202502,4549
+Astrocytoma,202503,4846
+Astrocytoma,202504,4731
+Astrocytoma,202505,5262
+Astrocytoma,202506,6267
+Astrocytoma,202507,7044
+Astrocytoma,202508,39166
+Astrocytoma,202509,9006
+Astrocytoma,202510,7648
+Astrocytoma,202511,7134
+Astrocytoma,202512,5455
+Anaplastic astrocytoma,202501,2729
+Anaplastic astrocytoma,202502,1860
+Anaplastic astrocytoma,202503,1524
+Anaplastic astrocytoma,202504,1420
+Anaplastic astrocytoma,202505,1560
+Anaplastic astrocytoma,202506,1323
+Anaplastic astrocytoma,202507,1277
+Anaplastic astrocytoma,202508,1380
+Anaplastic astrocytoma,202509,1249
+Anaplastic astrocytoma,202510,1314
+Anaplastic astrocytoma,202511,1219
+Anaplastic astrocytoma,202512,1288
+Oligodendroglioma,202501,4970
+Oligodendroglioma,202502,3085
+Oligodendroglioma,202503,2520
+Oligodendroglioma,202504,2439
+Oligodendroglioma,202505,2788
+Oligodendroglioma,202506,3919
+Oligodendroglioma,202507,2648
+Oligodendroglioma,202508,2431
+Oligodendroglioma,202509,2218
+Oligodendroglioma,202510,2058
+Oligodendroglioma,202511,2526
+Oligodendroglioma,202512,2409
+Meningioma,202501,18406
+Meningioma,202502,35579
+Meningioma,202503,19151
+Meningioma,202504,14614
+Meningioma,202505,16674
+Meningioma,202506,14371
+Meningioma,202507,14852
+Meningioma,202508,15609
+Meningioma,202509,13773
+Meningioma,202510,15899
+Meningioma,202511,14265
+Meningioma,202512,14869
+Ependymoma,202501,4183
+Ependymoma,202502,2752
+Ependymoma,202503,2055
+Ependymoma,202504,2090
+Ependymoma,202505,2203
+Ependymoma,202506,2065
+Ependymoma,202507,1849
+Ependymoma,202508,1833
+Ependymoma,202509,2034
+Ependymoma,202510,1821
+Ependymoma,202511,2799
+Ependymoma,202512,1900
+Medulloblastoma,202501,8323
+Medulloblastoma,202502,5725
+Medulloblastoma,202503,3804
+Medulloblastoma,202504,3906
+Medulloblastoma,202505,3684
+Medulloblastoma,202506,2879
+Medulloblastoma,202507,3174
+Medulloblastoma,202508,3056
+Medulloblastoma,202509,3294
+Medulloblastoma,202510,3405
+Medulloblastoma,202511,3051
+Medulloblastoma,202512,3000
+Brain metastasis,202501,4358
+Brain metastasis,202502,2358
+Brain metastasis,202503,2188
+Brain metastasis,202504,2014
+Brain metastasis,202505,2194
+Brain metastasis,202506,1864
+Brain metastasis,202507,1668
+Brain metastasis,202508,1714
+Brain metastasis,202509,1775
+Brain metastasis,202510,1592
+Brain metastasis,202511,1780
+Brain metastasis,202512,1721
+Brain tumor,202501,21005
+Brain tumor,202502,17771
+Brain tumor,202503,19239
+Brain tumor,202504,17415
+Brain tumor,202505,19247
+Brain tumor,202506,17863
+Brain tumor,202507,16989
+Brain tumor,202508,17687
+Brain tumor,202509,16299
+Brain tumor,202510,16231
+Brain tumor,202511,15358
+Brain tumor,202512,15410
+Breast cancer,202501,26934
+Breast cancer,202502,22478
+Breast cancer,202503,26010
+Breast cancer,202504,23098
+Breast cancer,202505,22693
+Breast cancer,202506,23712
+Breast cancer,202507,21298
+Breast cancer,202508,23335
+Breast cancer,202509,21601
+Breast cancer,202510,25519
+Breast cancer,202511,20421
+Breast cancer,202512,19368
+Prostate cancer,202501,36056
+Prostate cancer,202502,85463
+Prostate cancer,202503,29644
+Prostate cancer,202504,27335
+Prostate cancer,202505,60446
+Prostate cancer,202506,31207
+Prostate cancer,202507,30186
+Prostate cancer,202508,30340
+Prostate cancer,202509,27928
+Prostate cancer,202510,29701
+Prostate cancer,202511,31877
+Prostate cancer,202512,29405
+Lung cancer,202501,31700
+Lung cancer,202502,27217
+Lung cancer,202503,29054
+Lung cancer,202504,27539
+Lung cancer,202505,30562
+Lung cancer,202506,26741
+Lung cancer,202507,46308
+Lung cancer,202508,38573
+Lung cancer,202509,34658
+Lung cancer,202510,34498
+Lung cancer,202511,33655
+Lung cancer,202512,31831
+Colorectal cancer,202501,52520
+Colorectal cancer,202502,49654
+Colorectal cancer,202503,63188
+Colorectal cancer,202504,70440
+Colorectal cancer,202505,53505
+Colorectal cancer,202506,50597
+Colorectal cancer,202507,52533
+Colorectal cancer,202508,53899
+Colorectal cancer,202509,87915
+Colorectal cancer,202510,50707
+Colorectal cancer,202511,51815
+Colorectal cancer,202512,45582
+Pancreatic cancer,202501,70645
+Pancreatic cancer,202502,52952
+Pancreatic cancer,202503,54937
+Pancreatic cancer,202504,51554
+Pancreatic cancer,202505,55071
+Pancreatic cancer,202506,51542
+Pancreatic cancer,202507,52595
+Pancreatic cancer,202508,65944
+Pancreatic cancer,202509,48848
+Pancreatic cancer,202510,95968
+Pancreatic cancer,202511,54361
+Pancreatic cancer,202512,75806
+Melanoma,202501,58723
+Melanoma,202502,48846
+Melanoma,202503,60380
+Melanoma,202504,66355
+Melanoma,202505,66365
+Melanoma,202506,64124
+Melanoma,202507,53722
+Melanoma,202508,61436
+Melanoma,202509,44846
+Melanoma,202510,47251
+Melanoma,202511,50678
+Melanoma,202512,40564
+Acute myeloid leukemia,202501,21616
+Acute myeloid leukemia,202502,20941
+Acute myeloid leukemia,202503,20233
+Acute myeloid leukemia,202504,19271
+Acute myeloid leukemia,202505,21187
+Acute myeloid leukemia,202506,23964
+Acute myeloid leukemia,202507,21625
+Acute myeloid leukemia,202508,27696
+Acute myeloid leukemia,202509,22190
+Acute myeloid leukemia,202510,20880
+Acute myeloid leukemia,202511,110440
+Acute myeloid leukemia,202512,95297
+Hodgkin lymphoma,202501,38103
+Hodgkin lymphoma,202502,40253
+Hodgkin lymphoma,202503,35607
+Hodgkin lymphoma,202504,38801
+Hodgkin lymphoma,202505,37413
+Hodgkin lymphoma,202506,34308
+Hodgkin lymphoma,202507,37177
+Hodgkin lymphoma,202508,37820
+Hodgkin lymphoma,202509,34254
+Hodgkin lymphoma,202510,35834
+Hodgkin lymphoma,202511,32345
+Hodgkin lymphoma,202512,30701

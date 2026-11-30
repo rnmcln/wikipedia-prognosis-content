@@ -1,0 +1,1047 @@
+{
+ "seed": 20260130,
+ "bootstrap_replicates": 10000,
+ "agreement": {
+  "survival_statistics_whole_article": {
+   "n": 17,
+   "human_total": 124,
+   "auto_total": 219,
+   "human_median": 8.0,
+   "auto_median": 11.0,
+   "human_range": [
+    1,
+    26
+   ],
+   "auto_range": [
+    1,
+    27
+   ],
+   "spearman_rho": 0.4389357728185479,
+   "spearman_p": 0.07795759091144788,
+   "spearman_ci": [
+    -0.12429433205467219,
+    0.8232563058375426
+   ],
+   "ccc": 0.39322122278712035,
+   "ccc_ci": [
+    -0.019517901110256038,
+    0.7335415879566319
+   ],
+   "mean_difference": 5.588235294117647,
+   "loa": [
+    -8.597392892847623,
+    19.773863481082916
+   ],
+   "median_abs_difference": 5.0,
+   "pages_exact": 2,
+   "pages_within_2": 6,
+   "wilcoxon_signed_rank_p": 0.00967150189671314
+  },
+  "survival_statistics_prognosis_scope": {
+   "n": 17,
+   "human_total": 124,
+   "auto_total": 145,
+   "human_median": 8.0,
+   "auto_median": 6.0,
+   "human_range": [
+    1,
+    26
+   ],
+   "auto_range": [
+    0,
+    22
+   ],
+   "spearman_rho": 0.4029777575311527,
+   "spearman_p": 0.10875051362377637,
+   "spearman_ci": [
+    -0.1710479931859825,
+    0.821838662879142
+   ],
+   "ccc": 0.6187229297997341,
+   "ccc_ci": [
+    0.06999643314707611,
+    0.8211544516320328
+   ],
+   "mean_difference": 1.2352941176470589,
+   "loa": [
+    -9.689165755930755,
+    12.159753991224871
+   ],
+   "median_abs_difference": 4.0,
+   "pages_exact": 2,
+   "pages_within_2": 3,
+   "wilcoxon_signed_rank_p": 0.3324179109521448
+  },
+  "valenced_terms_total": {
+   "n": 17,
+   "human_total": 114,
+   "auto_total": 192,
+   "human_median": 7.0,
+   "auto_median": 11.0,
+   "human_range": [
+    4,
+    10
+   ],
+   "auto_range": [
+    1,
+    20
+   ],
+   "spearman_rho": 0.0037718397089689625,
+   "spearman_p": 0.9885371495994729,
+   "spearman_ci": [
+    -0.5473334252626371,
+    0.5599302945568571
+   ],
+   "ccc": 0.008043626448534423,
+   "ccc_ci": [
+    -0.1702010763480672,
+    0.21460548925172762
+   ],
+   "mean_difference": 4.588235294117647,
+   "loa": [
+    -6.347853909012672,
+    15.524324497247965
+   ],
+   "median_abs_difference": 5.0,
+   "pages_exact": 2,
+   "pages_within_2": 6,
+   "wilcoxon_signed_rank_p": 0.008136237562794312
+  },
+  "negative_terms": {
+   "n": 17,
+   "human_total": 84,
+   "auto_total": 103,
+   "human_median": 5.0,
+   "auto_median": 5.0,
+   "human_range": [
+    2,
+    8
+   ],
+   "auto_range": [
+    0,
+    12
+   ],
+   "spearman_rho": 0.03731816053262238,
+   "spearman_p": 0.886925778269439,
+   "spearman_ci": [
+    -0.47923558619230006,
+    0.5293251264311075
+   ],
+   "ccc": 0.09931435694992725,
+   "ccc_ci": [
+    -0.2110716394872112,
+    0.3930762412750668
+   ],
+   "mean_difference": 1.1176470588235294,
+   "loa": [
+    -6.374142172218209,
+    8.609436289865267
+   ],
+   "median_abs_difference": 3.0,
+   "pages_exact": 1,
+   "pages_within_2": 6,
+   "wilcoxon_signed_rank_p": 0.2867020197604502
+  },
+  "positive_neutral_terms": {
+   "n": 17,
+   "human_total": 30,
+   "auto_total": 89,
+   "human_median": 2.0,
+   "auto_median": 5.0,
+   "human_range": [
+    0,
+    4
+   ],
+   "auto_range": [
+    1,
+    11
+   ],
+   "spearman_rho": 0.1763539397780316,
+   "spearman_p": 0.49835631490827564,
+   "spearman_ci": [
+    -0.34029869052720935,
+    0.6286190035231979
+   ],
+   "ccc": 0.06439333862014274,
+   "ccc_ci": [
+    -0.07270621383598497,
+    0.25462450199203174
+   ],
+   "mean_difference": 3.4705882352941178,
+   "loa": [
+    -2.3732712871146013,
+    9.314447757702837
+   ],
+   "median_abs_difference": 3.0,
+   "pages_exact": 3,
+   "pages_within_2": 8,
+   "wilcoxon_signed_rank_p": 0.0009562379067493085
+  }
+ },
+ "binary_agreement": {
+  "heterogeneity": {
+   "auto_positive": 17,
+   "human_positive": 17,
+   "n": 17,
+   "percent_agreement": 1.0,
+   "gwet_ac1": 1.0,
+   "cohen_kappa": "undefined (no variation in human codes)"
+  },
+  "U1_individual_variability": {
+   "auto_positive": 7,
+   "human_positive": 17,
+   "n": 17,
+   "percent_agreement": 0.4117647058823529,
+   "gwet_ac1": -0.0059171597633137,
+   "cohen_kappa": "undefined (no variation in human codes)"
+  },
+  "U2a_figure_caveat": {
+   "auto_positive": 5,
+   "human_positive": 17,
+   "n": 17,
+   "percent_agreement": 0.29411764705882354,
+   "gwet_ac1": -0.29936305732484075,
+   "cohen_kappa": "undefined (no variation in human codes)"
+  },
+  "U2b_evidence_uncertainty": {
+   "auto_positive": 4,
+   "human_positive": 17,
+   "n": 17,
+   "percent_agreement": 0.23529411764705882,
+   "gwet_ac1": -0.4491803278688524,
+   "cohen_kappa": "undefined (no variation in human codes)"
+  },
+  "any_uncertainty_U1_U2a_U2b": {
+   "auto_positive": 12,
+   "human_positive": 17,
+   "n": 17,
+   "percent_agreement": 0.7058823529411765,
+   "gwet_ac1": 0.6073903002309471,
+   "cohen_kappa": "undefined (no variation in human codes)"
+  }
+ },
+ "descriptives": {
+  "all": {
+   "words_prose": {
+    "median": 4053.0,
+    "q1": 1901.0,
+    "q3": 6991.0,
+    "min": 519.0,
+    "max": 8555.0,
+    "sum": 74920.0,
+    "n": 17
+   },
+   "surv_stats_total": {
+    "median": 11.0,
+    "q1": 6.0,
+    "q3": 23.0,
+    "min": 1.0,
+    "max": 27.0,
+    "sum": 219.0,
+    "n": 17
+   },
+   "surv_stats_per_1000_words": {
+    "median": 2.805376972530684,
+    "q1": 1.7819536692046007,
+    "q3": 3.289944213989415,
+    "min": 0.8880994671403197,
+    "max": 10.09501187648456,
+    "sum": 60.63190285103158,
+    "n": 17
+   },
+   "surv_stats_lead_or_infobox": {
+    "median": 3.0,
+    "q1": 1.0,
+    "q3": 4.0,
+    "min": 0.0,
+    "max": 5.0,
+    "sum": 43.0,
+    "n": 17
+   },
+   "surv_stats_tables": {
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0,
+    "min": 0.0,
+    "max": 12.0,
+    "sum": 21.0,
+    "n": 17
+   },
+   "stat_units": {
+    "median": 8.0,
+    "q1": 4.0,
+    "q3": 12.0,
+    "min": 1.0,
+    "max": 16.0,
+    "sum": 145.0,
+    "n": 17
+   },
+   "neg_terms": {
+    "median": 5.0,
+    "q1": 3.0,
+    "q3": 10.0,
+    "min": 0.0,
+    "max": 12.0,
+    "sum": 103.0,
+    "n": 17
+   },
+   "pos_terms": {
+    "median": 5.0,
+    "q1": 3.0,
+    "q3": 8.0,
+    "min": 1.0,
+    "max": 11.0,
+    "sum": 89.0,
+    "n": 17
+   },
+   "heterogeneity_units": {
+    "median": 8.0,
+    "q1": 5.0,
+    "q3": 11.0,
+    "min": 1.0,
+    "max": 17.0,
+    "sum": 136.0,
+    "n": 17
+   },
+   "u1_units": {
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 1.0,
+    "min": 0.0,
+    "max": 3.0,
+    "sum": 9.0,
+    "n": 17
+   },
+   "u2a_units": {
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 1.0,
+    "min": 0.0,
+    "max": 3.0,
+    "sum": 10.0,
+    "n": 17
+   },
+   "u2b_units": {
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0,
+    "min": 0.0,
+    "max": 2.0,
+    "sum": 6.0,
+    "n": 17
+   },
+   "fkgl_lead": {
+    "median": 10.10666666666667,
+    "q1": 9.08705882352941,
+    "q3": 11.33784234752589,
+    "min": 7.962014925373136,
+    "max": 12.1491037953643,
+    "sum": 172.06249770639585,
+    "n": 17
+   },
+   "fre_lead": {
+    "median": 54.096000000000004,
+    "q1": 50.35041666666669,
+    "q3": 57.867997512437825,
+    "min": 41.32919452396348,
+    "max": 62.030882352941205,
+    "sum": 904.2606510020449,
+    "n": 17
+   },
+   "fkgl_prognosis": {
+    "median": 12.82023241945612,
+    "q1": 11.319214450407038,
+    "q3": 13.65676518982302,
+    "min": 9.443905651340998,
+    "max": 15.731596638655464,
+    "sum": 177.94093985976892,
+    "n": 14
+   },
+   "stat_citation_median_year": {
+    "median": 2015.0,
+    "q1": 2014.0,
+    "q3": 2018.0,
+    "min": 2010.0,
+    "max": 2024.0,
+    "sum": 34271.5,
+    "n": 17
+   },
+   "pageviews_2025": {
+    "median": 276467.0,
+    "q1": 47301.0,
+    "q3": 449588.0,
+    "min": 18143.0,
+    "max": 1038747.0,
+    "sum": 5769707.0,
+    "n": 17
+   },
+   "jk_survival_statistics": {
+    "median": 8.0,
+    "q1": 3.0,
+    "q3": 9.0,
+    "min": 1.0,
+    "max": 26.0,
+    "sum": 124.0,
+    "n": 17
+   },
+   "jk_negative_terms": {
+    "median": 5.0,
+    "q1": 4.0,
+    "q3": 6.0,
+    "min": 2.0,
+    "max": 8.0,
+    "sum": 84.0,
+    "n": 17
+   },
+   "jk_positive_neutral_terms": {
+    "median": 2.0,
+    "q1": 1.0,
+    "q3": 2.0,
+    "min": 0.0,
+    "max": 4.0,
+    "sum": 30.0,
+    "n": 17
+   },
+   "n_articles": 17,
+   "has_prognosis_section": 14,
+   "heterogeneity_present": 17,
+   "u1_present": 7,
+   "u2a_present": 5,
+   "u2b_present": 4,
+   "any_uncertainty_present": 12,
+   "who_cns5_reference": 3,
+   "u1_v1_present": 5,
+   "u2a_v1_present": 3,
+   "stat_units_total": 145,
+   "stat_units_population_ref_pct": 22.06896551724138,
+   "stat_units_time_ref_pct": 21.379310344827587,
+   "stat_units_cited_pct": 73.10344827586206,
+   "stat_citations_n": 145,
+   "stat_citations_ge10y": 72,
+   "lead_has_survival_figure": 14
+  },
+  "neuro": {
+   "words_prose": {
+    "median": 1901.0,
+    "q1": 1126.0,
+    "q3": 2362.0,
+    "min": 519.0,
+    "max": 6002.0,
+    "sum": 20753.0,
+    "n": 9
+   },
+   "surv_stats_total": {
+    "median": 6.0,
+    "q1": 3.0,
+    "q3": 9.0,
+    "min": 1.0,
+    "max": 27.0,
+    "sum": 81.0,
+    "n": 9
+   },
+   "surv_stats_per_1000_words": {
+    "median": 3.156233561283535,
+    "q1": 1.4995001666111296,
+    "q3": 6.661732050333087,
+    "min": 0.8880994671403197,
+    "max": 10.09501187648456,
+    "sum": 40.520141790546525,
+    "n": 9
+   },
+   "surv_stats_lead_or_infobox": {
+    "median": 1.0,
+    "q1": 0.0,
+    "q3": 2.0,
+    "min": 0.0,
+    "max": 5.0,
+    "sum": 15.0,
+    "n": 9
+   },
+   "surv_stats_tables": {
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0,
+    "min": 0.0,
+    "max": 12.0,
+    "sum": 20.0,
+    "n": 9
+   },
+   "stat_units": {
+    "median": 4.0,
+    "q1": 3.0,
+    "q3": 9.0,
+    "min": 1.0,
+    "max": 12.0,
+    "sum": 51.0,
+    "n": 9
+   },
+   "neg_terms": {
+    "median": 3.0,
+    "q1": 3.0,
+    "q3": 5.0,
+    "min": 0.0,
+    "max": 10.0,
+    "sum": 35.0,
+    "n": 9
+   },
+   "pos_terms": {
+    "median": 3.0,
+    "q1": 2.0,
+    "q3": 7.0,
+    "min": 1.0,
+    "max": 11.0,
+    "sum": 41.0,
+    "n": 9
+   },
+   "heterogeneity_units": {
+    "median": 5.0,
+    "q1": 3.0,
+    "q3": 6.0,
+    "min": 1.0,
+    "max": 15.0,
+    "sum": 51.0,
+    "n": 9
+   },
+   "u1_units": {
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "sum": 2.0,
+    "n": 9
+   },
+   "u2a_units": {
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 1.0,
+    "min": 0.0,
+    "max": 3.0,
+    "sum": 7.0,
+    "n": 9
+   },
+   "u2b_units": {
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "sum": 1.0,
+    "n": 9
+   },
+   "fkgl_lead": {
+    "median": 10.10666666666667,
+    "q1": 9.08705882352941,
+    "q3": 10.354372955288987,
+    "min": 7.962014925373136,
+    "max": 11.97646048109966,
+    "sum": 89.10773983672533,
+    "n": 9
+   },
+   "fre_lead": {
+    "median": 54.159083969465655,
+    "q1": 51.76332611832615,
+    "q3": 57.867997512437825,
+    "min": 47.59013172966783,
+    "max": 60.19176470588238,
+    "sum": 487.5088354428593,
+    "n": 9
+   },
+   "fkgl_prognosis": {
+    "median": 12.600425834549412,
+    "q1": 11.325579464344647,
+    "q3": 12.925952479401165,
+    "min": 10.508034090909092,
+    "max": 14.677741326410196,
+    "sum": 74.32171912171293,
+    "n": 6
+   },
+   "stat_citation_median_year": {
+    "median": 2014.0,
+    "q1": 2012.0,
+    "q3": 2017.0,
+    "min": 2010.0,
+    "max": 2021.0,
+    "sum": 18131.0,
+    "n": 9
+   },
+   "pageviews_2025": {
+    "median": 47301.0,
+    "q1": 27584.0,
+    "q3": 208062.0,
+    "min": 18143.0,
+    "max": 1038747.0,
+    "sum": 1717492.0,
+    "n": 9
+   },
+   "jk_survival_statistics": {
+    "median": 8.0,
+    "q1": 5.0,
+    "q3": 9.0,
+    "min": 1.0,
+    "max": 26.0,
+    "sum": 74.0,
+    "n": 9
+   },
+   "jk_negative_terms": {
+    "median": 5.0,
+    "q1": 5.0,
+    "q3": 6.0,
+    "min": 2.0,
+    "max": 8.0,
+    "sum": 48.0,
+    "n": 9
+   },
+   "jk_positive_neutral_terms": {
+    "median": 2.0,
+    "q1": 0.0,
+    "q3": 2.0,
+    "min": 0.0,
+    "max": 4.0,
+    "sum": 13.0,
+    "n": 9
+   },
+   "n_articles": 9,
+   "has_prognosis_section": 6,
+   "heterogeneity_present": 9,
+   "u1_present": 2,
+   "u2a_present": 3,
+   "u2b_present": 1,
+   "any_uncertainty_present": 4,
+   "who_cns5_reference": 3,
+   "u1_v1_present": 1,
+   "u2a_v1_present": 2,
+   "stat_units_total": 51,
+   "stat_units_population_ref_pct": 9.803921568627452,
+   "stat_units_time_ref_pct": 25.49019607843137,
+   "stat_units_cited_pct": 70.58823529411765,
+   "stat_citations_n": 54,
+   "stat_citations_ge10y": 29,
+   "lead_has_survival_figure": 6
+  },
+  "other": {
+   "words_prose": {
+    "median": 7337.0,
+    "q1": 5776.75,
+    "q3": 8272.75,
+    "min": 3580.0,
+    "max": 8555.0,
+    "sum": 54167.0,
+    "n": 8
+   },
+   "surv_stats_total": {
+    "median": 18.5,
+    "q1": 12.5,
+    "q3": 23.0,
+    "min": 7.0,
+    "max": 24.0,
+    "sum": 138.0,
+    "n": 8
+   },
+   "surv_stats_per_1000_words": {
+    "median": 2.7799339952473776,
+    "q1": 1.9119688642285246,
+    "q3": 2.8735145506882858,
+    "min": 1.6975870013338183,
+    "max": 3.289944213989415,
+    "sum": 20.11176106048506,
+    "n": 8
+   },
+   "surv_stats_lead_or_infobox": {
+    "median": 3.5,
+    "q1": 3.0,
+    "q3": 4.0,
+    "min": 2.0,
+    "max": 5.0,
+    "sum": 28.0,
+    "n": 8
+   },
+   "surv_stats_tables": {
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0,
+    "min": 0.0,
+    "max": 1.0,
+    "sum": 1.0,
+    "n": 8
+   },
+   "stat_units": {
+    "median": 13.0,
+    "q1": 8.0,
+    "q3": 15.0,
+    "min": 6.0,
+    "max": 16.0,
+    "sum": 94.0,
+    "n": 8
+   },
+   "neg_terms": {
+    "median": 9.5,
+    "q1": 7.25,
+    "q3": 10.25,
+    "min": 3.0,
+    "max": 12.0,
+    "sum": 68.0,
+    "n": 8
+   },
+   "pos_terms": {
+    "median": 6.0,
+    "q1": 4.5,
+    "q3": 8.0,
+    "min": 3.0,
+    "max": 9.0,
+    "sum": 48.0,
+    "n": 8
+   },
+   "heterogeneity_units": {
+    "median": 10.0,
+    "q1": 8.0,
+    "q3": 12.25,
+    "min": 7.0,
+    "max": 17.0,
+    "sum": 85.0,
+    "n": 8
+   },
+   "u1_units": {
+    "median": 1.0,
+    "q1": 0.0,
+    "q3": 1.0,
+    "min": 0.0,
+    "max": 3.0,
+    "sum": 7.0,
+    "n": 8
+   },
+   "u2a_units": {
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.25,
+    "min": 0.0,
+    "max": 2.0,
+    "sum": 3.0,
+    "n": 8
+   },
+   "u2b_units": {
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 1.25,
+    "min": 0.0,
+    "max": 2.0,
+    "sum": 5.0,
+    "n": 8
+   },
+   "fkgl_lead": {
+    "median": 10.557094777265748,
+    "q1": 9.482562584254092,
+    "q3": 11.391009965772621,
+    "min": 8.369753424657535,
+    "max": 12.1491037953643,
+    "sum": 82.95475786967052,
+    "n": 8
+   },
+   "fre_lead": {
+    "median": 53.9168207373272,
+    "q1": 45.39398883553159,
+    "q3": 56.08908933889222,
+    "min": 41.32919452396348,
+    "max": 62.030882352941205,
+    "sum": 416.7518155591857,
+    "n": 8
+   },
+   "fkgl_prognosis": {
+    "median": 12.925311909241938,
+    "q1": 11.852306272569425,
+    "q3": 14.284502205261449,
+    "min": 9.443905651340998,
+    "max": 15.731596638655464,
+    "sum": 103.61922073805597,
+    "n": 8
+   },
+   "stat_citation_median_year": {
+    "median": 2015.75,
+    "q1": 2014.0,
+    "q3": 2021.25,
+    "min": 2014.0,
+    "max": 2024.0,
+    "sum": 16140.5,
+    "n": 8
+   },
+   "pageviews_2025": {
+    "median": 441102.0,
+    "q1": 417089.0,
+    "q3": 668056.25,
+    "min": 276467.0,
+    "max": 730223.0,
+    "sum": 4052215.0,
+    "n": 8
+   },
+   "jk_survival_statistics": {
+    "median": 5.5,
+    "q1": 3.0,
+    "q3": 9.25,
+    "min": 1.0,
+    "max": 13.0,
+    "sum": 50.0,
+    "n": 8
+   },
+   "jk_negative_terms": {
+    "median": 4.0,
+    "q1": 3.75,
+    "q3": 5.25,
+    "min": 3.0,
+    "max": 7.0,
+    "sum": 36.0,
+    "n": 8
+   },
+   "jk_positive_neutral_terms": {
+    "median": 2.0,
+    "q1": 1.75,
+    "q3": 3.0,
+    "min": 0.0,
+    "max": 4.0,
+    "sum": 17.0,
+    "n": 8
+   },
+   "n_articles": 8,
+   "has_prognosis_section": 8,
+   "heterogeneity_present": 8,
+   "u1_present": 5,
+   "u2a_present": 2,
+   "u2b_present": 3,
+   "any_uncertainty_present": 8,
+   "who_cns5_reference": 0,
+   "u1_v1_present": 4,
+   "u2a_v1_present": 1,
+   "stat_units_total": 94,
+   "stat_units_population_ref_pct": 28.72340425531915,
+   "stat_units_time_ref_pct": 19.148936170212767,
+   "stat_units_cited_pct": 74.46808510638297,
+   "stat_citations_n": 91,
+   "stat_citations_ge10y": 43,
+   "lead_has_survival_figure": 8
+  }
+ },
+ "survival_statement_citations": {
+  "n": 145,
+  "median_year": 2017.0,
+  "iqr": [
+   2011.0,
+   2021.0
+  ],
+  "pct_ge10y": 49.6551724137931
+ },
+ "group_comparison": {
+  "surv_stats_total": {
+   "neuro_median": 6.0,
+   "other_median": 18.5,
+   "hl_difference": -8.0,
+   "hl_ci": [
+    -17.0,
+    -2.0
+   ],
+   "mw_exact_p": 0.03595228301110654
+  },
+  "surv_stats_per_1000_words": {
+   "neuro_median": 3.156233561283535,
+   "other_median": 2.7799339952473776,
+   "hl_difference": 0.8004498171439998,
+   "hl_ci": [
+    -0.893854202064281,
+    5.433344009172448
+   ],
+   "mw_exact_p": 0.6058412176059235
+  },
+  "jk_survival_statistics": {
+   "neuro_median": 8.0,
+   "other_median": 5.5,
+   "hl_difference": 0.5,
+   "hl_ci": [
+    -3.5,
+    6.0
+   ],
+   "mw_exact_p": 0.8883587001234061
+  },
+  "neg_terms": {
+   "neuro_median": 3.0,
+   "other_median": 9.5,
+   "hl_difference": -5.0,
+   "hl_ci": [
+    -8.0,
+    -2.0
+   ],
+   "mw_exact_p": 0.015220074043603454
+  },
+  "jk_negative_terms": {
+   "neuro_median": 5.0,
+   "other_median": 4.0,
+   "hl_difference": 1.0,
+   "hl_ci": [
+    -1.0,
+    2.0
+   ],
+   "mw_exact_p": 0.2765939942410531
+  },
+  "words_prose": {
+   "neuro_median": 1901.0,
+   "other_median": 7337.0,
+   "hl_difference": -5000.0,
+   "hl_ci": [
+    -6514.5,
+    -2512.0
+   ],
+   "mw_exact_p": 0.0005758946935417523
+  },
+  "fkgl_lead": {
+   "neuro_median": 10.10666666666667,
+   "other_median": 10.557094777265748,
+   "hl_difference": -0.6444398238555777,
+   "hl_ci": [
+    -1.9334688093628252,
+    0.6779768253717507
+   ],
+   "mw_exact_p": 0.6058412176059235
+  },
+  "u1_units": {
+   "neuro_median": 0.0,
+   "other_median": 1.0,
+   "hl_difference": -1.0,
+   "hl_ci": [
+    -1.0,
+    0.0
+   ],
+   "mw_exact_p": 0.16717400246812014
+  },
+  "u2a_units": {
+   "neuro_median": 0.0,
+   "other_median": 0.0,
+   "hl_difference": 0.0,
+   "hl_ci": [
+    0.0,
+    1.0
+   ],
+   "mw_exact_p": 0.7429864253393665
+  },
+  "pageviews_2025": {
+   "neuro_median": 47301.0,
+   "other_median": 441102.0,
+   "hl_difference": -394542.5,
+   "hl_ci": [
+    -567849.0,
+    -226860.0
+   ],
+   "mw_exact_p": 0.005512134923899629
+  },
+  "stat_citation_median_year": {
+   "neuro_median": 2014.0,
+   "other_median": 2015.75,
+   "hl_difference": -3.0,
+   "hl_ci": [
+    -7.0,
+    0.75
+   ],
+   "mw_exact_p": 0.16717400246812014
+  },
+  "u2a_present": {
+   "table_neuro_other_[no,yes]": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "fisher_p": 1.0
+  },
+  "u1_present": {
+   "table_neuro_other_[no,yes]": [
+    [
+     7,
+     2
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "fisher_p": 0.15343480049362404
+  },
+  "has_prognosis_section": {
+   "table_neuro_other_[no,yes]": [
+    [
+     3,
+     6
+    ],
+    [
+     0,
+     8
+    ]
+   ],
+   "fisher_p": 0.20588235294117652
+  }
+ },
+ "length_vs_survival_figures": {
+  "spearman_rho": 0.7163143383792493,
+  "p": 0.0012176567703860207
+ },
+ "length_vs_jk_survival_figures": {
+  "spearman_rho": 0.09506433650591438,
+  "p": 0.7166583972941953
+ },
+ "exposure": {
+  "total_views_2025": 5769707,
+  "neuro_views_2025": 1717492,
+  "views_on_pages_without_u2a_pct": 61.7192172843439,
+  "neuro_views_on_pages_without_u2a_pct": 34.78519841722698,
+  "views_on_pages_with_survival_figure_in_lead_pct": 97.37815109155456
+ },
+ "stability": {
+  "articles_revised_since_reference": 16,
+  "articles_with_changed_survival_count": 3,
+  "survival_total_ref": 219,
+  "survival_total_cur": 227,
+  "max_abs_change_survival": 5,
+  "u2a_status_changed": 1,
+  "u1_status_changed": 0
+ },
+ "coding_window_sensitivity": {
+  "surv_stats_total": {
+   "spearman_rho": 0.4389357728185479,
+   "ccc": 0.39322122278712035,
+   "articles_replaced": [
+    "Astrocytoma",
+    "Brain tumor",
+    "Breast cancer",
+    "Colorectal cancer",
+    "Glioblastoma",
+    "Melanoma",
+    "Pancreatic cancer"
+   ]
+  },
+  "valenced_total": {
+   "spearman_rho": 0.0037718397089689625,
+   "ccc": 0.008043626448534423,
+   "articles_replaced": [
+    "Astrocytoma",
+    "Brain tumor",
+    "Breast cancer",
+    "Colorectal cancer",
+    "Glioblastoma",
+    "Melanoma",
+    "Pancreatic cancer"
+   ]
+  },
+  "neg_terms": {
+   "spearman_rho": 0.03731816053262238,
+   "ccc": 0.09931435694992725,
+   "articles_replaced": [
+    "Astrocytoma",
+    "Brain tumor",
+    "Breast cancer",
+    "Colorectal cancer",
+    "Glioblastoma",
+    "Melanoma",
+    "Pancreatic cancer"
+   ]
+  }
+ }
+}

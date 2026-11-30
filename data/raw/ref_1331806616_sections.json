@@ -1,0 +1,233 @@
+[
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Signs and symptoms",
+  "number": "1",
+  "index": "1",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 9712,
+  "anchor": "Signs_and_symptoms",
+  "linkAnchor": "Signs_and_symptoms"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Diagnosis",
+  "number": "2",
+  "index": "2",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 15466,
+  "anchor": "Diagnosis",
+  "linkAnchor": "Diagnosis"
+ },
+ {
+  "toclevel": 2,
+  "level": "3",
+  "line": "Types",
+  "number": "2.1",
+  "index": "3",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 17136,
+  "anchor": "Types",
+  "linkAnchor": "Types"
+ },
+ {
+  "toclevel": 3,
+  "level": "4",
+  "line": "Classic",
+  "number": "2.1.1",
+  "index": "4",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 18689,
+  "anchor": "Classic",
+  "linkAnchor": "Classic"
+ },
+ {
+  "toclevel": 3,
+  "level": "4",
+  "line": "Nodular lymphocyte predominant",
+  "number": "2.1.2",
+  "index": "5",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 25015,
+  "anchor": "Nodular_lymphocyte_predominant",
+  "linkAnchor": "Nodular_lymphocyte_predominant"
+ },
+ {
+  "toclevel": 2,
+  "level": "3",
+  "line": "Staging",
+  "number": "2.2",
+  "index": "6",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 26120,
+  "anchor": "Staging",
+  "linkAnchor": "Staging"
+ },
+ {
+  "toclevel": 2,
+  "level": "3",
+  "line": "Pathology",
+  "number": "2.3",
+  "index": "7",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 29642,
+  "anchor": "Pathology",
+  "linkAnchor": "Pathology"
+ },
+ {
+  "toclevel": 3,
+  "level": "4",
+  "line": "Macroscopy",
+  "number": "2.3.1",
+  "index": "8",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 29658,
+  "anchor": "Macroscopy",
+  "linkAnchor": "Macroscopy"
+ },
+ {
+  "toclevel": 3,
+  "level": "4",
+  "line": "Microscopy",
+  "number": "2.3.2",
+  "index": "9",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 30436,
+  "anchor": "Microscopy",
+  "linkAnchor": "Microscopy"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Management",
+  "number": "3",
+  "index": "10",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 34240,
+  "anchor": "Management",
+  "linkAnchor": "Management"
+ },
+ {
+  "toclevel": 2,
+  "level": "3",
+  "line": "Adverse effects",
+  "number": "3.1",
+  "index": "11",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 46564,
+  "anchor": "Adverse_effects",
+  "linkAnchor": "Adverse_effects"
+ },
+ {
+  "toclevel": 2,
+  "level": "3",
+  "line": "Supportive treatment",
+  "number": "3.2",
+  "index": "12",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 50365,
+  "anchor": "Supportive_treatment",
+  "linkAnchor": "Supportive_treatment"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Prognosis",
+  "number": "4",
+  "index": "13",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 51308,
+  "anchor": "Prognosis",
+  "linkAnchor": "Prognosis"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Epidemiology",
+  "number": "5",
+  "index": "14",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 57622,
+  "anchor": "Epidemiology",
+  "linkAnchor": "Epidemiology"
+ },
+ {
+  "toclevel": 2,
+  "level": "3",
+  "line": "United Kingdom",
+  "number": "5.1",
+  "index": "15",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 62242,
+  "anchor": "United_Kingdom",
+  "linkAnchor": "United_Kingdom"
+ },
+ {
+  "toclevel": 2,
+  "level": "3",
+  "line": "United States",
+  "number": "5.2",
+  "index": "16",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 63270,
+  "anchor": "United_States",
+  "linkAnchor": "United_States"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "History",
+  "number": "6",
+  "index": "17",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 63987,
+  "anchor": "History",
+  "linkAnchor": "History"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Notable cases",
+  "number": "7",
+  "index": "18",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 67630,
+  "anchor": "Notable_cases",
+  "linkAnchor": "Notable_cases"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "References",
+  "number": "8",
+  "index": "19",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 90039,
+  "anchor": "References",
+  "linkAnchor": "References"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "Further reading",
+  "number": "9",
+  "index": "20",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 90069,
+  "anchor": "Further_reading",
+  "linkAnchor": "Further_reading"
+ },
+ {
+  "toclevel": 1,
+  "level": "2",
+  "line": "External links",
+  "number": "10",
+  "index": "21",
+  "fromtitle": "Hodgkin_lymphoma",
+  "byteoffset": 90453,
+  "anchor": "External_links",
+  "linkAnchor": "External_links"
+ }
+]

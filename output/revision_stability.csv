@@ -1,0 +1,18 @@
+,ref_revid,cur_revid,bytes_ref,bytes_cur,surv_ref,surv_cur,neg_ref,neg_cur,pos_ref,pos_cur,u2a_ref,u2a_cur,u1_ref,u1_cur,revised
+Acute myeloid leukemia,1332829633,1386524030,85653,88654,13,13,12,12,8,9,True,True,False,False,True
+Anaplastic astrocytoma,1311545399,1383749572,8140,11826,3,4,0,0,1,2,False,False,False,False,True
+Astrocytoma,1321915366,1388679166,25019,25492,9,9,3,3,8,8,False,False,False,False,True
+Brain metastasis,1332710712,1379531826,38687,41445,3,3,3,3,2,2,False,False,True,True,True
+Brain tumor,1332880111,1388304525,87955,89988,9,9,5,5,11,11,False,False,False,False,True
+Breast cancer,1332709539,1387728470,142566,149145,24,24,11,11,5,5,False,False,True,True,True
+Colorectal cancer,1331805534,1383115743,158900,162361,23,23,8,8,6,7,False,True,True,True,True
+Ependymoma,1329541409,1329541409,16536,16536,1,1,2,2,2,2,False,False,False,False,False
+Glioblastoma,1332713678,1387617887,85986,92893,27,27,10,10,3,3,True,True,True,True,True
+Hodgkin lymphoma,1331806616,1387966998,91626,96193,7,7,3,3,6,6,False,False,False,False,True
+Lung cancer,1333899306,1387383661,92133,94963,23,23,10,10,3,3,False,False,True,True,True
+Medulloblastoma,1331762688,1381084650,36342,45378,17,19,3,4,7,8,True,True,False,False,True
+Melanoma,1331707543,1385073054,157583,161397,23,23,9,9,8,8,True,True,False,False,True
+Meningioma,1329248172,1388528272,42908,45537,6,6,6,6,2,2,False,False,False,False,True
+Oligodendroglioma,1332711756,1380532232,28292,28326,6,6,3,3,5,5,True,True,False,False,True
+Pancreatic cancer,1333771022,1385091259,138625,140050,14,19,10,9,9,10,False,False,True,True,True
+Prostate cancer,1333307646,1382734472,84323,94185,11,11,5,6,3,3,False,False,True,True,True
